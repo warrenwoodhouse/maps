@@ -1,0 +1,3 @@
+- [Installation Instructions](./docs/installation.md)
+- [Usage Policy](./docs/usage.md)
+- [Plugins](./docs/plugins.md)
