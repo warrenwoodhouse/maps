@@ -127,14 +127,15 @@
     <p style="color:white; margin: 10px;">Submerged Interactive Map - Maps - Warren Woodhouse</p>
     <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
     <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
+    <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
 
     <div id="map"></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script>
         // 1. Define Map Dimensions
-        const mapWidth = 1365;
-        const mapHeight = 768;
+        const mapWidth = 1024;
+        const mapHeight = 1024;
 
         // 2. Initialize Map with CRS.Simple (for flat images instead of globes)
         const map = L.map('map', {
@@ -160,6 +161,11 @@
             landmark: { name: "Landmarks", group: L.layerGroup() },
             creature: { name: "Creatures", group: L.layerGroup() },
             vision: { name: "Visions", group: L.layerGroup() }
+        };
+
+        // DLCs & Editions Tracking Filters
+        const dlcGroups = {
+            update1: { name: "DLC: Visions Update", group: L.layerGroup() }
         };
 
         // Create custom icons for each marker type
@@ -341,7 +347,7 @@
             // { id: "creature-2", name: "Remnant", icon: "remnant", type: "creature", y: add, x: add, image: "" }, //
             // DLCS & UPDATES
             // Visions Update
-            // { id: "vision-1", name: "Vision 1", icon: "vision", type: "vision", y: add, x: add, image: "" }, //
+            // { id: "vision-1", name: "Vision 1", icon: "vision", type: "vision", dlc: "update1", y: add, x: add, image: "" }, //
         ];
 
         // 6. Registry to look up markers by ID
@@ -352,6 +358,7 @@
         const urlParams = new URLSearchParams(window.location.search);
         const urlMarkerId = urlParams.get('marker');
         const urlFilters = urlParams.get('filters') ? urlParams.get('filters').split(',') : null;
+        const urlDlc = urlParams.get('dlc') ? urlParams.get('dlc').split(',') : null;
 
         // 8. Add Markers & Populate Layer Groups
         locations.forEach(loc => {
@@ -363,16 +370,23 @@
                         <strong>${loc.name}</strong>
                         <strong>ID: ${loc.id}</strong>
                         <strong>Description: ${loc.description}</strong>
+                    ${loc.dlc ? `<strong>DLC Related: ${loc.dlc.toUpperCase()}</strong>` : ''}
                     </div>
                     <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
                 </div>
             `;
 
             const marker = L.marker([loc.y, loc.x], { icon: customIcons[loc.icon] }, { icon: customIcons[loc.type] }).bindPopup(popupContent);
-            markerRegistry[loc.id] = { marker, type: loc.type, coords: [loc.y, loc.x] };
+            markerRegistry[loc.id] = { marker, type: loc.type, dlc: loc.dlc, coords: [loc.y, loc.x] };
 
+            // Add marker to category filter group
             if (filterGroups[loc.type]) {
                 marker.addTo(filterGroups[loc.type].group);
+            }
+
+            // Add marker to DLC filter tracking group if specified
+            if (loc.dlc && dlcGroups[loc.dlc]) {
+                marker.addTo(dlcGroups[loc.dlc].group);
             }
 
             // Update URL when a marker popup is opened/closed
