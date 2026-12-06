@@ -157,10 +157,11 @@
             hotel: { name: "Hotels", group: L.layerGroup() },
             secret: { name: "Secrets", group: L.layerGroup() },
             supply: { name: "Supplies", group: L.layerGroup() },
-            boat: { name: "Boat Boosts", group: L.layerGroup() },
+            upgrade: { name: "Boat Upgrades", group: L.layerGroup() },
             landmark: { name: "Landmarks", group: L.layerGroup() },
             creature: { name: "Creatures", group: L.layerGroup() },
-            vision: { name: "Visions", group: L.layerGroup() }
+            trophy: { name: "Trophies & Achievements", group: L.layerGroup() },
+            vision: { name: "Visions (Update DLC)", group: L.layerGroup() }
         };
 
         // DLCs & Editions Tracking Filters
@@ -226,104 +227,52 @@
                 iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-vision.png',
                 iconSize: [52, 52]
             }),
-            boat: L.icon({
+            upgrade: L.icon({
                 iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-boat.png',
                 iconSize: [52, 52]
             }),
             landmark: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-landmark.png',
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-landmark.png',
                 iconSize: [52, 52]
             }),
-            bluewhale: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-bluewhale.png',
+            trophy: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-trophy.png',
+                iconSize: [52, 52]
+            }),
+            creature: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-category-creature.png',
+                iconSize: [52, 52]
+            }),
+            dolphin: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-dolphin.png',
+                iconSize: [52, 52]
+            }),
+            flyingfish: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-flyingfish.png',
+                iconSize: [52, 52]
+            }),
+            largewhale: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-largewhale.png',
+                iconSize: [52, 52]
+            }),
+            mantaray: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-mantaray.png',
+                iconSize: [52, 52]
+            }),
+            pelican: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-pelican.png',
                 iconSize: [52, 52]
             }),
             remnant: L.icon({
                 iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-remnant.png',
                 iconSize: [52, 52]
             }),
-            creature: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-creature.png',
-                iconSize: [52, 52]
-            }),
-            humpback: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-humpback.png',
-                iconSize: [52, 52]
-            }),
-            orca: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-orca.png',
+            whale: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-whale.png',
                 iconSize: [52, 52]
             }),
             shark: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-shark.png',
-                iconSize: [52, 52]
-            }),
-            giantsquid: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-giantsquid.png',
-                iconSize: [52, 52]
-            }),
-            dolphin: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-dolphin.png',
-                iconSize: [52, 52]
-            }),
-            mantaray: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-mantaray.png',
-                iconSize: [52, 52]
-            }),
-            flyingfish: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-flyingfish.png',
-                iconSize: [52, 52]
-            }),
-            swordfish: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-swordfish.png',
-                iconSize: [52, 52]
-            }),
-            pelican: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-pelican.png',
-                iconSize: [52, 52]
-            }),
-            puffin: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-puffin.png',
-                iconSize: [52, 52]
-            }),
-            beluga: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-beluga.png',
-                iconSize: [52, 52]
-            }),
-            kraken: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-kraken.png',
-                iconSize: [52, 52]
-            }),
-            deer: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-deer.png',
-                iconSize: [52, 52]
-            }),
-            squirrel: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-squirrel.png',
-                iconSize: [52, 52]
-            }),
-            lizard: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-lizard.png',
-                iconSize: [52, 52]
-            }),
-            bear: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-bear.png',
-                iconSize: [52, 52]
-            }),
-            seal: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-seal.png',
-                iconSize: [52, 52]
-            }),
-            penguin: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-penguin.png',
-                iconSize: [52, 52]
-            }),
-            crab: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-crab.png',
-                iconSize: [52, 52]
-            }),
-            frog: L.icon({
-                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/hiddendepths/icon-frog.png',
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/submerged/icon-shark.png',
                 iconSize: [52, 52]
             })
         };
@@ -331,7 +280,7 @@
         // 6. Location Database
         const locations = [
             // Home
-            // { id: "home", name: "Home", icon: "home", type: "home", y: add, x: add, image: "" }, //
+            { id: "home", name: "Home", icon: "home", type: "home", y: 384, x: 455, image: "" }
             // Hotels
             // { id: "hotel-1", name: "Hotel 1", icon: "hotel", type: "hotel", y: add, x: add, image: "" }, //
             // Supplies
