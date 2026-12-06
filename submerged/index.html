@@ -413,6 +413,18 @@
             if (!urlFilters || urlFilters.includes(key)) {
                 groupInfo.group.addTo(map);
             }
+
+            // Add DLC filter tracking list
+        Object.keys(dlcGroups).forEach(key => {
+            const dlcInfo = dlcGroups[key];
+            layerControls[dlcInfo.name] = dlcInfo.group;
+
+            if (urlDlc && urlDlc.includes(key)) {
+                dlcInfo.group.addTo(map);
+            } else if (!urlFilters && !urlDlc) {
+                // By default display all DLC filters on initial load
+                dlcInfo.group.addTo(map);
+            }
         });
 
         // Add Leaflet Layer Control
@@ -424,10 +436,15 @@
         // 10. Functions to Handle URL State & Copying
         function updateURL() {
             const activeFilters = Object.keys(filterGroups).filter(key => map.hasLayer(filterGroups[key].group));
+            const activeDlcs = Object.keys(dlcGroups).filter(key => map.hasLayer(dlcGroups[key].group));
             const params = new URLSearchParams();
 
             if (activeFilters.length > 0 && activeFilters.length < Object.keys(filterGroups).length) {
                 params.set('filters', activeFilters.join(','));
+            }
+
+            if (activeDlcs.length > 0 && activeDlcs.length < Object.keys(dlcGroups).length) {
+                params.set('dlc', activeDlcs.join(','));
             }
 
             if (currentOpenMarkerId) {
@@ -444,7 +461,7 @@
             url.searchParams.set('marker', markerId);
             
             navigator.clipboard.writeText(url.toString()).then(() => {
-                alert('Shareable link copied to the Diary!');
+                alert('Shareable link copied to the Journal!');
             }).catch(err => {
                 console.error('Error copying link: ', err);
             });
@@ -454,9 +471,14 @@
         if (urlMarkerId && markerRegistry[urlMarkerId]) {
             const target = markerRegistry[urlMarkerId];
             
-            // Ensure the parent layer group is visible
-            if (!map.hasLayer(filterGroups[target.type].group)) {
+            // Ensure target category layer group is visible
+            if (filterGroups[target.type] && !map.hasLayer(filterGroups[target.type].group)) {
                 filterGroups[target.type].group.addTo(map);
+            }
+
+            // Ensure target DLC tracking layer group is visible if applicable
+            if (target.dlc && dlcGroups[target.dlc] && !map.hasLayer(dlcGroups[target.dlc].group)) {
+                dlcGroups[target.dlc].group.addTo(map);
             }
 
             map.setView(target.coords, 1);
