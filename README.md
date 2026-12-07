@@ -16,7 +16,16 @@ Hello, welcome to my Interactive Maps website, which you can just remember as Wa
 <a href="https://github.com/warrenwoodhouse/maps/graphs/contributors" target="_blank"><img src="https://img.shields.io/github/contributors/warrenwoodhouse/maps?style=for-the-badge&logo=leaflet&labelColor=ff0000&color=grey"></a>
 
 ## Powered By
-<a href="https://www.leafletjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/button-poweredbyleaflet.png"></a>
+<a href="https://www.leafletjs.com/" target="_blank"><img height="100px" width="100px" src="https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/button-poweredbyleaflet.png"></a>
+
+Add this unique Powered By Button to your own Leaflet pages by copying the code below:
+
+```
+<!-- Leaflet Powered By Button -->
+<!-- Author: Warren Woodhouse - github.com/warrenwoodhouse -->
+<!-- Documentation URL: warrenwoodhouse.github.io/buttons/poweredby/leaflet -->
+<a href="https://www.leafletjs.com/" target="_blank"><img height="100px" width="100px" src="https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/button-poweredbyleaflet.png"></a>
+```
 
 # Information
 ## About
@@ -28,8 +37,15 @@ Since 2001, my blog grew to include game guides, tutorials and maps by the late 
 * greyed out means it’s part of the same item
 * WIP means Work in Progress, not 100% ready so expect errors and issues with these
 
-# Documentations & Plugins
+# Documentations
 [CLICK HERE](https://github.com/warrenwoodhouse/maps/wiki/Documentation-&-Plugins) to see Documentations & Plugins for Leaflet maps that are available on my Warren Maps Wiki. These include scripts for allowing your maps to work on Amazon Silk along with various other data structures.
+
+## Pages - Documentations
+* [Installation Instructions](https://warrenwoodhouse.github.io/docs/installation)
+* [Plugins Documentation](https://warrenwoodhouse.github.io/docs/plugins)
+* [Usage Policy](https://warrenwoodhouse.github.io/docs/usage)
+* [Embedding Instructions](https://github.com/warrenwoodhouse/maps/blob/main/embed.md)
+* [Amazon Silk Plugin for Leaflet Compatibility Guide](https://github.com/warrenwoodhouse/maps/blob/main/wiki/Amazon-Silk-Compatibility.md)
 
 ## Plugins
 * [Amazon Silk Plugin for Leaflet](https://github.com/warrenwoodhouse/maps/tree/main/plugins/amazonsilk)
