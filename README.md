@@ -41,9 +41,9 @@ Since 2001, my blog grew to include game guides, tutorials and maps by the late 
 [CLICK HERE](https://github.com/warrenwoodhouse/maps/wiki/Documentation-&-Plugins) to see Documentations & Plugins for Leaflet maps that are available on my Warren Maps Wiki. These include scripts for allowing your maps to work on Amazon Silk along with various other data structures.
 
 ## Pages - Documentations
-* [Installation Instructions](https://warrenwoodhouse.github.io/docs/installation)
-* [Plugins Documentation](https://warrenwoodhouse.github.io/docs/plugins)
-* [Usage Policy](https://warrenwoodhouse.github.io/docs/usage)
+* [Installation Instructions](https://warrenwoodhouse.github.io/maps/docs/installation)
+* [Plugins Documentation](https://warrenwoodhouse.github.io/maps/docs/plugins)
+* [Usage Policy](https://warrenwoodhouse.github.io/maps/docs/usage)
 * [Embedding Instructions](https://github.com/warrenwoodhouse/maps/blob/main/embed.md)
 * [Amazon Silk Plugin for Leaflet Compatibility Guide](https://github.com/warrenwoodhouse/maps/blob/main/wiki/Amazon-Silk-Compatibility.md)
 
