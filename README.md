@@ -44,7 +44,7 @@ Since 2001, my blog grew to include game guides, tutorials and maps by the late 
 * [Installation Instructions](https://warrenwoodhouse.github.io/maps/docs/installation)
 * [Plugins Documentation](https://warrenwoodhouse.github.io/maps/docs/plugins)
 * [Usage Policy](https://warrenwoodhouse.github.io/maps/docs/usage)
-* [Embedding Instructions](https://github.com/warrenwoodhouse/maps/blob/main/embed.md)
+* [Embedding Instructions](https://warrenwoodhouse.github.io/maps/embed)
 * [Amazon Silk Plugin for Leaflet Compatibility Guide](https://github.com/warrenwoodhouse/maps/blob/main/wiki/Amazon-Silk-Compatibility.md)
 
 ## Plugins
