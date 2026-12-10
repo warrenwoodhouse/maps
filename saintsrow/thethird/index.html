@@ -1,0 +1,565 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    
+<!-- ICONS META DATA -->
+<link rel="icon" href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" type="image/ico"/>
+<link rel="shortcut icon" href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" type="image/ico"/>
+
+<!-- OPENGRAPH META DATA -->
+<meta name="og:title" content="Saints Row: The Third Remastered Interactive Map - Maps - Warren Woodhouse">
+<meta name="og:type" content="application">
+<meta name="og:url" content="https://warrenwoodhouse.github.io/maps/saintsrow/thethird">
+<meta name="og:image" content="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico">
+<meta name="og:site_name" content="Saints Row: The Third Remastered Interactive Map - Maps - Warren Woodhouse">
+<meta name="og:description" content="An interactive map for the game Saints Row: The Third, complete with points of interests, landmarks, collectibles, activities, instances, DLC collectibles, gang operations, beta map content and more.">
+<script type="application/ld+json">{"@context":"https://schema.org/","@type":"Application","name":"Saints Row: The Third Remastered Interactive Map - Maps - Warren Woodhouse","url":"https://warrenwoodhouse.github.io/maps/saintsrow/thethird"}</script>
+
+<!-- APPLE META DATA -->
+<meta name="apple-mobile-web-app-title" content="Saints Row: The Third Remastered Map">
+<!-- New in iOS6 -->
+<link rel="apple-mobile-web-app" href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="mask-icon" href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" color="#000000">
+<meta name="theme-color" content="#090909-gradient" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000-translucent" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="https://warrenwoodhouse.github.io/site/site.webmanifest" crossorigin="use-credentials" id="manifest-link" />
+<link rel="icon" type="image/ico" href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" sizes="96x96" />
+<meta name="apple-mobile-web-app-status-bar-style" content="#000000">
+<meta name="apple-touch-fullscreen" content="yes">
+<link href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" rel="apple-touch-icon" type="image/ico">
+<link href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" rel="apple-ipad-icon" type="image/ico" sizes="72x72">
+<link href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" rel="apple-touch-startup-image" type="image/ico" sizes="152x152">
+<link rel="mask-icon" href="https://warrenwoodhouse.github.io/maps/saintsrow/thethird/favicon.ico" type="image/ico"/>
+
+<!-- MICROSOFT META DATA -->
+<meta name="mssmarttagspreventparsing" content="true">
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+<meta name="msapplication-starturl" content="https://warrenwoodhouse.github.io/maps/saintsrow/thethird">
+<meta name="msapplication-window" content="width=800;height=600">
+<meta name="msapplication-navbutton-color" content="#000000">
+<meta name="application-name" content="Saints Row: The Third Remastered Map">
+<meta name="msapplication-tooltip" content="An interactive map for the game Saints Row: The Third, complete with points of interests, landmarks, collectibles, activities, instances, DLC collectibles, gang operations, beta map content and more.">
+<meta name="msapplication-task" content="name=About;action-uri=https://warrenwoodhouse.blogspot.com/p/about.html;icon-uri=https://warrenwoodhouse.blogspot.com/favicon.ico">
+<meta name="news_keywords" content="Saints Row: The Third Interactive Map, Saints Row: The Third: The Full Package Interactive Map, Saints Row: The Third Remastered Interactive Map, saintsrowthethird, #SRTT, srtt, #SaintsRowTheThird, #SaintsRowTheThirdTheFullPackage, #SaintsRowTheThirdRemastered, #SRTTR, #SRTTTFP, #warrenwoodhouse, warrenwoodhouse, Warren Woodhouse, gaming, game maps, interactive maps">
+  
+  <title>Saints Row: The Third Remastered Interactive Map - Maps - Warren Woodhouse</title>
+  <meta name="description" content="An An interactive map for the game Saints Row: The Third, complete with points of interests, landmarks, collectibles, activities, instances, DLC collectibles, gang operations, beta map content and more.">
+  <meta name="keywords" content="Saints Row: The Third Interactive Map, Saints Row: The Third: The Full Package Interactive Map, Saints Row: The Third Remastered Interactive Map, saintsrowthethird, #SRTT, srtt, #SaintsRowTheThird, #SaintsRowTheThirdTheFullPackage, #SaintsRowTheThirdRemastered, #SRTTR, #SRTTTFP, #warrenwoodhouse, warrenwoodhouse, Warren Woodhouse, gaming, game maps, interactive maps, free maps, interactive maps, game guides">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000000;
+        }
+        #map {
+            width: 100vw;
+            height: 100vh;
+            background-color: #111;
+            font-size: 20px;
+        }
+        .filterControls {
+            font-size: 19px;
+        }
+        .leaflet-popup-content-wrapper {
+            background: #ffffff;
+            color: #000000;
+            border: 1px solid #000000;
+            border-radius: 4px;
+            font-size: 19px;
+            max-width: 350px;
+        }
+        .leaflet-popup-tip {
+            background: #ffffff;
+            font-size: 19px;
+        }
+        .popup-image {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        .popup-video {
+            width: 300px;
+            height: 170px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        .popup-text {
+            margin: 8px 0;
+        }
+        .popup-text strong {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 4px;
+        }
+        .popup-text small {
+            display: block;
+            color: #666;
+            font-size: 14px;
+        }
+        .share-btn {
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: #111;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 19px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .share-btn:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <p style="color:white; margin: 10px;">Saints Row: The Third Remastered Interactive Map - Maps - Warren Woodhouse</p>
+    <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
+    <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
+    <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // 1. Define Map Dimensions
+        const mapWidth = 2000;
+        const mapHeight = 1571;
+
+        // 2. Initialize Map with CRS.Simple (for flat images instead of globes)
+        const map = L.map('map', {
+            crs: L.CRS.Simple,
+            minZoom: -1,
+            maxZoom: 3
+        });
+
+        // 3. Set Bounds [Bottom-Left, Top-Right]
+        const bounds = [[0, 0], [mapHeight, mapWidth]];
+
+        // 4. Load the 2000x1571 Image Overlay
+        L.imageOverlay('https://raw.githubusercontent.com/warrenwoodhouse/maps/main/saintsrow/thethird/map.png', bounds).addTo(map);
+        map.fitBounds(bounds);
+
+        // 5. Create Layer Groups for Filters
+        const filterGroups = {
+            poi: { name: "Point of Interest", group: L.layerGroup() },
+            clothing: { name: "Clothing Stores", group: L.layerGroup() },
+            weapon: { name: "Weapon Stores", group: L.layerGroup() },
+            tattoo: { name: "Tattoo Parlours", group: L.layerGroup() },
+            mechanic: { name: "Mechanic Stores", group: L.layerGroup() },
+            surgery: { name: "Surgeries", group: L.layerGroup() },
+            crib: { name: "Cribs", group: L.layerGroup() },
+            tunnel: { name: "Tunnels", group: L.layerGroup() },
+            bridge: { name: "Bridges", group: L.layerGroup() },
+            island: { name: "Islands", group: L.layerGroup() },
+            district: { name: "Districts", group: L.layerGroup() },
+            church: { name: "Churches", group: L.layerGroup() },
+            landmark: { name: "Landmarks", group: L.layerGroup() },
+            easteregg: { name: "Easter Eggs", group: L.layerGroup() },
+            stuntjump: { name: "Stunt Jumps", group: L.layerGroup() },
+            assassination: { name: "Assassination Targets", group: L.layerGroup() },
+            vehicletheft: { name: "Vehicle Thefts", group: L.layerGroup() },
+            police: { name: "Police Stations", group: L.layerGroup() },
+            fire: { name: "Fire Departments", group: L.layerGroup() },
+            hospital: { name: "Hospitals", group: L.layerGroup() },
+            military: { name: "Steelport Brigade and Air Cavalry", group: L.layerGroup() },
+            stag: { name: "STAG Initiative", group: L.layerGroup() },
+            morningstar: { name: "Morningstar", group: L.layerGroup() },
+            decker: { name: "Deckers", group: L.layerGroup() },
+            luchadore: { name: "Luchadores", group: L.layerGroup() },
+            saint: { name: "Third Street Saints", group: L.layerGroup() },
+            gas: { name: "Gas Stations", group: L.layerGroup() },
+            government: { name: "Government", group: L.layerGroup() },
+            lake: { name: "Lakes", group: L.layerGroup() },
+            bay: { name: "Bays", group: L.layerGroup() },
+            river: { name: "Rivers", group: L.layerGroup() },
+            park: { name: "Parks", group: L.layerGroup() },
+            route: { name: "Interisland Routes", group: L.layerGroup() },
+            barnstorming: { name: "Barnstorming", group: L.layerGroup() },
+            genki: { name: "Professor Genki’s Super Ethical Reality Climax", group: L.layerGroup() },
+            power: { name: "Power Stations", group: L.layerGroup() },
+            station: { name: "El-Train Stations", group: L.layerGroup() },
+            airport: { name: "Airports", group: L.layerGroup() },
+            shortcut: { name: "Shortcuts", group: L.layerGroup() },
+            bank: { name: "Banks", group: L.layerGroup() },
+            insurance: { name: "Insurance Fraud", group: L.layerGroup() },
+            trafficking: { name: "Trafficking", group: L.layerGroup() },
+            heli: { name: "Heli Assault", group: L.layerGroup() },
+            escort: { name: "Escort", group: L.layerGroup() },
+            trail: { name: "Trail Blazing", group: L.layerGroup() },
+            mayhem: { name: "Mayhem", group: L.layerGroup() },
+            tank: { name: "Tank Mayhem", group: L.layerGroup() },
+            snatch: { name: "Snatch", group: L.layerGroup() },
+            guardian: { name: "Guardian Angel", group: L.layerGroup() },
+            drug: { name: "Drug Package", group: L.layerGroup() },
+            money: { name: "Money Pallet", group: L.layerGroup() },
+            doll: { name: "Sex Doll", group: L.layerGroup() },
+            photo: { name: "Photo Op", group: L.layerGroup() },
+            gangop: { name: "Gang Operation", group: L.layerGroup() },
+            cameraman: { name: "Cameraman", group: L.layerGroup() },
+            clapperboard: { name: "Clapper Board", group: L.layerGroup() },
+            rooftopmascot: { name: "Rooftop Mascot", group: L.layerGroup() },
+            apocalypsegenki: { name: "Apocalypse Genki", group: L.layerGroup() },
+            sexykittenyarngasm: { name: "Sexy Kitten Yarngasm", group: L.layerGroup() },
+            sadpandaskyblazing: { name: "Sad Panda Skyblazing", group: L.layerGroup() },
+            trophy: { name: "Trophies & Achievements", group: L.layerGroup() }
+        };
+
+        // Tracking Filters for Categories
+        const catGroups = {
+            collectible: { name: "Collectibles", group: L.layerGroup() },
+            activity: { name: "Activities", group: L.layerGroup() },
+            diversion: { name: "Diversions", group: L.layerGroup() },
+            instance: { name: "Instances", group: L.layerGroup() },
+            store: { name: "Stores", group: L.layerGroup() }
+        };
+
+        // DLCs & Editions Tracking Filters
+        const dlcGroups = {
+            beta: { name: "Beta Content & Cut Content", group: L.layerGroup() },
+            genkibowlvii: { name: "DLC: Genki Bowl VII", group: L.layerGroup() },
+            gangstasinspace: { name: "DLC: Gangstas in Space", group: L.layerGroup() },
+            thetroublewithclones: { name: "DLC: The Trouble With Clones…", group: L.layerGroup() }
+        };
+
+        // Create custom icons for each marker type
+        const customIcons = {
+            poi: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-poi.png',
+                iconSize: [52, 52]
+            }),
+            airport: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-airport.png',
+                iconSize: [52, 52]
+            }),
+            crib: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-crib.png',
+                iconSize: [52, 52]
+            }),
+            church: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-church.png',
+                iconSize: [52, 52]
+            }),
+            park: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-park.png',
+                iconSize: [52, 52]
+            }),
+            parking: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-parking.png',
+                iconSize: [52, 52]
+            }),
+            bridge: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-bridge.png',
+                iconSize: [52, 52]
+            }),
+            tunnel: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-tunnel.png',
+                iconSize: [52, 52]
+            }),
+            power: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-power.png',
+                iconSize: [52, 52]
+            }),
+            chopshop: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-chopshop.png',
+                iconSize: [52, 52]
+            }),
+            collectible: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-collectible.png',
+                iconSize: [52, 52]
+            }),
+            escort: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-escort.png',
+                iconSize: [52, 52]
+            }),
+            insurance: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-insurance.png',
+                iconSize: [52, 52]
+            }),
+            assassination: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-assassination.png',
+                iconSize: [52, 52]
+            }),
+            vehicletheft: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-vehicletheft.png',
+                iconSize: [52, 52]
+            }),
+            gangop: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-gangop.png',
+                iconSize: [52, 52]
+            }),
+            trophy: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/icons/icon-trophy.png',
+                iconSize: [52, 52]
+            }),
+            guardian: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-guardian.png',
+                iconSize: [52, 52]
+            }),
+            sadpanda: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-genkibowlvii-sadpandaskyblazing.png',
+                iconSize: [52, 52]
+            }),
+            sexykitten: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-genkibowlvii-sexykittenyarngasm.png',
+                iconSize: [52, 52]
+            }),
+            apocalypsegenki: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-genkibowlvii-apocalypsegenki.png',
+                iconSize: [52, 52]
+            }),
+            superethicalpropportunity: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-genkibowlvii-superethicalpropportunity.png',
+                iconSize: [52, 52]
+            }),
+            government: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-government.png',
+                iconSize: [52, 52]
+            }),
+            lake: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-lake.png',
+                iconSize: [52, 52]
+            }),
+            bay: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-bay.png',
+                iconSize: [52, 52]
+            }),
+            river: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-river.png',
+                iconSize: [52, 52]
+            }),
+            station: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-station.png',
+                iconSize: [52, 52]
+            }),
+            store: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-store.png',
+                iconSize: [52, 52]
+            }),
+            tattoo: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-tattoo.png',
+                iconSize: [52, 52]
+            }),
+            weapon: L.icon({
+                iconUrl: 'https://warrenwoodhouse.github.io/maps/saintsrow/thethird/icon-weaponstore.png',
+                iconSize: [52, 52]
+            })
+        };
+
+        // 6. Location Database
+        const locations = [
+            // Points of Interest
+            // Power Stations
+           { id: "power-1", name: "Steelport Power & Light", icon: "power", type: "power", y: 877, x: 209, image: "" },
+           { id: "power-2", name: "Steelport Power & Light", icon: "power", type: "power", y: 1068, x: 352, image: "" },
+           { id: "power-3", name: "Steelport Power & Light", icon: "power", type: "power", y: 190, x: 982, image: "" },
+           { id: "power-4", name: "Steelport Power & Light", icon: "power", type: "power", y: 543, x: 1241, image: "" },
+           { id: "power-5", name: "Steelport Power & Light", icon: "power", type: "power", y: 891, x: 1632, image: "" },
+           { id: "power-6", name: "Steelport Power & Light", icon: "power", type: "power", y: 1229, x: 1843, image: "" },
+           { id: "power-7", name: "Steelport Power & Light", icon: "power", type: "power", y: 510, x: 720, image: "" },
+           { id: "power-8", name: "Steelport Power & Light", icon: "power", type: "power", y: 334, x: 414, image: "" },
+           // El-Train Stations
+           { id: "station-1", name: "Sunset Park Station", icon: "station", type: "station", y: 627, x: 1265, image: "" },
+           { id: "station-2", name: "Loren Square Station", icon: "station", type: "station", y: 882, x: 1006, image: "" },
+           // Airports
+           { id: "airport", name: "Wesley Cutter International Airport", icon: "airport", type: "airport", y: 1295, x: 1616, image: "" },
+           // Parks
+           { id: "park-1", name: "Sunset Park", icon: "park", type: "park", y: 468, x: 1043, image: "" },
+           { id: "park-2", name: "Blackbeard’s Outcrop", icon: "park", type: "park", y: 1249, x: 1037, image: "" }
+            // Cribs
+            // Missions
+            // Stores
+            // Collectibles
+            // Activities
+            // Instances
+            // Diversions
+            // Assassinations
+            // Easter Eggs
+            // DLCs
+            // Genki Bowl VII DLC
+            // Gangstas in Space DLC
+            // The Trouble With Clones... DLC
+        ];
+
+        // 6. Registry to look up markers by ID
+        const markerRegistry = {};
+        let currentOpenMarkerId = null;
+
+        // 7. Initialize URL Parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlMarkerId = urlParams.get('marker');
+        const urlFilters = urlParams.get('filters') ? urlParams.get('filters').split(',') : null;
+        const urlDlc = urlParams.get('dlc') ? urlParams.get('dlc').split(',') : null;
+        const urlSub = urlParams.get('group') ? urlParams.get('group').split(',') : null;
+
+        // 8. Add Markers & Populate Layer Groups
+        locations.forEach(loc => {
+            const popupContent = `
+                <div>
+                    ${loc.image ? `<img src="${loc.image}" alt="${loc.name}" class="popup-image" onerror="this.style.display='none'">` : ''}
+                    ${loc.video ? `<iframe width="300px" height="170px" src="${loc.video}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="popup-video" onerror="this.style.display='none'"></iframe>` : ''}
+                    <div class="popup-text">
+                        <strong>${loc.name}</strong>
+                        <strong>ID: ${loc.id}</strong>
+                        <strong>Description: ${loc.description}</strong>
+                    ${loc.category ? `<strong>Category: ${loc.cat}</strong>` : ''}
+                    </div>
+                    ${loc.dlc ? `<strong>DLC Related: ${loc.dlc}</strong>` : ''}
+                    </div>
+                    <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
+                </div>
+            `;
+
+            const marker = L.marker([loc.y, loc.x], { icon: customIcons[loc.icon] }, { icon: customIcons[loc.type] }).bindPopup(popupContent);
+            markerRegistry[loc.id] = { marker, type: loc.type, category: loc.category, dlc: loc.dlc, coords: [loc.y, loc.x] };
+
+            // Add marker to category filter group
+            if (filterGroups[loc.type]) {
+                marker.addTo(filterGroups[loc.type].group);
+            }
+
+            // Add marker to Category filter tracking group if specified
+            if (loc.category && catGroups[loc.category]) {
+                marker.addTo(catGroups[loc.category].group);
+            }
+
+            // Add marker to DLC filter tracking group if specified
+            if (loc.dlc && dlcGroups[loc.dlc]) {
+                marker.addTo(dlcGroups[loc.dlc].group);
+            }
+
+            // Update URL when a marker popup is opened/closed
+            marker.on('popupopen', () => {
+                currentOpenMarkerId = loc.id;
+                updateURL();
+            });
+
+            marker.on('popupclose', () => {
+                if (currentOpenMarkerId === loc.id) {
+                    currentOpenMarkerId = null;
+                    updateURL();
+                }
+            });
+        });
+
+        // 9. Apply Active Filter Groups to Map
+        const layerControls = {};
+        Object.keys(filterGroups).forEach(key => {
+            const groupInfo = filterGroups[key];
+            layerControls[groupInfo.name] = groupInfo.group;
+
+            // If filters are specified in URL, enable matching ones; otherwise enable all by default
+            if (!urlFilters || urlFilters.includes(key)) {
+                groupInfo.group.addTo(map);
+            }
+        });
+
+            // Add DLC filter tracking list
+        Object.keys(dlcGroups).forEach(key => {
+            const dlcInfo = dlcGroups[key];
+            layerControls[dlcInfo.name] = dlcInfo.group;
+
+            if (urlDlc && urlDlc.includes(key)) {
+                dlcInfo.group.addTo(map);
+            } else if (!urlFilters && !urlDlc) {
+                // By default display all DLC filters on initial load
+                dlcInfo.group.addTo(map);
+            }
+        });
+
+            // Add Category filter tracking list
+        Object.keys(catGroups).forEach(key => {
+            const catInfo = catGroups[key];
+            layerControls[catInfo.name] = dlcInfo.group;
+
+            if (urlCat && urlCat.includes(key)) {
+                catInfo.group.addTo(map);
+            } else if (!urlFilters && !urlCat) {
+                // By default display all Category filters on initial load
+                catInfo.group.addTo(map);
+            }
+        });
+
+        // Add Leaflet Layer Control
+        L.control.layers(null, layerControls, { collapsed: true }).addTo(map);
+
+        // Listen for filter toggle events to sync URL
+        map.on('overlayadd overlayremove', updateURL);
+
+        // 10. Functions to Handle URL State & Copying
+        function updateURL() {
+            const activeFilters = Object.keys(filterGroups).filter(key => map.hasLayer(filterGroups[key].group));
+            const activeDlcs = Object.keys(dlcGroups).filter(key => map.hasLayer(dlcGroups[key].group));
+            const activeCats = Object.keys(catGroups).filter(key => map.hasLayer(catGroups[key].group));
+            const params = new URLSearchParams();
+
+            if (activeFilters.length > 0 && activeFilters.length < Object.keys(filterGroups).length) {
+                params.set('filters', activeFilters.join(','));
+            }
+
+            if (activeDlcs.length > 0 && activeDlcs.length < Object.keys(dlcGroups).length) {
+                params.set('dlc', activeDlcs.join(','));
+            }
+
+            if (activeCats.length > 0 && activeCats.length < Object.keys(catGroups).length) {
+                params.set('category', activeCats.join(','));
+            }
+
+            if (currentOpenMarkerId) {
+                params.set('marker', currentOpenMarkerId);
+            }
+
+            const queryString = params.toString();
+            const newUrl = queryString ? `${window.location.pathname}?${queryString}` : window.location.pathname;
+            window.history.replaceState({}, '', newUrl);
+        }
+
+        function copyShareableUrl(markerId) {
+            const url = new URL(window.location.href);
+            url.searchParams.set('marker', markerId);
+            
+            navigator.clipboard.writeText(url.toString()).then(() => {
+                alert('Shareable link copied to the GPS!');
+            }).catch(err => {
+                console.error('Error copying link: ', err);
+            });
+        }
+
+        // 11. Initial View & Deep Linking Setup
+        if (urlMarkerId && markerRegistry[urlMarkerId]) {
+            const target = markerRegistry[urlMarkerId];
+            
+            // Ensure target category layer group is visible
+            if (filterGroups[target.type] && !map.hasLayer(filterGroups[target.type].group)) {
+                filterGroups[target.type].group.addTo(map);
+            }
+
+            // Ensure target DLC tracking layer group is visible if applicable
+            if (target.dlc && dlcGroups[target.dlc] && !map.hasLayer(dlcGroups[target.dlc].group)) {
+                dlcGroups[target.dlc].group.addTo(map);
+            }
+
+            // Ensure target Category tracking layer group is visible if applicable
+            if (target.cat && catGroups[target.cat] && !map.hasLayer(catGroups[target.cat].group)) {
+                catGroups[target.cat].group.addTo(map);
+            }
+
+            map.setView(target.coords, 1);
+            target.marker.openPopup();
+        } else {
+            map.fitBounds(bounds);
+        }
+    </script>
+</body>
+</html>
