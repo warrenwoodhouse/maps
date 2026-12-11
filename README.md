@@ -49,6 +49,7 @@ Since 2001, my blog grew to include game guides, tutorials and maps by the late 
 
 ## Plugins
 * [Amazon Silk Plugin for Leaflet](https://github.com/warrenwoodhouse/maps/tree/main/plugins/amazonsilk)
+* [Map Header Plugin](https://github.com/warrenwoodhouse/maps/tree/main/plugins/header)
 
 ## Tools & Plugins by Others that are Useful
 * [MAGIC API - DEFRA Department for Environment, Food & Rural Affairs - Departments - UK Government](https://magic.defra.gov.uk/)
