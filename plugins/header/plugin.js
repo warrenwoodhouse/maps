@@ -85,14 +85,19 @@ class MapHeader extends HTMLElement {
                  .page-title {
                      font-size: 0.875rem;
                  }
+
+                 .header-heading {
+                 color: white;
+                 margin: 10px;
+                 position: absolute;
+                 }
              }
          `;
-          <div style="position: absolute" class="map-heading">
-               <div class="map-heading">
+          <div class="header-heading">
                <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
                <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
                <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
-               </div>
+               <p style="margin: 10px;"><a href="https://www.leafletjs.com/" target="_blank"><img height="100px" width="100px" src="https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/button-poweredbyleaflet.png"></a></p>
           </div>
                
          const header = document.createElement('header');
