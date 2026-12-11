@@ -34,7 +34,7 @@ Warren Maps began as a simple idea: to bring static drawn maps to my gaming site
 Since 2001, my blog grew to include game guides, tutorials and maps by the late part of the year. In 2007, I set up a blog called Real Filming Locations which includes real life locations from films, tv series and video games. I’ve expanded my blog to include interactive maps built using Google MyMaps. On the 12th September 2012, Piczo closed down permanently. By then, my blog was already fully migrated to Webs/Freewebs. Webs closed down in 2023 and my site by then already moved to Blogger and GitHub.
 
 ## Denotes
-* greyed out means it’s part of the same item
+* greyed out means it’s part of the same map, such as a separate area making things easier for you to navigate
 * WIP means Work in Progress, not 100% ready so expect errors and issues with these
 
 # Documentations
@@ -50,6 +50,9 @@ Since 2001, my blog grew to include game guides, tutorials and maps by the late 
 ## Plugins
 * [Amazon Silk Plugin for Leaflet](https://github.com/warrenwoodhouse/maps/tree/main/plugins/amazonsilk)
 * [Map Header Plugin](https://github.com/warrenwoodhouse/maps/tree/main/plugins/header)
+
+## Pull Requests
+* [Sticky Header Plugin](https://github.com/warrenwoodhouse/maps/pull/9)
 
 ## Tools & Plugins by Others that are Useful
 * [MAGIC API - DEFRA Department for Environment, Food & Rural Affairs - Departments - UK Government](https://magic.defra.gov.uk/)
