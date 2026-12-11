@@ -28,7 +28,7 @@ class MapHeader extends HTMLElement {
                  width: 100%;
                  min-height: 72px;
                  padding: 0.75rem clamp(1rem, 3vw, 2rem);
-                 background: #ffffff;
+                 background: #ff0000;
                  border-bottom: 1px solid #e5e7eb;
                  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
                  color: #161616;
@@ -87,7 +87,14 @@ class MapHeader extends HTMLElement {
                  }
              }
          `;
-
+          <div style="position: absolute" class="map-heading">
+               <div class="map-heading">
+               <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
+               <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
+               <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
+               </div>
+          </div>
+               
          const header = document.createElement('header');
          header.className = 'banner';
 
