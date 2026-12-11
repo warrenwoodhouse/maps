@@ -34,6 +34,11 @@ class MapHeader extends HTMLElement {
                  color: #161616;
              }
 
+             .heading {
+                 margin: 10px;
+                 color: #ffffff;
+             }
+
              .brand {
                  display: inline-flex;
                  flex: 0 0 auto;
@@ -93,12 +98,11 @@ class MapHeader extends HTMLElement {
                  }
              }
          `;
-          <div class="header-heading">
-               <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
-               <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
-               <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
-               <p style="margin: 10px;"><a href="https://www.leafletjs.com/" target="_blank"><img height="100px" width="100px" src="https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/button-poweredbyleaflet.png"></a></p>
-          </div>
+          
+          const heading = document.createElement('heading');
+          heading.className = 'heading';
+          heading.textContent = '<p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p><p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p><p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p><p style="margin: 10px;"><a href="https://www.leafletjs.com/" target="_blank"><img height="100px" width="100px" src="https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/button-poweredbyleaflet.png"></a></p>';
+          heading.append(heading);
                
          const header = document.createElement('header');
          header.className = 'banner';
@@ -127,7 +131,7 @@ class MapHeader extends HTMLElement {
          nav.append(allMaps);
 
          this.shadowRoot.replaceChildren(style, header);
-         header.append(brand, title, nav);
+         header.append(brand, title, heading, nav);
      }
 }
 
