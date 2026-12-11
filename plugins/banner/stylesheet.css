@@ -1,0 +1,15 @@
+.banner {
+  position: sticky;
+  top: 0;
+  padding: 40px;
+  left: 0;
+  padding-bottom: 70px;
+  width: 100%;
+  z-index: 100;
+  background-color: #ffffff;
+}
+
+/* Push page content down so it isn't hidden under the header */
+.map-header {
+  padding-top: 100px;
+}
