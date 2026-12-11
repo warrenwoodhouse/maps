@@ -19,6 +19,7 @@
                             font-weight: 700;
                             letter-spacing: 0.1em;
                             margin-bottom: 1rem;
+                            position: static;
                         }
                         .map-link {
                             display: block;
@@ -32,7 +33,7 @@
                             color: #043f77;
                         }
                     </style>
-                    <div style="position: absolute" class="map-heading">
+                    <div class="map-heading">
                     <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
                     <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
                     <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
