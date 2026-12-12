@@ -173,7 +173,8 @@ class SiteHeader extends HTMLElement {
 
         const paragraph = (before, linkText, href, after = '', imageSrc = '', imageAlt = '') => {
     const element = document.createElement('p');
-    element.style.color = 'white';
+    element.style.color = '#ffffff';
+    element.style.background = '#000000';
     element.style.margin = '10px';
 
     element.append(document.createTextNode(before));
