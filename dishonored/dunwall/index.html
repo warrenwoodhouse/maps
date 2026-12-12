@@ -5,32 +5,92 @@
     <link rel="icon" type="image/x-icon" href="https://warrenwoodhouse.blogspot.com/favicon.ico">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <style>
+        html {
+            height: 100%;
+            margin: 0;
+        }
         body {
+            height: 100%;
             margin: 0;
             padding: 0;
             background-color: #000000;
+            display: flex;
+            flex-direction: column;
         }
         #map {
-            width: 100vw;
-            height: 100vh;
-            background-color: #111; /* Dark background for off-map areas */
+            width: 100%;
+            height: auto;
+            background-color: #111;
+            font-size: 20px;
+            flex: 1;
+            min-height: 0;
+        }
+        .filterControls {
+            font-size: 19px;
         }
         .leaflet-popup-content-wrapper {
             background: #ffffff;
             color: #000000;
             border: 1px solid #000000;
             border-radius: 4px;
-            font-size: 20px;
+            font-size: 19px;
+            max-width: 350px;
         }
         .leaflet-popup-tip {
             background: #ffffff;
+            font-size: 19px;
+        }
+        .popup-image {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        .popup-video {
+            width: 300px;
+            height: 170px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            max-height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        .popup-text {
+            margin: 8px 0;
+        }
+        .popup-text strong {
+            display: block;
             font-size: 18px;
+            margin-bottom: 4px;
+        }
+        .popup-text small {
+            display: block;
+            color: #666;
+            font-size: 14px;
+        }
+        .share-btn {
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: #111;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 19px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .share-btn:hover {
+            background-color: #333;
         }
     </style>
 </head>
 <body>
-    <p style="color:white;">City of Dunwall Map - Dishonored Interactive Map - Maps - Warren Woodhouse</p>
-    <p style="color:white;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps">CLICK HERE</a> to see more Interactive Maps.</p>
+    <script src="https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js"></script>
+    <site-header brand="maps" data-brand="dishonored"></site-header>
 
     <div id="map"></div>
 
@@ -43,7 +103,7 @@
         // 2. Initialize Map with CRS.Simple (for flat images instead of globes)
         const map = L.map('map', {
             crs: L.CRS.Simple,
-            minZoom: -1,  // Allows zooming out further than the image
+            minZoom: -1,
             maxZoom: 3
         });
 
@@ -56,10 +116,12 @@
         map.fitBounds(bounds);
 
         // 5. Create Layer Groups for Filters
-        const landmarkGroup = L.layerGroup();
-        const riverGroup = L.layerGroup();
-        const districtGroup = L.layerGroup();
-        const islandGroup = L.layerGroup();
+        const filterGroups = {
+            landmark: { name: "Landmarks", group: L.layerGroup() },
+            river: { name: "Rivers", group: L.layerGroup() },
+            island: { name: "Islands", group: L.layerGroup() },
+            district: { name: "Districts", group: L.layerGroup() }
+        };
 
         // 6. Location Database
         const locations = [
@@ -86,41 +148,112 @@
             { id: "district-4", name: "Draper's Ward", type: "district", y: 713, x: 324 }
         ];
 
-        // 7. Loop Through Data to Create Markers
+        // 7. Registry to look up markers by ID
+        const markerRegistry = {};
+        let currentOpenMarkerId = null;
+
+        // 8. Initialize URL Parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlMarkerId = urlParams.get('marker');
+        const urlFilters = urlParams.get('filters') ? urlParams.get('filters').split(',') : null;
+
+        // 9. Add Markers & Populate Layer Groups
         locations.forEach(loc => {
-            // Leaflet requires [Y, X] for marker placement
-            const marker = L.marker([loc.y, loc.x])
-                .bindPopup(`<strong>${loc.name}</strong><br>Location ID: ${loc.id}`);
-            
-            // Route the marker to the correct filter group based on its type
-            if (loc.type === "landmark") {
-                marker.addTo(landmarkGroup);
-            } else if (loc.type === "district") {
-                marker.addTo(districtGroup);
-            } else if (loc.type === "river") {
-                marker.addTo(riverGroup);
-            } else if (loc.type === "island") {
-                marker.addTo(islandGroup);
+            const popupContent = `
+                <div>
+                    ${loc.image ? `<img src="${loc.image}" alt="${loc.name}" class="popup-image" onerror="this.style.display='none'">` : ''}
+                    ${loc.video ? `<iframe width="300px" height="170px" src="${loc.video}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="popup-video" onerror="this.style.display='none'"></iframe>` : ''}
+                    <div class="popup-text">
+                        <strong>${loc.name}</strong>
+                        <strong>ID: ${loc.id}</strong>
+                        <strong>Description: ${loc.description}</strong>
+                    </div>
+                    <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
+                </div>
+            `;
+
+            const marker = L.marker([loc.y, loc.x]).bindPopup(popupContent);
+            markerRegistry[loc.id] = { marker, type: loc.type, coords: [loc.y, loc.x] };
+
+            // Add marker to category filter group
+            if (filterGroups[loc.type]) {
+                marker.addTo(filterGroups[loc.type].group);
+            }
+
+            // Update URL when a marker popup is opened/closed
+            marker.on('popupopen', () => {
+                currentOpenMarkerId = loc.id;
+                updateURL();
+            });
+
+            marker.on('popupclose', () => {
+                if (currentOpenMarkerId === loc.id) {
+                    currentOpenMarkerId = null;
+                    updateURL();
+                }
+            });
+
+        // 10. Apply Active Filter Groups to Map
+        const layerControls = {};
+        Object.keys(filterGroups).forEach(key => {
+            const groupInfo = filterGroups[key];
+            layerControls[groupInfo.name] = groupInfo.group;
+
+            // If filters are specified in URL, enable matching ones; otherwise enable all by default
+            if (!urlFilters || urlFilters.includes(key)) {
+                groupInfo.group.addTo(map);
             }
         });
 
-        // 8. Add Default Layers to the Map
-        landmarkGroup.addTo(map);
-        districtGroup.addTo(map);
-        riverGroup.addTo(map);
-        islandGroup.addTo(map);
+        // Add Leaflet Layer Control
+        L.control.layers(null, layerControls, { collapsed: true }).addTo(map);
 
-        // 9. Build the Filter Control Menu
-        const filterControls = {
-            "Landmarks": landmarkGroup,
-            "Districts": districtGroup,
-            "Rivers": riverGroup,
-            "Islands": islandGroup
-        };
+        // Listen for filter toggle events to sync URL
+        map.on('overlayadd overlayremove', updateURL);
 
-        // Add the toggle menu to the top right of the map
-        L.control.layers(null, filterControls, { collapsed: false }).addTo(map);
+        // 11. Functions to Handle URL State & Copying
+        function updateURL() {
+            const activeFilters = Object.keys(filterGroups).filter(key => map.hasLayer(filterGroups[key].group));
+            const params = new URLSearchParams();
 
+            if (activeFilters.length > 0 && activeFilters.length < Object.keys(filterGroups).length) {
+                params.set('filters', activeFilters.join(','));
+            }
+
+            if (currentOpenMarkerId) {
+                params.set('marker', currentOpenMarkerId);
+            }
+
+            const queryString = params.toString();
+            const newUrl = queryString ? `${window.location.pathname}?${queryString}` : window.location.pathname;
+            window.history.replaceState({}, '', newUrl);
+        }
+
+        function copyShareableUrl(markerId) {
+            const url = new URL(window.location.href);
+            url.searchParams.set('marker', markerId);
+            
+            navigator.clipboard.writeText(url.toString()).then(() => {
+                alert('Shareable link copied to the Objectives!');
+            }).catch(err => {
+                console.error('Error copying link: ', err);
+            });
+        }
+
+        // 12. Initial View & Deep Linking Setup
+        if (urlMarkerId && markerRegistry[urlMarkerId]) {
+            const target = markerRegistry[urlMarkerId];
+            
+            // Ensure target category layer group is visible
+            if (filterGroups[target.type] && !map.hasLayer(filterGroups[target.type].group)) {
+                filterGroups[target.type].group.addTo(map);
+            }
+
+            map.setView(target.coords, 1);
+            target.marker.openPopup();
+        } else {
+            map.fitBounds(bounds);
+        }
     </script>
 </body>
 </html>
