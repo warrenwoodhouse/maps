@@ -204,7 +204,13 @@ class SiteHeader extends HTMLElement {
     introduction.append(element);
 };
 
-        paragraph('https://warrenwoodhouse.github.io/maps/plugins/header/logos/logos-${brandSlug}.png');
+        const brandName = this.getAttribute('data-brand')?.trim();
+        const brandSlug = brandName?.toLowerCase().replace(/[^a-z0-9-]/g, '');
+        if (brandName && brandSlug) {
+            const logoUrl = `https://warrenwoodhouse.github.io/maps/plugins/header/logos/logos-${brandSlug}.png`;
+            paragraph('', '', '', '', logoUrl, `${brandName} logo`);
+        }
+
         paragraph('Map by Warren Woodhouse. ', 'CLICK HERE', 'https://warrenwoodhouse.github.io/maps', ' to see more Interactive Maps.');
         paragraph('Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.');
         paragraph('Don’t forget you can scroll down on the Filters list as there are more than 50 categories available.');
