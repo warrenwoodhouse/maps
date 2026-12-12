@@ -27,10 +27,10 @@ class SiteHeader extends HTMLElement {
                 width: 100%;
                 min-height: 72px;
                 padding: 0.75rem clamp(1rem, 3vw, 2rem);
-                background: #ffffff;
+                background: #000000;
                 border-bottom: 1px solid #e5e7eb;
                 box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
-                color: #000000;
+                color: #ffffff;
             }
 
             .brand {
@@ -69,13 +69,13 @@ class SiteHeader extends HTMLElement {
                 padding: 0.5rem 0.75rem;
                 border: 1px solid #d1d5db;
                 border-radius: 0.375rem;
-                background: #ffffff;
-                color: #111827;
+                background: #000000;
+                color: #ffffff;
                 font: 500 0.95rem/1.3 system-ui, sans-serif;
             }
 
             .site-menu:focus-visible {
-                outline: 2px solid #2563eb;
+                outline: 2px solid #ffffff;
                 outline-offset: 2px;
             }
 
@@ -135,11 +135,11 @@ class SiteHeader extends HTMLElement {
         title.textContent = this.getAttribute('title')?.trim() || document.title.trim() || 'Interactive Map';
 
         const nav = document.createElement('nav');
-        nav.setAttribute('aria-label', 'Select a Map');
+        nav.setAttribute('aria-label', 'Select a Map…');
 
         const siteMenu = document.createElement('select');
         siteMenu.className = 'site-menu';
-        siteMenu.setAttribute('aria-label', 'Choose a map');
+        siteMenu.setAttribute('aria-label', 'Select a Map…');
         siteMenu.add(new Option('Loading maps…', ''));
         siteMenu.disabled = true;
         siteMenu.addEventListener('change', () => {
@@ -157,34 +157,34 @@ class SiteHeader extends HTMLElement {
     }
 
     async loadMaps(siteMenu) {
-        const homepageUrl = 'https://warrenwoodhouse.github.io/maps/list';
+        const listUrl = 'https://warrenwoodhouse.github.io/maps/list';
 
         try {
-            const response = await fetch(homepageUrl, { cache: 'no-cache' });
+            const response = await fetch(listUrl, { cache: 'no-cache' });
             if (!response.ok) {
-                throw new Error(`Homepage request failed with status ${response.status}`);
+                throw new Error(`List request failed with status ${response.status}`);
             }
 
-            const homepage = new DOMParser().parseFromString(await response.text(), 'text/html');
-            const mapsHeading = homepage.querySelector('#maps');
+            const list = new DOMParser().parseFromString(await response.text(), 'text/html');
+            const mapsHeading = list.querySelector('#maps');
             const mapsSection = mapsHeading?.closest('section');
             const links = mapsSection?.querySelectorAll('ul a[href]');
             if (!links?.length) {
-                throw new Error('No map links were found in the homepage #maps section');
+                throw new Error('No map links were found in the #maps section on the List');
             }
 
-            siteMenu.replaceChildren(new Option('Choose a map…', ''));
+            siteMenu.replaceChildren(new Option('Select a Map…', ''));
             for (const link of links) {
                 const label = link.textContent.trim();
                 if (label) {
-                    siteMenu.add(new Option(label, new URL(link.getAttribute('href'), homepageUrl).href));
+                    siteMenu.add(new Option(label, new URL(link.getAttribute('href'), listUrl).href));
                 }
             }
             siteMenu.disabled = siteMenu.options.length < 2;
         } catch (error) {
             siteMenu.replaceChildren(new Option('Maps unavailable', ''));
             siteMenu.disabled = true;
-            console.error('Unable to load the homepage Maps list for the site header.', error);
+            console.error('Unable to load the Maps List for the site header.', error);
         }
     }
 }
