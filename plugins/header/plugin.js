@@ -211,9 +211,9 @@ class SiteHeader extends HTMLElement {
             paragraph('', '', '', '', logoUrl, `${brandName} logo`);
         }
 
-        paragraph('Map by Warren Woodhouse. ', 'CLICK HERE', 'https://warrenwoodhouse.github.io/maps', ' to see more Interactive Maps.');
+        paragraph('Map by Warren Woodhouse. ', 'CLICK HERE', 'https://warrenwoodhouse.github.io/maps#interactive-maps', ' to see more Interactive Maps.');
         paragraph('Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.');
-        paragraph('Don’t forget you can scroll down on the Filters list as there are more than 50 categories available.');
+        paragraph('Don’t forget you can scroll down on the Filters list to see what categories are available. You can also select DLCs and Editions depending on the game, in game maps only.');
         paragraph('Love this map and want to see more? Subscribe to my YouTube by ', 'CLICKING HERE', 'https://youtube.com/user/warrenwoodhouse', ' to support me.');
 
         this.insertAdjacentElement('afterend', introduction);
