@@ -25,7 +25,7 @@ class SiteHeader extends HTMLElement {
                 gap: clamp(0.5rem, 2vw, 1.5rem);
                 box-sizing: border-box;
                 width: 100%;
-                min-height: 72px;
+                min-height: 88px;
                 padding: 0.75rem clamp(1rem, 3vw, 2rem);
                 background: #000000;
                 border-bottom: 1px solid #e5e7eb;
@@ -44,13 +44,14 @@ class SiteHeader extends HTMLElement {
                 display: block;
                 width: auto;
                 max-width: min(160px, 30vw);
-                max-height: 44px;
+                max-height: 48px;
                 object-fit: contain;
                 background: transparent;
             }
 
             .project-brand {
-                max-width: min(110px, 22vw);
+                max-width: min(180px, 32vw);
+                max-height: 60px;
             }
 
             .page-title {
@@ -86,13 +87,17 @@ class SiteHeader extends HTMLElement {
                     padding: 0.5rem 0.75rem;
                 }
 
-                .brand img,
-                .project-brand {
+                .brand img {
                     max-height: 36px;
                 }
 
                 .brand img {
                     max-width: min(110px, 22vw);
+                }
+
+                .project-brand {
+                    max-width: min(132px, 34vw);
+                    max-height: 44px;
                 }
 
                 .page-title {
@@ -153,7 +158,46 @@ class SiteHeader extends HTMLElement {
         header.append(title, nav);
         this.shadowRoot.replaceChildren(style, header);
 
+        this.renderIntroduction();
         this.loadMaps(siteMenu);
+    }
+
+    renderIntroduction() {
+        const previousIntroduction = this.nextElementSibling;
+        if (previousIntroduction?.classList.contains('site-header-description')) {
+            previousIntroduction.remove();
+        }
+
+        const introduction = document.createElement('div');
+        introduction.className = 'site-header-description';
+
+        const paragraph = (before, linkText, href, after = '') => {
+            const element = document.createElement('p');
+            element.style.color = 'white';
+            element.style.margin = '10px';
+            element.append(document.createTextNode(before));
+
+            if (linkText) {
+                const link = document.createElement('a');
+                link.href = href;
+                link.textContent = linkText;
+                link.style.color = '#4da6ff';
+                element.append(link);
+            }
+
+            if (after) {
+                element.append(document.createTextNode(after));
+            }
+
+            introduction.append(element);
+        };
+
+        paragraph('Map by Warren Woodhouse. ', 'CLICK HERE', 'https://warrenwoodhouse.github.io/maps', ' to see more Interactive Maps.');
+        paragraph('Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.');
+        paragraph('Don’t forget you can scroll down on the Filters list as there are more than 50 categories available.');
+        paragraph('Love this map and want to see more? Subscribe to my YouTube by ', 'CLICKING HERE', 'https://youtube.com/user/warrenwoodhouse', ' to support me.');
+
+        this.insertAdjacentElement('afterend', introduction);
     }
 
     async loadMaps(siteMenu) {
