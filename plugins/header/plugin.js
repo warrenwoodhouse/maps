@@ -171,27 +171,40 @@ class SiteHeader extends HTMLElement {
         const introduction = document.createElement('div');
         introduction.className = 'site-header-description';
 
-        const paragraph = (before, linkText, href, after = '') => {
-            const element = document.createElement('p');
-            element.style.color = 'white';
-            element.style.margin = '10px';
-            element.append(document.createTextNode(before));
+        const paragraph = (before, linkText, href, after = '', imageSrc = '', imageAlt = '') => {
+    const element = document.createElement('p');
+    element.style.color = 'white';
+    element.style.margin = '10px';
 
-            if (linkText) {
-                const link = document.createElement('a');
-                link.href = href;
-                link.textContent = linkText;
-                link.style.color = '#4da6ff';
-                element.append(link);
-            }
+    element.append(document.createTextNode(before));
 
-            if (after) {
-                element.append(document.createTextNode(after));
-            }
+    if (imageSrc) {
+        const image = document.createElement('img');
+        image.src = imageSrc;
+        image.alt = imageAlt;
+        image.loading = 'lazy';
+        image.style.maxWidth = '100%';
+        image.style.height = 'auto';
+        image.style.verticalAlign = 'middle';
+        element.append(image);
+    }
 
-            introduction.append(element);
-        };
+    if (linkText) {
+        const link = document.createElement('a');
+        link.href = href;
+        link.textContent = linkText;
+        link.style.color = '#4da6ff';
+        element.append(link);
+    }
 
+    if (after) {
+        element.append(document.createTextNode(after));
+    }
+
+    introduction.append(element);
+};
+
+        paragraph('https://warrenwoodhouse.github.io/maps/plugins/header/logos/logos-${brandSlug}.png');
         paragraph('Map by Warren Woodhouse. ', 'CLICK HERE', 'https://warrenwoodhouse.github.io/maps', ' to see more Interactive Maps.');
         paragraph('Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.');
         paragraph('Don’t forget you can scroll down on the Filters list as there are more than 50 categories available.');
