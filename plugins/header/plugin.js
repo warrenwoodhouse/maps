@@ -46,6 +46,7 @@ class MapHeader extends HTMLElement {
                  max-width: min(160px, 30vw);
                  max-height: 44px;
                  object-fit: contain;
+                 background: transparent;
              }
 
              .page-title {
@@ -80,6 +81,7 @@ class MapHeader extends HTMLElement {
 
                  .brand img {
                      max-height: 36px;
+                     background: transparent;
                  }
 
                  .page-title {
@@ -115,7 +117,7 @@ class MapHeader extends HTMLElement {
          nav.append(allMaps);
 
          this.shadowRoot.replaceChildren(style, header);
-         header.append(brand, title, heading, nav);
+         header.append(brand, title, nav);
      }
 }
 
