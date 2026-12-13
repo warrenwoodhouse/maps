@@ -131,80 +131,86 @@ Here is the full list of Interactive Maps. Enjoy!
 
 ## Games - Interactive Maps
 ## Alan Wake - Games - Interactive Maps
-* Alan Wake & Alan Wake Remastered
+* Alan Wake & Alan Wake Remastered (WIP)
 * > [Bright Falls Visitors Map](https://warrenwoodhouse.github.io/maps/alanwake/brightfalls) (WIP)
-* Alan Wake II
+* Alan Wake II (WIP)
 
 ## Atomfall - Games - Interactive Maps
-* Atomfall
-* > Slatten Dale Map
-* > Sewer Map
-* > Wyndham Village Map
-* > Casterfell Woods
-* > Skethermoor
-* > The Interchange Map (WIP) / [Alternative Version](https://warrenwoodhouse.github.io/maps/atomfall/theinterchange)
-* > Windscale Power Plant Map
-* > The Red Stain DLC
-* > The Wicked Isle DLC
+* Atomfall (WIP)
+* > Slatten Dale (WIP)
+* > Sewer (WIP)
+* > Wyndham Village (WIP)
+* > Casterfell Woods (WIP)
+* > Skethermoor (WIP)
+* > The Interchange (WIP) ([Alternative Version](https://warrenwoodhouse.github.io/maps/atomfall/theinterchange))
+* > Windscale Power Plant (WIP)
+* > The Red Stain DLC (WIP)
+* > The Wicked Isle DLC (WIP)
 
 ## Assassin’s Creed - Games - Interactive Maps
-* Assassin's Creed
-* Assassin's Creed II
-* Assassin's Creed: Brotherhood
-* Assassin's Creed: Revelations
-* Assassin's Creed III & Assassin's Creed III Remastered
-* > Benedict Arnold DLC
-* > The Tyranny of King Washington DLC
+* Assassin's Creed (WIP)
+* Assassin's Creed: Bloodlines (WIP)
+* Assassin's Creed: Altaïr's Chronicles (WIP)
+* Assassin's Creed II (WIP)
+* Assassin's Creed II: Bonfire of the Vanities DLC (WIP)
+* Assassin's Creed: Brotherhood (WIP)
+* Assassin's Creed: Revelations (WIP)
+* Assassin's Creed III & Assassin's Creed III Remastered (WIP)
+* > Benedict Arnold DLC (WIP)
+* > The Tyranny of King Washington DLC (WIP)
 * Assassin's Creed: Liberation & Assassin's Creed: Liberation Remastered
-* > A Different View DLC
+* > A Different View DLC (WIP)
 * Assassin's Creed IV: Black Flag & Assassin's Creed IV: Black Flag Resynced
-* > Exclusive Content DLC
-* Assassin's Creed: Freedom Cry
-* Assassin's Creed: Rogue & Assassin's Creed: Rogue Remastered
-* > The Siege of Fort De Sable DLC
-* Assassin's Creed: Unity
-* > Dead Kings DLC
-* Assassin's Creed: Syndicate
-* > Jack the Ripper DLC
-* > The Last Maharaja DLC
-* Assassin's Creed: Origins
-* > The Hidden Ones DLC
-* > The Curse of the Pharaohs DLC
-* Assassin's Creed: Odyssey
-* > The Fate of Atlantis DLC
-* > Legacy of the First Blade DLC
-* > Crossover Stories DLC
-* Assassin's Creed: Valhalla
-* > River Raids DLC
-* > Wrath of the Druids DLC
-* > The Siege of Paris DLC
-* > Tombs of the Fallen DLC
-* > Tombs of the Fallen: Buried Knowledge DLC
-* > Dawn of Ragnarök DLC
-* > Crossover Stories DLC
-* Assassin's Creed: Mirage
-* > Valley of Memory DLC
-* Assassin's Creed: Shadows
-* > Claws of Awaji DLC
+* > Exclusive Content DLC (WIP)
+* Assassin's Creed: Freedom Cry (WIP)
+* Assassin's Creed: Rogue & Assassin's Creed: Rogue Remastered (WIP)
+* > The Siege of Fort De Sable DLC (WIP)
+* Assassin's Creed: Unity (WIP)
+* > Dead Kings DLC (WIP)
+* Assassin's Creed: Syndicate (WIP)
+* > Jack the Ripper DLC (WIP)
+* > The Dreadful Crimes DLC (WIP)
+* > The Secrets of London DLC (WIP)
+* > The Terror of Whitechapel Limited Time Event DLC (WIP)
+* > The Last Maharaja DLC (WIP)
+* Assassin's Creed: Origins (WIP)
+* > The Hidden Ones DLC (WIP)
+* > The Curse of the Pharaohs DLC (WIP)
+* Assassin's Creed: Odyssey (WIP)
+* > The Fate of Atlantis DLC (WIP)
+* > Legacy of the First Blade DLC (WIP)
+* > Crossover Stories DLC (WIP)
+* Assassin's Creed: Valhalla (WIP)
+* > River Raids DLC (WIP)
+* > Wrath of the Druids DLC (WIP)
+* > The Siege of Paris DLC (WIP)
+* > Tombs of the Fallen DLC (WIP)
+* > Tombs of the Fallen: Buried Knowledge DLC (WIP)
+* > Dawn of Ragnarök DLC (WIP)
+* > Crossover Stories DLC (WIP)
+* Assassin's Creed: Mirage (WIP)
+* > Valley of Memory DLC (WIP)
+* Assassin's Creed: Shadows (WIP)
+* > Claws of Awaji DLC (WIP)
 
 ## Borderlands - Games - Interactive Maps
-* Borderlands
-* Borderlands 2
-* Borderlands: The Handsome Collection
-* Borderlands 3
-* Borderlands 4
+* Borderlands: Game of the Year Edition (WIP)
+* Borderlands 2 (WIP)
+* Borderlands: The Handsome Collection (WIP)
+* Borderlands 3 (WIP)
+* Borderlands 4 (WIP)
 
 ## Control - Games - Interactive Maps
-* Control & Control: Ultimate Edition
-* > Guided Imagery Experience DLC
-* > The Quarry Expedition DLC
-* > The Foundation DLC
-* > Altered World Events DLC
-* Control: Resonant
+* Control & Control: Ultimate Edition (WIP)
+* > Guided Imagery Experience DLC (WIP)
+* > The Quarry Expedition DLC (WIP)
+* > The Foundation DLC (WIP)
+* > Altered World Events DLC (WIP)
+* Control: Resonant (WIP)
 
 ## Dishonored - Games - Interactive Maps
 * Dishonored: Definitive Edition (WIP)
-* > [City of Dunwall Map](https://warrenwoodhouse.github.io/maps/dishonored/dunwall)
+* > [City of Dunwall](https://warrenwoodhouse.github.io/maps/dishonored/dunwall)
 * Dishonored 2 (WIP)
 * Dishonored: Death of the Outsider (WIP)
 
@@ -212,16 +218,16 @@ Here is the full list of Interactive Maps. Enjoy!
 * [Everybody's Gone To The Rapture](https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture) (WIP)
 
 ## Firewatch - Games - Interactive Maps
-* Firewatch
+* Firewatch (WIP)
 
 ## God of War - Games - Interactive Maps
 * God of War (2018) (WIP)
 * God of War: Ragnarök (WIP)
-* > Valhalla DLC
+* > Valhalla DLC (WIP)
 * God of War: Laufey (WIP)
 
 ## Grand Theft Auto - Games - Interactive Maps
-* Grand Theft Auto
+* Grand Theft Auto (WIP)
 * Grand Theft Auto: London
 * Grand Theft Auto 2
 * Grand Theft Auto III
@@ -230,36 +236,36 @@ Here is the full list of Interactive Maps. Enjoy!
 * Grand Theft Auto: Liberty City Stories
 * Grand Theft Auto: Vice City Stories
 * [Grand Theft Auto IV, Grand Theft Auto: Episodes from Liberty City & Grand Theft Auto IV Remake](https://warrenwoodhouse.github.io/maps/gta/iv) (WIP)
-* > [LTA Liberty City Subway Map](https://warrenwoodhouse.github.io/maps/gta/iv/subway) (WIP)
-* > [LCPD Crime Wave Heat Map](https://warrenwoodhouse.github.io/maps/gta/iv/?region=crime)
+* > [LTA Liberty City Subway Map](https://warrenwoodhouse.github.io/maps/gta/iv/?filters=subway) ([Poster Map Version](https://warrenwoodhouse.github.io/maps/gta/iv/subway)) (WIP)
+* > [LCPD Crime Wave Heat Map](https://warrenwoodhouse.github.io/maps/gta/iv/?region=crime) (WIP)
 * > [The Lost and Damned DLC](https://warrenwoodhouse.github.io/maps/gta/iv/?dlc=tlad&filters=null)
 * > [The Ballad of Gay Tony DLC](https://warrenwoodhouse.github.io/maps/gta/iv/?dlc=tbogt&filters=null)
 * > [Grand Theft Auto: Episodes from Liberty City](https://warrenwoodhouse.github.io/maps/gta/iv/?dlc=eflc&filters=null)
-* > [Grand Theft Auto IV: Grand Theft Auto Online](https://warrenwoodhouse.github.io/maps/gta/iv/?dlc=gtao&filters=null)
-* Grand Theft Auto: Chinatown Wars
+* > [Grand Theft Auto IV: Grand Theft Auto Online](https://warrenwoodhouse.github.io/maps/gta/iv/?dlc=gtao&filters=null) (WIP)
+* Grand Theft Auto: Chinatown Wars (WIP)
 * Grand Theft Auto V & Grand Theft Auto V: Next Gen Edition (WIP)
-* > [Blueprint Map](https://warrenwoodhouse.github.io/maps/gta/v/blueprint) (WIP)
-* > [Light Blueprint Map](https://warrenwoodhouse.github.io/maps/gta/v/blueprint/light) (WIP)
-* > Lenny Avery Real Estates Map
-* > Los Santos Freegans Map
+* > [Blueprint Map](https://warrenwoodhouse.github.io/maps/gta/v/blueprint) (WIP) ([Light Blueprint Map](https://warrenwoodhouse.github.io/maps/gta/v/blueprint/light)) (WIP)
+* > Lenny Avery Real Estates Map (WIP)
+* > Los Santos Freegans Map (WIP)
 * > Grand Theft Auto V: Grand Theft Auto Online (WIP)
 * [Grand Theft Auto VI](https://warrenwoodhouse.github.io/maps/gta/vi) (WIP)
-* > [Stores](https://warrenwoodhouse.github.io/maps/gta/vi/?store=all)
-* > [Missions](https://warrenwoodhouse.github.io/maps/gta/vi/?mission=all)
-* > [Collectibles](https://warrenwoodhouse.github.io/maps/gta/vi/?collectible=all)
-* > [Activities](https://warrenwoodhouse.github.io/maps/gta/vi/?activity=all)
-* > [Public Transport](https://warrenwoodhouse.github.io/maps/gta/vi/?transport=all)
-* > [Emergency Services](https://warrenwoodhouse.github.io/maps/gta/vi/?emergency=all)
-* > [Points of Interest](https://warrenwoodhouse.github.io/maps/gta/vi/?pois=all)
+* > [Stores](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=store)
+* > [Missions](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=mission)
+* > [Collectibles](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=collectible)
+* > [Activities](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=activity)
+* > [Public Transport](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=transport)
+* > [Emergency Services](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=emergency)
+* > [Points of Interest](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=poi)
 
 ## Horizon - Games - Interactive Maps
-* Horizon: Zero Dawn & Horizon: Zero Dawn Remastered
-* > The Frozen Wilds DLC
-* Horizon: Forbidden West: Complete Edition
-* > Burning Shores DLC
+* Horizon: Zero Dawn & Horizon: Zero Dawn Remastered (WIP)
+* > The Frozen Wilds DLC (WIP)
+* Horizon: Forbidden West: Complete Edition (WIP)
+* > Burning Shores DLC (WIP)
 
 ## Martha is Dead - Games - Interactive Maps
 * [Martha is Dead](https://warrenwoodhouse.github.io/maps/marthaisdead)
+* When The Sirens Fall Silent (WIP)
 
 ## Mass Effect - Games - Interactive Maps
 * Mass Effect & Mass Effect: Legendary Edition (WIP)
@@ -269,14 +275,16 @@ Here is the full list of Interactive Maps. Enjoy!
 
 ## Noire - Games - Interactive Maps
 * [L.A. Noire & L.A. Noire Remastered](https://warrenwoodhouse.github.io/maps/lanoire) (WIP)
-* > [The Consul’s Car DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=theconsulscar&filters=null)
-* > [A Slip of the Tongue DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=aslipofthetongue&filters=null)
-* > [The Naked City DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=thenakedcity&filters=null)
-* > [The Badge Pursuit Challenge DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=thebadgepursuitchallenge&filters=null)
-* > [Reefer Madness DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=reefermadness&filters=null)
-* > [Nicholson Electroplating DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=nicholsonelectroplating&filters=null)
-* > [New Collections DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=newcollections&filters=null)
-* > [The VR Case Files](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=thevrcasefiles&filters=null)
+* > [The Consul’s Car DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=theconsulscar&filters=null) (WIP)
+* > [A Slip of the Tongue DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=aslipofthetongue&filters=null) (WIP)
+* > [The Naked City DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=thenakedcity&filters=null) (WIP)
+* > [The Badge Pursuit Challenge DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=thebadgepursuitchallenge&filters=null) (WIP)
+* > [Reefer Madness DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=reefermadness&filters=null) (WIP)
+* > [Nicholson Electroplating DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=nicholsonelectroplating&filters=null) (WIP)
+* > [New Collections DLC](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=newcollections&filters=null) (WIP)
+* > [The VR Case Files](https://warrenwoodhouse.github.io/maps/lanoire/?dlc=thevrcasefiles&filters=null) (WIP)
+* > L.A. River Tunnels Map (WIP)
+* > L.A. Freeway Proposal Map (WIP)
 * S.F. Noire (TBD)
 
 ## Thief - Games - Interactive Maps
@@ -309,7 +317,7 @@ Here is the full list of Interactive Maps. Enjoy!
 
 ## Mad Max - Games - Interactive Maps
 * [Mad Max (2015)](https://warrenwoodhouse.github.io/maps/madmax2015) (WIP)
-* > [Regions](https://warrenwoodhouse.github.io/maps/madmax2015/regions) (WIP)
+* > [Regions](https://warrenwoodhouse.github.io/maps/madmax2015/?filters=region) (WIP)
 
 ## Life is Strange - Games - Interactive Maps
 * Life is Strange (WIP)
@@ -321,24 +329,37 @@ Here is the full list of Interactive Maps. Enjoy!
 * Life is Strange: Reunion (WIP)
 
 ## Red Dead - Games - Interactive Maps
-* [Red Dead Redemption & Red Dead Redemption: Undead Nightmare](https://warrenwoodhouse.github.io/maps/reddead/redemption) (WIP)
+* [Red Dead Redemption](https://warrenwoodhouse.github.io/maps/reddead/redemption) (WIP)
+* > [Undead Nightmare DLC](https://warrenwoodhouse.github.io/maps/reddead/redemption/undeadnightmare) (WIP)
 * [Red Dead Redemption II & Red Dead Online](https://warrenwoodhouse.github.io/maps/reddead/redemptionii) (WIP)
-* > [City Railway - City of Saint Denis](https://warrenwoodhouse.github.io/maps/reddead/redemptionii/cityrailway)
-* > [Street Names - City of Saint Denis](https://warrenwoodhouse.github.io/maps/reddead/redemptionii/streetnames) (WIP)
+* > [City of Saint Denis - Trolley & City Railway Map](https://warrenwoodhouse.github.io/maps/reddead/redemptionii/cityrailway)
+* > [City of Saint Denis - Street Names Map](https://warrenwoodhouse.github.io/maps/reddead/redemptionii/streetnames) (WIP)
 
 ## Saints Row - Games - Interactive Maps
 * [Saints Row](https://warrenwoodhouse.github.io/maps/saintsrow) (WIP)
 * [Saints Row 2](https://warrenwoodhouse.github.io/maps/saintsrow/2) (WIP)
 * [Saints Row: Undercover](https://warrenwoodhouse.github.io/maps/saintsrow/undercover) (WIP)
 * [Saints Row: The Third & Saints Row: The Third Remastered](https://warrenwoodhouse.github.io/maps/saintsrow/thethird) (WIP)
+* > [Genkibowl VII DLC](https://warrenwoodhouse.github.io/maps/saintsrow/thethird/?dlc=genkibowlvii&filters=null) (WIP)
+* > [Gangstas in Space DLC](https://warrenwoodhouse.github.io/maps/saintsrow/thethird/?dlc=gangstasinspace&filters=null) (WIP)
+* [The Trouble with Clones... DLC](https://warrenwoodhouse.github.io/maps/saintsrow/thethird/?dlc=thetroublewithclones&filters=null) (WIP)
 * [Saints Row IV & Saints Row IV: Re-elected](https://warrenwoodhouse.github.io/maps/saintsrow/iv) (WIP)
+* > [Enter the Dominatrix DLC](https://warrenwoodhouse.github.io/maps/saintsrow/iv/?dlc=enterthedominatrix&filters=null) (WIP)
+* > [How the Saints Save Christmas DLC](https://warrenwoodhouse.github.io/maps/saintsrow/iv/howthesaintssavechristmas) (WIP)
 * [Saints Row: Gat out of Hell](https://warrenwoodhouse.github.io/maps/saintsrow/gatoutofhell) (WIP)
 * [Agents of Mayhem](https://warrenwoodhouse.github.io/maps/saintsrow/agentsofmayhem) (WIP)
 * [Saints Row Reboot (Saints Row (2022))](https://warrenwoodhouse.github.io/maps/saintsrow/reboot) (WIP)
+* [The Heist and The Hazardous DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=theheistandthehazardous&filters=null) (WIP)
+* > [Doc Ketchum's Murder Circus DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=docketchumsmurdercircus&filters=null) (WIP)
+* > [A Song of Ice and Dust DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=asongoficeanddust&filters=null) (WIP)
+* > [Haunted House Free Update DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=hauntedhouse&filters=null) (WIP)
 
 ## Submerged - Games - Interactive Maps
-* [Submerged](https://warrenwoodhouse.github.io/maps/submerged) (WIP)
+* [Submerged](https://warrenwoodhouse.github.io/maps/submerged)
 * [Submerged: Hidden Depths](https://warrenwoodhouse.github.io/maps/submerged/hiddendepths)
+
+## Tomb Raider - Games - Interactive Maps
+* [Shadow of the Tomb Raider](https://warrenwoodhouse.github.io/maps/tombraider/shadowofthetombraider) (WIP)
 
 # Static Game Maps
 [CLICK HERE](https://warrenwoodhouse.github.io/maps/static) to see all of the static game maps.
