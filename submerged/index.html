@@ -133,6 +133,8 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
+    <script src="serviceworker.js"></script>
     <script src="https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js"></script>
     <site-header brand="maps" data-brand="submerged"></site-header>
 
@@ -455,6 +457,7 @@
                         <strong>Description: ${loc.description}</strong>
                     ${loc.dlc ? `<strong>DLC Related: ${loc.dlc.toUpperCase()}</strong>` : ''}
                     </div>
+                    ${window.MapFeatures.locationFoundControl(loc.id)}
                     <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
                 </div>
             `;
