@@ -7,6 +7,7 @@
             : `${path}/`;
     const storageKey = `map-location-status:${scopePath}`;
     let statuses = {};
+    const locationMarkers = new Map();
     try {
         statuses = JSON.parse(window.localStorage.getItem(storageKey) || '{}');
         if (!statuses || typeof statuses !== 'object' || Array.isArray(statuses)) {
@@ -27,6 +28,16 @@
             const markerId = escapeAttribute(id);
             const found = statuses[id] === true;
             return `<label class="location-found-control"><input type="checkbox" data-location-found="${markerId}" aria-label="Location found"${found ? ' checked' : ''}><span data-location-found-label="${markerId}">${found ? 'Found' : 'Not found'}</span></label>`;
+        },
+        registerLocationMarker(id, marker) {
+            const markerId = String(id);
+            let markers = locationMarkers.get(markerId);
+            if (!markers) {
+                markers = new Set();
+                locationMarkers.set(markerId, markers);
+            }
+            markers.add(marker);
+            marker.setOpacity(statuses[markerId] === true ? 0.5 : 1);
         }
     };
     document.addEventListener('change', event => {
@@ -45,6 +56,7 @@
         if (label) {
             label.textContent = checkbox.checked ? 'Found' : 'Not found';
         }
+        locationMarkers.get(id)?.forEach(marker => marker.setOpacity(checkbox.checked ? 0.5 : 1));
     });
     const style = document.createElement('style');
     style.textContent = '.location-found-control{display:flex;align-items:center;gap:6px;margin:10px 0;font-size:16px;cursor:pointer}.location-found-control input{width:18px;height:18px;cursor:pointer}#offline-status{position:fixed;right:10px;bottom:10px;z-index:1000;padding:6px 10px;border-radius:4px;background:#222;color:#fff;font:14px sans-serif;display:none}';
