@@ -48,8 +48,9 @@ Since 2001, my blog grew to include game guides, tutorials and maps by the late 
 * [Amazon Silk Plugin for Leaflet Compatibility Guide](https://github.com/warrenwoodhouse/maps/blob/main/wiki/Amazon-Silk-Compatibility.md)
 
 ## Plugins
-* [Amazon Silk Plugin for Leaflet](https://github.com/warrenwoodhouse/maps/tree/main/plugins/amazonsilk)
-* [Map Header Plugin](https://github.com/warrenwoodhouse/maps/tree/main/plugins/header)
+* [Amazon Silk Controls for Leaflet Plugin](https://github.com/warrenwoodhouse/maps/tree/main/plugins/amazonsilk): Swaps device controls for Firestick and FireOS controls for more device support.
+* [Map Header Plugin](https://github.com/warrenwoodhouse/maps/tree/main/plugins/header): Allows you to add a Header to your map pages and the header remains at the top of the screen even when scrolling down.
+* [Offline Functionality and Checkbox for Leaflet Plugin](https://github.com/warrenwoodhouse/offlinefunctionalityandcheckboxforleaflet): Allows you to add offline functionality to maps and allows you to add Found/Not Found checkboxes to map markers.
 
 ## Pull Requests
 * [Sticky Header Plugin](https://github.com/warrenwoodhouse/maps/pull/9)
