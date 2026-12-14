@@ -37,7 +37,14 @@
                 locationMarkers.set(markerId, markers);
             }
             markers.add(marker);
-            marker.setOpacity(statuses[markerId] === true ? 0.5 : 1);
+            const updateMarkerOpacity = () => {
+                const icon = marker.getElement();
+                if (icon) {
+                    icon.style.opacity = statuses[markerId] === true ? '0.5' : '';
+                }
+            };
+            marker.on('add', updateMarkerOpacity);
+            updateMarkerOpacity();
         }
     };
     document.addEventListener('change', event => {
@@ -56,7 +63,12 @@
         if (label) {
             label.textContent = checkbox.checked ? 'Found' : 'Not found';
         }
-        locationMarkers.get(id)?.forEach(marker => marker.setOpacity(checkbox.checked ? 0.5 : 1));
+        locationMarkers.get(id)?.forEach(marker => {
+            const icon = marker.getElement();
+            if (icon) {
+                icon.style.opacity = checkbox.checked ? '0.5' : '';
+            }
+        });
     });
     const style = document.createElement('style');
     style.textContent = '.location-found-control{display:flex;align-items:center;gap:6px;margin:10px 0;font-size:16px;cursor:pointer}.location-found-control input{width:18px;height:18px;cursor:pointer}#offline-status{position:fixed;right:10px;bottom:10px;z-index:1000;padding:6px 10px;border-radius:4px;background:#222;color:#fff;font:14px sans-serif;display:none}';

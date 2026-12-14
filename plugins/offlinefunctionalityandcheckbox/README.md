@@ -32,6 +32,13 @@ Like this!
 $ {window.MapFeatures.locationFoundControl(loc.id)}
 ```
 
+After creating the Leaflet marker for that location, register it with the plugin:
+
+```
+const marker = L.marker([loc.y, loc.x]).bindPopup(popupContent);
+window.MapFeatures.registerLocationMarker(loc.id, marker);
+```
+
 That code above goes before the `<button class="share-btn" onclick="copyShareableUrl('${loc.id}')>📋 Copy Share Link</button>` code.
 
 # Issues
