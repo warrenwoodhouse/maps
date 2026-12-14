@@ -463,6 +463,7 @@
             `;
 
             const marker = L.marker([loc.y, loc.x], { icon: customIcons[loc.icon] }, { icon: customIcons[loc.type] }).bindPopup(popupContent);
+            window.MapFeatures.registerLocationMarker(loc.id, marker);
             markerRegistry[loc.id] = { marker, type: loc.type, dlc: loc.dlc, coords: [loc.y, loc.x] };
 
             // Add marker to category filter group
