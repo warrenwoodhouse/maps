@@ -458,7 +458,6 @@
                     ${loc.dlc ? `<strong>DLC Related: ${loc.dlc.toUpperCase()}</strong>` : ''}
                     </div>
                     ${window.MapFeatures.locationFoundControl(loc.id)}
-                    ${window.MapFeatures.registerLocationMarker(loc.id, marker)}
                     <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
                 </div>
             `;

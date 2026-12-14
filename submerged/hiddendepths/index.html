@@ -551,6 +551,7 @@
             `;
 
             const marker = L.marker([loc.y, loc.x], { icon: customIcons[loc.icon] }, { icon: customIcons[loc.type] }).bindPopup(popupContent);
+            window.MapFeatures.registerLocationMarker(loc.id, marker);
             markerRegistry[loc.id] = { marker, type: loc.type, coords: [loc.y, loc.x] };
 
             if (filterGroups[loc.type]) {
