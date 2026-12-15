@@ -124,6 +124,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <script src="https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js"></script>
     <site-header brand="maps" data-brand="marthaisdead"></site-header>
 
@@ -247,11 +248,13 @@
                         <strong>${loc.name}</strong>
                         <small>ID: ${loc.id}</small>
                     </div>
+                    ${window.MapFeatures.locationFoundControl(loc.id)}
                     <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
                 </div>
             `;
 
             const marker = L.marker([loc.y, loc.x], { icon: customIcons[loc.type] }).bindPopup(popupContent);
+            window.MapFeatures.registerLocationMarker(loc.id, marker);
             markerRegistry[loc.id] = { marker, type: loc.type, coords: [loc.y, loc.x] };
 
             if (filterGroups[loc.type]) {
