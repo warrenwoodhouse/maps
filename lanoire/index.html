@@ -124,6 +124,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <p style="color:white; margin: 10px;">L.A. Noire Interactive Map - Maps - Warren Woodhouse</p>
     <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
     <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
@@ -640,11 +641,13 @@
                         <strong>Description: ${loc.description}</strong>
                         <strong>Case: ${loc.case}</strong>
                     </div>
+                    ${window.MapFeatures.locationFoundControl(loc.id)}
                     <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
                 </div>
             `;
 
             const marker = L.marker([loc.y, loc.x], { icon: customIcons[loc.type] }).bindPopup(popupContent);
+            window.MapFeatures.registerLocationMarker(loc.id, marker);
             markerRegistry[loc.id] = { marker, type: loc.type, coords: [loc.y, loc.x] };
 
             if (filterGroups[loc.type]) {

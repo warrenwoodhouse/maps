@@ -7,6 +7,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <script src="https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js"></script>
     <site-header brand="maps" data-brand="realfilminglocations"></site-header>
     <h3></h3>
@@ -39,9 +40,11 @@
 
         // Add markers to map
         for (var i = 0; i < locations.length; i++) {
-            marker = new L.marker([locations[i][1], locations[i][2]], {icon: Icon})
-                .bindPopup(locations[i][0])
+            var markerId = `this-bed-we-made-${i + 1}`;
+            var marker = L.marker([locations[i][1], locations[i][2]], {icon: Icon})
+                .bindPopup(`${locations[i][0]}<br>${window.MapFeatures.locationFoundControl(markerId)}`)
                 .addTo(map);
+            window.MapFeatures.registerLocationMarker(markerId, marker);
         }
     </script>
 </body>

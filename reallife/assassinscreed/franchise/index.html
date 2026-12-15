@@ -36,6 +36,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <script src="https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js"></script>
     <site-header brand="maps" data-brand="realfilminglocations"></site-header>
 
@@ -111,13 +112,16 @@
         ];
 
         // Add markers to the map
-        locations.forEach(function(loc) {
+        locations.forEach(function(loc, index) {
+            var markerId = `assassins-creed-${index + 1}`;
             var popupContent = '<div class="popup-title">' + loc.name + '</div>' +
-                               '<div class="popup-desc">' + loc.desc + '</div>';
+                               '<div class="popup-desc">' + loc.desc + '</div>' +
+                               window.MapFeatures.locationFoundControl(markerId);
             
-            L.marker([loc.lat, loc.lng], { icon: acIcon })
+            var marker = L.marker([loc.lat, loc.lng], { icon: acIcon })
                 .bindPopup(popupContent, { className: 'custom-popup' })
                 .addTo(map);
+            window.MapFeatures.registerLocationMarker(markerId, marker);
         });
 
         /*

@@ -150,6 +150,7 @@
 </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <p style="color:white; margin: 10px;">Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse</p>
     <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
     <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
@@ -464,12 +465,14 @@
                         ${loc.dlc ? `<strong>DLC Related: ${loc.dlc.toUpperCase()}</strong>` : ''}
                         ${loc.enterable ? `<strong>Can this location be Entered?: ${loc.enterable.toUpperCase()}</strong>` : ''}
                     </div>
+                    ${window.MapFeatures.locationFoundControl(loc.id)}
                     <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
                 </div>
             `;
 
             const markerIcon = customIcons[loc.icon] || customIcons[loc.type] || customIcons.poi;
             const marker = L.marker([loc.y, loc.x], { icon: markerIcon }).bindPopup(popupContent);
+            window.MapFeatures.registerLocationMarker(loc.id, marker);
             markerRegistry[loc.id] = { marker, type: loc.type, dlc: loc.dlc, enterable: loc.enterable, coords: [loc.y, loc.x] };
 
             // Add marker to category filter group

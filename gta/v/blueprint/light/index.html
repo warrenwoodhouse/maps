@@ -21,6 +21,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
 
     <div id="map"></div>
 
@@ -60,10 +61,11 @@
         ];
 
         // Loop through the array and add each marker to the map
-        markers.forEach(markerData => {
-            L.marker(markerData.coords)
-             .addTo(map)
-             .bindPopup(markerData.text);
+        markers.forEach((markerData, index) => {
+            const markerId = `gta-v-${index + 1}`;
+            const marker = L.marker(markerData.coords).addTo(map);
+            marker.bindPopup(`${markerData.text}<br>${window.MapFeatures.locationFoundControl(markerId)}`);
+            window.MapFeatures.registerLocationMarker(markerId, marker);
         });
 
     </script>

@@ -7,6 +7,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <h3>Battle of Bunker Hill Map (Historical Maps) (Maps)</h3>
     <div id="map"></div>
 
@@ -21,9 +22,10 @@
         }).addTo(map);
 
         // 6. Add a Marker
-        L.marker([42.376361, -71.060778]).addTo(map)
-            .bindPopup('Location of the Battle of Bunker Hill')
-            .openPopup();
+        const markerId = 'battle-bunker-hill';
+        const marker = L.marker([42.376361, -71.060778]).addTo(map);
+        window.MapFeatures.registerLocationMarker(markerId, marker);
+        marker.bindPopup(`Location of the Battle of Bunker Hill<br>${window.MapFeatures.locationFoundControl(markerId)}`).openPopup();
     </script>
 </body>
 </html>
