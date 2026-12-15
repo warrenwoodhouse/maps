@@ -7,6 +7,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <h3>Fort Independence in Boston, MA. Map (Historical Maps) (Maps)</h3>
     <div id="map"></div>
 
@@ -21,9 +22,10 @@
         }).addTo(map);
 
         // 6. Add a Marker
-        L.marker([42.30472, -70.90583]).addTo(map)
-            .bindPopup('Location of the Fort Independence in Boston, MA.')
-            .openPopup();
+        const markerId = 'fort-independence';
+        const marker = L.marker([42.30472, -70.90583]).addTo(map);
+        window.MapFeatures.registerLocationMarker(markerId, marker);
+        marker.bindPopup(`Location of the Fort Independence in Boston, MA.<br>${window.MapFeatures.locationFoundControl(markerId)}`).openPopup();
     </script>
 </body>
 </html>

@@ -8,6 +8,7 @@
     </style>
 </head>
 <body>
+    <script src="plugin.js"></script>
     <h3>Ouseburn Farm Water Feature by Warren Woodhouse (Creations) (Gardening)</h3>
     <div id="map"></div>
 
@@ -22,9 +23,10 @@
         }).addTo(map);
 
         // 6. Add a Marker
-        L.marker([54.9754417, -1.5913017]).addTo(map)
-            .bindPopup('Location of the Water Feature I made at Ouseburn Farm')
-            .openPopup();
+        const markerId = 'ouseburn-water-feature';
+        const marker = L.marker([54.9754417, -1.5913017]).addTo(map);
+        window.MapFeatures.registerLocationMarker(markerId, marker);
+        marker.bindPopup(`Location of the Water Feature I made at Ouseburn Farm<br>${window.MapFeatures.locationFoundControl(markerId)}`).openPopup();
     </script>
 </body>
 </html>
