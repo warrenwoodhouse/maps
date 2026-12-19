@@ -1,0 +1,1303 @@
+<html>
+<head>
+<!-- UTF META DATA -->
+<meta charset="UTF-8">
+
+<!-- GENERATOR META DATA -->
+<meta name="Generator" content="Leaflet">
+
+<!-- AUTHOR META DATA -->
+<meta name="Discord" content="warrenwoodhouse">
+<meta name="me" content="Warren Woodhouse">
+<link rel="profile" href="https://warrenwoodhouse.blogspot.com/p/profile.html"/>
+<link rel="YouTube" href="https://youtube.com/user/warrenwoodhouse"/>
+  
+<!-- ICONS META DATA -->
+<link rel="icon" href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" type="image/ico"/>
+<link rel="shortcut icon" href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" type="image/ico"/>
+
+<!-- OPENGRAPH META DATA -->
+<meta name="og:title" content="Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City Interactive Map - Maps - Warren Woodhouse">
+<meta name="og:type" content="application">
+<meta name="og:url" content="https://warrenwoodhouse.github.io/maps/gta/iv">
+<meta name="og:image" content="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico">
+<meta name="og:site_name" content="Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City Interactive Map - Maps - Warren Woodhouse">
+<meta name="og:description" content="An interactive map for the games Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City, complete with points of interest, hidden packages and more.">
+<script type="application/ld+json">{"@context":"https://schema.org/","@type":"Application","name":"Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City Interactive Map - Maps - Warren Woodhouse"}</script>
+
+<!-- APPLE META DATA -->
+<meta name="apple-mobile-web-app-title" content="GTA IV Map">
+<link rel="apple-mobile-web-app" href="https://warrenwoodhouse.github.io/maps/gta/iv">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="mask-icon" href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" color="#000000">
+<meta name="theme-color" content="#090909-gradient" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000-translucent" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="https://warrenwoodhouse.github.io/site/site.webmanifest" crossorigin="use-credentials" id="manifest-link" />
+<link rel="icon" type="image/ico" href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" sizes="96x96" />
+<meta name="apple-mobile-web-app-status-bar-style" content="#000000">
+<meta name="apple-touch-fullscreen" content="yes">
+<link href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" rel="apple-touch-icon" type="image/ico">
+<link href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" rel="apple-ipad-icon" type="image/ico" sizes="72x72">
+<link href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" rel="apple-touch-startup-image" type="image/ico" sizes="152x152">
+<link rel="mask-icon" href="https://warrenwoodhouse.github.io/maps/gta/iv/favicon.ico" type="image/ico"/>
+
+<!-- MICROSOFT META DATA -->
+<meta name="mssmarttagspreventparsing" content="true">
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+<meta name="msapplication-starturl" content="https://warrenwoodhouse.github.io/maps/gta/iv">
+<meta name="msapplication-window" content="width=800;height=600">
+<meta name="msapplication-navbutton-color" content="#000000">
+<meta name="application-name" content="GTA IV Map">
+<meta name="msapplication-tooltip" content="An interactive map for the games Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City, complete with points of interest, hidden packages and more.">
+<meta name="msapplication-task" content="name=About;action-uri=https://warrenwoodhouse.blogspot.com/p/about.html;icon-uri=https://warrenwoodhouse.blogspot.com/favicon.ico">
+<meta name="news_keywords" content="Grand Theft Auto IV Interactive Map, Grand Theft Auto: Episodes from Liberty City Interactive Map, Grand Theft Auto IV, Grand Theft Auto: Episodes from Liberty City, GTA IV, GTA Episodes from Liberty City, Liberty City Map, interactive map, interactive maps, game maps, game map, map, maps, gaming, warrenwoodhouse, #warrenwoodhouse, #GTAIV, #GTAEFLC, #GTAIVTLAD, #GTAIVTBOGT, Grand Theft Auto IV: The Lost and Damned, Grand Theft Auto IV: The Ballad of Gay Tony">
+
+<!-- TITLE, DESCRIPTION & KEYWORDS META DATA -->
+<title>Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City Interactive Map - Maps - Warren Woodhouse</title>
+<meta name="description" content="An interactive map for the games Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City, complete with points of interest, hidden packages and more.">
+<meta name="keywords" content="Grand Theft Auto IV Interactive Map, Grand Theft Auto: Episodes from Liberty City Interactive Map, Grand Theft Auto IV, Grand Theft Auto: Episodes from Liberty City, GTA IV, GTA Episodes from Liberty City, Liberty City Map, interactive map, interactive maps, game maps, game map, map, maps, gaming, warrenwoodhouse, #warrenwoodhouse, #GTAIV, #GTAEFLC, #GTAIVTLAD, #GTAIVTBOGT, Grand Theft Auto IV: The Lost and Damned, Grand Theft Auto IV: The Ballad of Gay Tony">
+
+<!-- STYLESHEETS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <style>
+    html, body {
+        overflow: hidden;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+    }
+
+    #map {
+        width: 100vw;
+        height: 100vh;
+        background-color: #111;
+        font-size: 20px;
+        touch-action: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .filterControls {
+        font-size: 19px;
+    }
+
+    /* Make the Leaflet layer control menu scrollable */
+    .leaflet-control-layers-expanded {
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .leaflet-popup-content-wrapper {
+        background: #ffffff;
+        color: #000000;
+        border: 1px solid #000000;
+        border-radius: 4px;
+        font-size: 19px;
+        max-width: 350px;
+    }
+    .leaflet-popup-tip {
+        background: #ffffff;
+        font-size: 19px;
+    }
+    .popup-image {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+        border-radius: 4px;
+        max-height: 250px;
+        object-fit: cover;
+        display: block;
+    }
+    .popup-video {
+        width: 300px;
+        height: 170px;
+        margin-bottom: 10px;
+        border-radius: 4px;
+        max-height: 250px;
+        object-fit: cover;
+        display: block;
+    }
+    .popup-text {
+        margin: 8px 0;
+    }
+    .popup-text strong {
+        display: block;
+        font-size: 18px;
+        margin-bottom: 4px;
+    }
+    .popup-text small {
+        display: block;
+        color: #666;
+        font-size: 14px;
+    }
+    .share-btn {
+        margin-top: 8px;
+        padding: 6px 12px;
+        background-color: #111;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 19px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .share-btn:hover {
+        background-color: #333;
+    }
+    .crimewave-marker {
+        background: transparent;
+        border: none;
+        color: #ffd400;
+        font-size: 18px;
+        line-height: 18px;
+        text-align: center;
+        text-shadow: 0 0 2px #000, 0 0 3px #000;
+    }
+</style>
+</head>
+<body>
+    <script src="plugin.js"></script>
+    <p style="color:white; margin: 10px;">Grand Theft Auto IV & Grand Theft Auto: Episodes from Liberty City Interactive Map - Maps - Warren Woodhouse</p>
+    <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
+    <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
+    <p style="color:white; margin: 10px;">Don’t forget you can scroll down on the Filters list as there are more than 50 categories available.</p>
+    <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // 1. Define Map Dimensions
+        const mapWidth = 3000;
+        const mapHeight = 1900;
+
+        // 2. Initialize Map with CRS.Simple (for flat images instead of globes)
+        const map = L.map('map', {
+            crs: L.CRS.Simple,
+            minZoom: -1,
+            maxZoom: 3,
+        });
+
+        // 3. Set Bounds [Bottom-Left, Top-Right]
+        const bounds = [[0, 0], [mapHeight, mapWidth]];
+
+        // 4. Load the 3000x1900 Image Overlay
+        L.imageOverlay('https://warrenwoodhouse.github.io/maps/gta/iv/map.png', bounds).addTo(map);
+        map.fitBounds(bounds);
+
+        // 5. Create Layer Groups for Filters
+        const filterGroups = {
+            poi: { name: "Points of Interests", group: L.layerGroup() },
+            restaurant: { name: "Restaurants", group: L.layerGroup() },
+            cluckinbell: { name: "Cluckin’ Bell", group: L.layerGroup() },
+            burgershot: { name: "Burger Shot", group: L.layerGroup() },
+            flyingrat: { name: "Hidden Packages", group: L.layerGroup() },
+            police: { name: "Police Stations", group: L.layerGroup() },
+            fire: { name: "Fire Departments", group: L.layerGroup() },
+            hospital: { name: "Hospitals", group: L.layerGroup() },
+            paynspray: { name: "Pay ’n’ Sprays", group: L.layerGroup() },
+            weapon: { name: "Weapons", group: L.layerGroup() },
+            landmark: { name: "Landmarks", group: L.layerGroup() },
+            park: { name: "Parks", group: L.layerGroup() },
+            parking: { name: "Car Parks & Parking Garages", group: L.layerGroup() },
+            gas: { name: "Gas Stations", group: L.layerGroup() },
+            subway: { name: "Subway Stations & El-Train Stations", group: L.layerGroup() },
+            skycar: { name: "Skycar Stations", group: L.layerGroup() },
+            river: { name: "Rivers", group: L.layerGroup() },
+            bay: { name: "Bays", group: L.layerGroup() },
+            lake: { name: "Lakes", group: L.layerGroup() },
+            bridge: { name: "Bridges", group: L.layerGroup() },
+            tunnel: { name: "Tunnels", group: L.layerGroup() },
+            toll: { name: "Toll Booths", group: L.layerGroup() },
+            airport: { name: "Airports", group: L.layerGroup() },
+            island: { name: "Islands", group: L.layerGroup() },
+            region: { name: "Regions", group: L.layerGroup() },
+            district: { name: "Districts", group: L.layerGroup() },
+            vehicletheft: { name: "Vehicle Thefts", group: L.layerGroup() },
+            church: { name: "Churches", group: L.layerGroup() },
+            cemetery: { name: "Cemeteries", group: L.layerGroup() },
+            windowlift: { name: "Window Washing Lifts", group: L.layerGroup() },
+            government: { name: "Local Government & Public Services", group: L.layerGroup() },
+            bar: { name: "Bars", group: L.layerGroup() },
+            comedy: { name: "Comedy Clubs", group: L.layerGroup() },
+            club: { name: "Clubs", group: L.layerGroup() },
+            nightclub: { name: "Nightclubs", group: L.layerGroup() },
+            strip: { name: "Strip Clubs / Gentlemen’s Clubs", group: L.layerGroup() },
+            pool: { name: "Pool Halls", group: L.layerGroup() },
+            dart: { name: "Dart Clubs", group: L.layerGroup() },
+            bowling: { name: "Bowling Alleys", group: L.layerGroup() },
+            cabaret: { name: "Cabaret Clubs", group: L.layerGroup() },
+            airhockey: { name: "Air Hockey", group: L.layerGroup() },
+            dancing: { name: "Dancing", group: L.layerGroup() },
+            construction: { name: "Construction Sites", group: L.layerGroup() },
+            atm: { name: "ATMs", group: L.layerGroup() },
+            vehicle: { name: "Vehicles", group: L.layerGroup() },
+            computer: { name: "Computers", group: L.layerGroup() },
+            card: { name: "Cards", group: L.layerGroup() },
+            safehouse: { name: "Safehouses", group: L.layerGroup() },
+            clubhouse: { name: "Clubhouses", group: L.layerGroup() },
+            easteregg: { name: "Easter Eggs", group: L.layerGroup() },
+            highway: { name: "Highways", group: L.layerGroup() },
+            beach: { name: "Beaches", group: L.layerGroup() },
+            golf: { name: "Golf Clubs", group: L.layerGroup() },
+            vendor: { name: "Street Vendors", group: L.layerGroup() },
+            railway: { name: "Abandoned Railways & Abandoned Railway Lines", group: L.layerGroup() },
+            glitch: { name: "Glitches", group: L.layerGroup() },
+            binocular: { name: "Binoculars", group: L.layerGroup() },
+            multiplayer: { name: "Multiplayer", group: L.layerGroup() },
+            laundromat: { name: "Laundromats", group: L.layerGroup() },
+            ferry: { name: "Ferry Stops & Ferry Terminals", group: L.layerGroup() },
+            bus: { name: "Bus Stops & Bus Depots", group: L.layerGroup() },
+            assassination: { name: "Assassinations", group: L.layerGroup() },
+            helitour: { name: "Heli Tours", group: L.layerGroup() },
+            boattour: { name: "Boat Tours", group: L.layerGroup() },
+            lawfirm: { name: "Law Firms", group: L.layerGroup() },
+            taxi: { name: "Taxi Services", group: L.layerGroup() },
+            turfwar: { name: "Turf War", group: L.layerGroup() },
+            jamaicangangbase: { name: "Jamaican Gang Bases (Turf War)", group: L.layerGroup() },
+            russiangangbase: { name: "Russian Gang Bases (Turf War)", group: L.layerGroup() },
+            bank: { name: "Banks", group: L.layerGroup() },
+            education: { name: "Schools, Colleges, Universities & Educational Institutions", group: L.layerGroup() },
+            museum: { name: "Museums", group: L.layerGroup() },
+            art: { name: "Art Galleries", group: L.layerGroup() },
+            library: { name: "Libraries", group: L.layerGroup() },
+            showroom: { name: "Car Showrooms", group: L.layerGroup() },
+            crimewave: { name: "Crimewave", group: L.layerGroup() }
+        };
+
+        // DLCs & Editions Tracking Filters
+        const dlcGroups = {
+            tlad: { name: "DLC: The Lost and Damned", group: L.layerGroup() },
+            tbogt: { name: "DLC: The Ballad of Gay Tony", group: L.layerGroup() },
+            eflc: { name: "Edition: Episodes from Liberty City", group: L.layerGroup() },
+            gtao: { name: "Feature: Grand Theft Auto Online & Multiplayer", group: L.layerGroup() },
+            complete: { name: "Edition: Complete Edition", group: L.layerGroup() },
+            remake: { name: "Edition: Remake", group: L.layerGroup() }
+        };
+
+        // Enterable Locations Tracking Filter
+        const enterableGroups = {
+            enterable: { name: "Enterable", group: L.layerGroup() }
+        };
+
+        // Create custom icons for each marker type
+        const customIcons = {
+            poi: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-poi.png', iconSize: [42, 42] }),
+            restaurant: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-restaurant.png', iconSize: [42, 42] }),
+            cluckinbell: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-cluckinbell.png', iconSize: [42, 42] }),
+            burgershot: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-burgershot.png', iconSize: [42, 42] }),
+            flyingrat: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-hiddenpackage.png', iconSize: [52, 52] }),
+            police: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-police.png', iconSize: [52, 52] }),
+            fire: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-fire.png', iconSize: [52, 52] }),
+            hospital: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-hospital.png', iconSize: [52, 52] }),
+            paynspray: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-paynspray.png', iconSize: [52, 52] }),
+            weapon: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon.png', iconSize: [52, 52] }),
+            landmark: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-landmark.png', iconSize: [52, 52] }),
+            park: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-park.png', iconSize: [52, 52] }),
+            parking: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-parking-park.png', iconSize: [52, 52] }),
+            fma: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-parking-fma.png', iconSize: [52, 52] }),
+            gas: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas.png', iconSize: [52, 52] }),
+            ron: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas-ron.png', iconSize: [52, 52] }),
+            terroil: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas-terroil.png', iconSize: [52, 52] }),
+            globeoil: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas-globeoil.png', iconSize: [52, 52] }),
+            subway: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-subwaystation.png', iconSize: [52, 52] }),
+            subwayexchange: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-subwaystation-exchangehere.png', iconSize: [52, 52] }),
+            38: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-38.png', iconSize: [52, 52] }),
+            ja: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-ja.png', iconSize: [52, 52] }),
+            kc: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-kc.png', iconSize: [52, 52] }),
+            eb: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-eb.png', iconSize: [52, 52] }),
+            skycar: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-skycar.png', iconSize: [52, 52] }),
+            lake: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-lake.png', iconSize: [52, 52] }),
+            bay: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-lake.png', iconSize: [52, 52] }),
+            river: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-river.png', iconSize: [52, 52] }),
+            bridge: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bridge.png', iconSize: [52, 52] }),
+            tunnel: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tunnel.png', iconSize: [52, 52] }),
+            toll: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tollbooth.png', iconSize: [52, 52] }),
+            airport: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-airport.png', iconSize: [52, 52] }),
+            island: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-island.png', iconSize: [52, 52] }),
+            region: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-neighbourhood.png', iconSize: [52, 52] }),
+            district: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-neighbourhood.png', iconSize: [52, 52] }),
+            church: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-church.png', iconSize: [52, 52] }),
+            cemetery: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-cemetery.png', iconSize: [52, 52] }),
+            windowlift: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-windowlift.png', iconSize: [62, 62] }),
+            construction: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-construction.png', iconSize: [52, 52] }),
+            government: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-government.png', iconSize: [52, 52] }),
+            sanitation: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-sanitation.png', iconSize: [52, 52] }),
+            mayor: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-mayor.png', iconSize: [52, 52] }),
+            maisonette9: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-maisonette9.png', iconSize: [52, 52] }),
+            hercules: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-hercules.png', iconSize: [52, 52] }),
+            bahamamamas: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-bahamamamas.png', iconSize: [52, 52] }),
+            airhockey: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-airhockey.png', iconSize: [52, 52] }),
+            strip: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-stripclub.png', iconSize: [52, 52] }),
+            comedy: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-comedyclub.png', iconSize: [52, 52] }),
+            club: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-club.png', iconSize: [52, 52] }),
+            cabaret: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-cabaretclub.png', iconSize: [52, 52] }),
+            bowling: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bowling.png', iconSize: [52, 52] }),
+            pool: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-pool.png', iconSize: [52, 52] }),
+            dart: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-darts.png', iconSize: [52, 52] }),
+            bar: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bar.png', iconSize: [52, 52] }),
+            dancing: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-dancing.png', iconSize: [52, 52] }),
+            atm: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-atm.png', iconSize: [52, 52] }),
+            vehicle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-car.png', iconSize: [52, 52] }),
+            card: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-card.png', iconSize: [52, 52] }),
+            computer: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-computer.png', iconSize: [52, 52] }),
+            safehouse: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-safehouse.png', iconSize: [52, 52] }),
+            thelostmc: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-thelostmc.png', iconSize: [52, 52] }),
+            theangelsofdeathmc: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-theangelsofdeathmc.png', iconSize: [52, 52] }),
+            theuptownriderzmc: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-theuptownriderzmc.png', iconSize: [52, 52] }),
+            tladsafehouse: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-safehouse.png', iconSize: [52, 52] }),
+            tladcomputer: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-computer.png', iconSize: [52, 52] }),
+            tbogtsafehouse: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-safehouse.png', iconSize: [52, 52], }),
+            easteregg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-easteregg.png', iconSize: [52, 52] }),
+            beach: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-beach.png', iconSize: [52, 52] }),
+            highway: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-ushighway.png', iconSize: [52, 52] }),
+            golf: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-golf.png', iconSize: [52, 52] }),
+            vendor: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-vendor.png', iconSize: [52, 52] }),
+            binocular: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-binocular.png', iconSize: [52, 52] }),
+            glitch: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-glitch.png', iconSize: [52, 52] }),
+            railway: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-rail.png', iconSize: [52, 52] }),
+            multiplayer: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-multiplayer.png', iconSize: [52, 52] }),
+            laundromat: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-laundromat.png', iconSize: [52, 52] }),
+            ferry: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-ferrystop.png', iconSize: [52, 52] }),
+            ferryterminal: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-ferryterminal.png', iconSize: [52, 52] }),
+            bus: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-busstop.png', iconSize: [52, 52] }),
+            busdepot: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-busdepot.png', iconSize: [52, 52] }),
+            assassination: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-assassination.png', iconSize: [52, 52] }),
+            helitour: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-helitour.png', iconSize: [52, 52] }),
+            boattour: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-boattour.png', iconSize: [52, 52] }),
+            unknowncontact: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-contact-unknown.png', iconSize: [52, 52] }),
+            lawyer: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-lawyer.png', iconSize: [52, 52] }),
+            taxi: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-taxi.png', iconSize: [52, 52] }),
+            armour: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-armour.png', iconSize: [52, 52] }),
+            assaultrifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-assaultrifle.png', iconSize: [52, 52] }),
+            baseballbat: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-baseballbat.png', iconSize: [52, 52] }),
+            carbinerifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-carbinerifle.png', iconSize: [52, 52] }),
+            combatpistol: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-combatpistol.png', iconSize: [52, 52] }),
+            combatshotgun: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-combatshotgun.png', iconSize: [52, 52] }),
+            combatsniperrifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-combatsniperrifle.png', iconSize: [52, 52] }),
+            grenade: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-grenade.png', iconSize: [52, 52] }),
+            aid: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-health.png', iconSize: [52, 52] }),
+            knife: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-knife.png', iconSize: [52, 52] }),
+            microsmg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-microsmg.png', iconSize: [52, 52] }),
+            molotovcocktail: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-molotovcocktail.png', iconSize: [52, 52] }),
+            pistol: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-pistol.png', iconSize: [52, 52] }),
+            pumpshotgun: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-pumpshotgun.png', iconSize: [52, 52] }),
+            rpg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-rpg.png', iconSize: [52, 52] }),
+            smg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-smg.png', iconSize: [52, 52] }),
+            sniperrifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-sniperrifle.png', iconSize: [52, 52] }),
+            jamaicangangbaseturfwar: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-multiplayer-turfwar-jamaicangangbase.png', iconSize: [52, 52] }),
+            russiangangbaseturfwar: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-multiplayer-turfwar-russiangangbase.png', iconSize: [52, 52] }),
+            bank: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bank.png', iconSize: [52, 52] }),
+            museum: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-museum.png', iconSize: [52, 52] }),
+            library: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-library.png', iconSize: [52, 52] }),
+            education: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-education.png', iconSize: [52, 52] }),
+            art: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-art.png', iconSize: [52, 52] }),
+            showroom: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-showroom.png', iconSize: [52, 52] }),
+            toilet: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-toilet.png', iconSize: [52, 52] }),
+            crimewave: L.divIcon({
+                className: 'crimewave-marker',
+                html: '<i class="fa-solid fa-circle" aria-hidden="true"></i>',
+                iconSize: [18, 18],
+                iconAnchor: [9, 9],
+                popupAnchor: [0, -9]
+            })
+        };
+
+        // 6. Location Database
+        const locations = [
+            // POINT OF INTEREST
+            // Point of Interest
+            { id: "poi-1", name: "RON Building", icon: "poi", type: "poi", y: 1081, x: 738, image: "" },
+            { id: "poi-2", name: "Statue of Happiness", enterable: "yes", icon: "poi", type: "poi", y: 278, x: 1006, image: "" },
+            { id: "poi-3", name: "Alderney State Correctional Facility", enterable: "yes", icon: "poi", type: "poi", y: 452, x: 770, image: "" },
+            { id: "poi-4", name: "233 Liberty Lane", icon: "poi", type: "poi", y: 415, x: 1212, image: "" },
+            { id: "poi-5", name: "Heli Tours", icon: "poi", type: "poi", y: 281, x: 1510, image: "" },
+            { id: "poi-6", name: "Pier 45", icon: "poi", type: "poi", y: 397, x: 1528, image: "" },
+            { id: "poi-7", name: "City Hall", icon: "poi", type: "poi", y: 472, x: 1231, image: "" },
+            { id: "poi-8", name: "Rotterdam Tower", enterable: "yes", icon: "poi", type: "poi", y: 601, x: 1169, image: "" },
+            { id: "poi-9", name: "Grand Easton Terminal", icon: "poi", type: "poi", y: 649, x: 1333, image: "" },
+            { id: "poi-10", name: "The GetaLife Building", icon: "poi", type: "poi", y: 685, x: 1328, image: "" },
+            { id: "poi-11", name: "CC (Civilization Committee)", enterable: "restricted", icon: "poi", type: "poi", y: 840, x: 1412, image: "" },
+            { id: "poi-12", name: "Star Junction", icon: "poi", type: "poi", y: 788, x: 1216, image: "" },
+            { id: "poi-13", name: "Middle Park", icon: "poi", type: "poi", y: 1137, x: 1213, image: "" },
+            { id: "poi-14", name: "Randolf Art Center", icon: "poi", type: "poi", y: 1002, x: 1071, image: "" },
+            { id: "poi-15", name: "Broker Navy Yard", icon: "poi", type: "poi", y: 575, x: 1725, image: "" },
+            { id: "poi-16", name: "Funland", icon: "poi", type: "poi", y: 330, x: 1893, image: "" },
+            { id: "poi-17", name: "Firefly Island Boardwalk", icon: "poi", type: "poi", y: 305, x: 1890, image: "" },
+            { id: "poi-18", name: "Broker Promenade", icon: "poi", type: "poi", y: 364, x: 1709, image: "" },
+            { id: "poi-19", name: "The Screamer", icon: "poi", type: "poi", y: 352, x: 1919, image: "" },
+            { id: "poi-20", name: "Soldiers Plaza", icon: "poi", type: "poi", y: 617, x: 1883, image: "" },
+            { id: "poi-21", name: "The Monoglobe", icon: "poi", type: "poi", y: 942, x: 2081, image: "" },
+            { id: "poi-22", name: "Liberty State Pavilion Towers", enterable: "yes", icon: "poi", type: "poi", y: 1105, x: 2156, image: "" },
+            { id: "poi-23", name: "LC24 Tower", icon: "poi", type: "poi", y: 975, x: 1987, image: "" },
+            { id: "poi-24", name: "NUCA National Union of Contemporary Arts", icon: "poi", type: "poi", y: 1006, x: 1988, image: "" },
+            { id: "poi-25", name: "Dukes Bay Promenade", icon: "poi", type: "poi", y: 1211, x: 1981, image: "" },
+            { id: "poi-26", name: "Colony Island Lighthouse", icon: "poi", type: "poi", y: 858, x: 1560, image: "" },
+            { id: "poi-27", name: "Colony Island Hospital", enterable: "yes", icon: "poi", type: "poi", y: 619, x: 1575, image: "" },
+            { id: "poi-28", name: "Middle Park Fountain", icon: "poi", type: "poi", y: 1048, x: 1198, image: "" },
+            { id: "poi-29", name: "Middle Park Boathouse", icon: "poi", type: "poi", y: 1186, x: 1211, image: "" },
+            { id: "poi-30", name: "West River Park Monument", icon: "poi", type: "poi", y: 1086, x: 1021, image: "" },
+            { id: "poi-31", name: "Golden Pier", icon: "poi", type: "poi", y: 696, x: 996, image: "" },
+            { id: "poi-32", name: "Castle Gardens", icon: "poi", type: "poi", y: 507, x: 997, image: "" },
+            { id: "poi-33", name: "253 Liberty Lane", icon: "poi", type: "poi", y: 444, x: 1198, image: "" },
+            { id: "poi-34", name: "Civic Citadel", icon: "poi", type: "poi", y: 444, x: 1273, image: "" },
+            { id: "poi-35", name: "FIB Building", icon: "poi", type: "poi", y: 708, x: 1371, image: "" },
+            { id: "poi-36", name: "Funland Miniature Golf", icon: "poi", type: "poi", y: 313, x: 1899, image: "" },
+            { id: "poi-37", name: "The Platypus", enterable: "yes", icon: "poi", type: "poi", y: 532, x: 1687, image: "" },
+            { id: "poi-38", name: "LTA Liberty City Transport Authority", icon: "poi", type: "poi", y: 658, x: 1820, image: "" },
+            { id: "poi-39", name: "Chinatown Torii Gate", icon: "poi", type: "poi", y: 444, x: 1385, image: "" },
+            { id: "poi-40", name: "Broker Bridge Gate", icon: "poi", type: "poi", y: 446, x: 1398, image: "" },
+            { id: "poi-41", name: "The Zirconium Building", icon: "poi", type: "poi", y: 741, x: 1319, image: "" },
+            { id: "poi-42", name: "The Triangle Building", icon: "poi", type: "poi", y: 600, x: 1279, image: "" },
+            { id: "poi-43", name: "Dragon Heart Plaza", icon: "poi", type: "poi", y: 433, x: 1372, image: "" },
+            { id: "poi-44", name: "150 Diamond Street", icon: "poi", type: "poi", y: 435, x: 1311, image: "" },
+            { id: "poi-45", name: "Albany Avenue Oriental Building", icon: "poi", type: "poi", y: 482, x: 1406, image: "" },
+            { id: "poi-46", name: "Bridge Lane North Building", icon: "poi", type: "poi", y: 478, x: 1425, image: "" },
+            { id: "poi-47", name: "Bank of Liberty", enterable: "yes via glitching", icon: "poi", type: "poi", y: 415, x: 1314, image: "https://warrenwoodhouse.github.io/maps/gta/iv/images-tbogt-bankofliberty.gif" },
+            { id: "poi-48", name: "East Holland Cinema", icon: "poi", type: "poi", y: 1405, x: 1194, image: "" },
+            { id: "poi-49", name: "Middle Park Toilet Block", icon: "poi", type: "poi", y: 1060, x: 1199, image: "" },
+            { id: "poi-50", name: "Cleethorpes Tower", icon: "poi", type: "poi", y: 992, x: 1321, image: "" },
+            { id: "poi-51", name: "Africa Tower", icon: "poi", type: "poi", y: 916, x: 1370, image: "" },
+            { id: "poi-52", name: "The Panoramic Towers", icon: "poi", type: "poi", y: 901, x: 1352, image: "" },
+            { id: "poi-53", name: "Jantet’s", icon: "poi", type: "poi", y: 1004, x: 1372, image: "" },
+            // Safehouses
+            { id: "safehouse-1", name: "Broker Safehouse", enterable: "yes, story specific", icon: "safehouse", type: "safehouse", y: 390, x: 1782, image: "" },
+            { id: "safehouse-2", name: "South Bohan Safehouse", enterable: "yes", icon: "safehouse", type: "safehouse", y: 1373, x: 1626, image: "" },
+            { id: "safehouse-3", name: "Middle Park East Safehouse", enterable: "yes", icon: "safehouse", type: "safehouse", y: 1084, x: 1378, image: "" },
+            { id: "safehouse-4", name: "Playboy X’s Penthouse", enterable: "yes", icon: "safehouse", type: "safehouse", y: 1413, x: 1104, image: "" },
+            { id: "safehouse-5", name: "Alderney Safehouse", enterable: "yes", icon: "safehouse", type: "safehouse", y: 1115, x: 826, image: "" },
+            { id: "safehouse-6", name: "The Lost MC Clubhouse", enterable: "yes, story specific", icon: "tladsafehouse", type: "safehouse", dlc: "tlad", y: 830, x: 435, image: "" },
+            { id: "safehouse-7", name: "Brian Jeremy’s Safehouse", enterable: "yes", icon: "tladsafehouse", type: "safehouse", dlc: "tlad", y: 615, x: 318, image: "" },
+            { id: "safehouse-8", name: "Luis’ Apartment", enterable: "yes", icon: "tbogtsafehouse", type: "safehouse", dlc: "tbogt", y: 1370, x: 1094, image: "" },
+            // Clubhouses
+            { id: "clubhouse-1", name: "The Lost MC Clubhouse", icon: "thelostmc", type: "clubhouse", dlc: "tlad", y: 830, x: 435, image: "" },
+            { id: "clubhouse-2", name: "The Angels of Death MC Clubhouse", icon: "theangelsofdeathmc", type: "clubhouse", dlc: "tlad", y: 1272, x: 1000, image: "" },
+            { id: "clubhouse-3", name: "The Uptown Riderz MC Clubhouse", icon: "theuptownriderzmc", type: "clubhouse", dlc: "tlad", y: 1487, x: 1208, image: "" },
+            // Parks
+            { id: "park-1", name: "Outlook Park", icon: "park", type: "park", y: 590, x: 1848, image: "" },
+            { id: "park-2", name: "Meadows Park", icon: "park", type: "park", y: 986, x: 2079, image: "" },
+            { id: "park-3", name: "Gantry Park / Dukes Bay Park", icon: "park", type: "park", y: 1179, x: 1924, image: "" },
+            { id: "park-4", name: "Steinway Park", icon: "park", type: "park", y: 1038, x: 1779, image: "" },
+            { id: "park-5", name: "Welham Parkway", icon: "park", type: "park", y: 1632, x: 1637, image: "" },
+            { id: "park-6", name: "Charge Island Park", icon: "park", type: "park", y: 1193, x: 1633, image: "" },
+            { id: "park-7", name: "Middle Park", icon: "park", type: "park", y: 1112, x: 1212, image: "" },
+            { id: "park-8", name: "West River Park", icon: "park", type: "park", y: 1118, x: 1012, image: "" },
+            { id: "park-9", name: "Castle Gardens", icon: "park", type: "park", y: 506, x: 992, image: "" },
+            { id: "park-10", name: "City Hall Park", icon: "park", type: "park", y: 444, x: 1235, image: "" },
+            { id: "park-11", name: "Pier 45", icon: "park", type: "park", y: 394, x: 1531, image: "" },
+            { id: "park-12", name: "Castle Park", icon: "park", type: "park", y: 135, x: 1265, image: "" },
+            { id: "park-13", name: "Happiness Park", icon: "park", type: "park", y: 175, x: 1006, image: "" },
+            { id: "park-14", name: "Alderney Promenade", icon: "park", type: "park", y: 1098, x: 912, image: "" },
+            { id: "park-15", name: "Colony Park", icon: "park", type: "park", y: 835, x: 1557, image: "" },
+            { id: "park-16", name: "Dukes Park", icon: "park", type: "park", y: 920, x: 1741, image: "" },
+            { id: "park-17", name: "Rotterdam Hill Park", icon: "park", type: "park", y: 726, x: 1761, image: "" },
+            { id: "park-18", name: "Firefly Projects Park", icon: "park", type: "park", y: 527, x: 2005, image: "" },
+            { id: "park-19", name: "Lancet Courtyard Park", icon: "park", type: "park", y: 817, x: 1359, image: "" },
+            { id: "park-20", name: "Acter Park", icon: "park", type: "park", y: 780, x: 412, image: "" },
+            { id: "park-21", name: "Rubin Swinger Basketball Courts", icon: "park", type: "park", y: 1402, x: 1205, image: "" },
+            { id: "park-22", name: "Westminster Park", icon: "park", type: "park", y: 619, x: 1106, image: "" },
+            // Islands
+            { id: "island-1", name: "Alderney Island", icon: "island", type: "island", y: 929, x: 777, image: "" },
+            { id: "island-2", name: "Algonquin Island", icon: "island", type: "island", y: 990, x: 999, image: "" },
+            { id: "island-3", name: "Middle Park Island", icon: "island", type: "island", y: 1207, x: 1230, image: "" },
+            { id: "island-4", name: "Colony Island", icon: "island", type: "island", y: 608, x: 1569, image: "" },
+            { id: "island-5", name: "Charge Island", icon: "island", type: "island", y: 1129, x: 1581, image: "" },
+            { id: "island-6", name: "Bohan Island", icon: "island", type: "island", y: 1280, x: 1556, image: "" },
+            { id: "island-7", name: "Firefly Island", icon: "island", type: "island", y: 262, x: 1689, image: "" },
+            { id: "island-8", name: "East Island", icon: "island", type: "island", y: 926, x: 1734, image: "" },
+            { id: "island-9", name: "Happiness Island", icon: "island", type: "island", y: 110, x: 1048, image: "" },
+            { id: "island-10", name: "Acter Island", icon: "island", type: "island", y: 432, x: 228, image: "" },
+            // Tunnels
+            { id: "tunnel-1", name: "Dukes-Broker Tunnel", icon: "tunnel", type: "tunnel", y: 754, x: 2014, image: "" },
+            { id: "tunnel-2", name: "Castle Gardens Tunnel", icon: "tunnel", type: "tunnel", y: 207, x: 1263, image: "" },
+            { id: "tunnel-3", name: "Union Drive Tunnel", icon: "tunnel", type: "tunnel", y: 877, x: 1418, image: "" },
+            { id: "tunnel-4", name: "Booth Tunnel", icon: "tunnel", type: "tunnel", y: 825, x: 1068, image: "" },
+            // Bridges
+            { id: "bridge-1", name: "Plumbers Skyway", icon: "bridge", type: "bridge", y: 866, x: 665, image: "" },
+            { id: "bridge-2", name: "Acter Bridge", icon: "bridge", type: "bridge", y: 580, x: 422, image: "" },
+            { id: "bridge-3", name: "Mandrel Bridge", icon: "bridge", type: "bridge", y: 573, x: 543, image: "" },
+            { id: "bridge-4", name: "Plumbers Skyway Bridge", icon: "bridge", type: "bridge", y: 571, x: 591, image: "" },
+            { id: "bridge-5", name: "Plumbers Skyway Bridge", icon: "bridge", type: "bridge", y: 576, x: 367, image: "" },
+            { id: "bridge-6", name: "Hickey Bridge", icon: "bridge", type: "bridge", y: 1251, x: 953, image: "" },
+            { id: "bridge-7", name: "Middle Park Bridge", icon: "bridge", type: "bridge", y: 1140, x: 1213, image: "" },
+            { id: "bridge-8", name: "East Borough Bridge", icon: "bridge", type: "bridge", y: 1172, x: 1489, image: "" },
+            { id: "bridge-9", name: "East Borough Bridge", icon: "bridge", type: "bridge", y: 971, x: 1704, image: "" },
+            { id: "bridge-10", name: "East Borough Bridge", icon: "bridge", type: "bridge", y: 1258, x: 1601, image: "" },
+            { id: "bridge-11", name: "Charge Island West Bridge", icon: "bridge", type: "bridge", y: 1092, x: 1551, image: "" },
+            { id: "bridge-12", name: "Charge Island East Bridge", icon: "bridge", type: "bridge", y: 1092, x: 1570, image: "" },
+            { id: "bridge-13", name: "Northwood Heights Bridge", icon: "bridge", type: "bridge", y: 1525, x: 1372, image: "" },
+            { id: "bridge-14", name: "Northwood Heights Rail Bridge", icon: "bridge", type: "bridge", y: 1489, x: 1388, image: "" },
+            { id: "bridge-15", name: "Windmill Rail Bridge", icon: "bridge", type: "bridge", y: 1418, x: 1768, image: "" },
+            { id: "bridge-16", name: "Industrial Bridge (Under Construction)", icon: "bridge", type: "bridge", y: 1384, x: 1810, image: "" },
+            { id: "bridge-17", name: "Grand Boulevard West Bridge", icon: "bridge", type: "bridge", y: 1576, x: 1686, image: "" },
+            { id: "bridge-18", name: "Grand Boulevard East Bridge", icon: "bridge", type: "bridge", y: 1620, x: 1729, image: "" },
+            { id: "bridge-19", name: "Dukes Bay Bridge", icon: "bridge", type: "bridge", y: 1313, x: 2044, image: "" },
+            { id: "bridge-20", name: "Freetown Bridge", icon: "bridge", type: "bridge", y: 787, x: 2253, image: "" },
+            { id: "bridge-21", name: "Meadows Hill Bridge", icon: "bridge", type: "bridge", y: 816, x: 2118, image: "" },
+            { id: "bridge-22", name: "Meadows Park Bridge", icon: "bridge", type: "bridge", y: 884, x: 2081, image: "" },
+            { id: "bridge-23", name: "Outlook Park Bridge", icon: "bridge", type: "bridge", y: 616, x: 1846, image: "" },
+            { id: "bridge-24", name: "Broker Bridge", icon: "bridge", type: "bridge", y: 444, x: 1617, image: "" },
+            { id: "bridge-25", name: "Leaper’s Bridge", icon: "bridge", type: "bridge", y: 628, x: 1505, image: "" },
+            { id: "bridge-26", name: "Algonquin Bridge", icon: "bridge", type: "bridge", y: 786, x: 1655, image: "" },
+            // Airports
+            { id: "airport-1", name: "FIA Francis International Airport", enterable: "restricted", icon: "airport", type: "airport", y: 855, x: 2541, image: "" },
+            // Rivers
+            { id: "river-1", name: "Humboldt River", icon: "river", type: "river", y: 882, x: 1616, image: "" },
+            { id: "river-2", name: "Charge Island Sound", icon: "river", type: "river", y: 1048, x: 1476, image: "" },
+            { id: "river-3", name: "Northwood Sound", icon: "river", type: "river", y: 1360, x: 1436, image: "" },
+            { id: "river-4", name: "Colony Island Sound", icon: "river", type: "river", y: 734, x: 1474, image: "" },
+            { id: "river-5", name: "West River", icon: "river", type: "river", y: 734, x: 874, image: "" },
+            { id: "river-6", name: "Acter Sound", icon: "river", type: "river", y: 568, x: 476, image: "" },
+            { id: "river-7", name: "Charge Island Canal", icon: "river", type: "river", y: 1105, x: 1583, image: "" },
+            // Bays
+            { id: "bay-1", name: "East Hook Bay", icon: "lake", type: "bay", y: 326, x: 1630, image: "" },
+            { id: "bay-2", name: "Dukes Bay", icon: "lake", type: "bay", y: 1284, x: 1882, image: "" },
+            { id: "bay-3", name: "Humboldt Bay", icon: "lake", type: "bay", y: 374, x: 942, image: "" },
+            { id: "bay-4", name: "Alderney Bay", icon: "lake", type: "bay", y: 962, x: 914, image: "" },
+            // Lakes
+            { id: "lake-1", name: "North Lake", icon: "lake", type: "lake", y: 1183, x: 1228, image: "" },
+            { id: "lake-2", name: "South Lake", icon: "lake", type: "lake", y: 1082, x: 1203, image: "" },
+            { id: "lake-3", name: "Welham Lake", icon: "lake", type: "lake", y: 1630, x: 1585, image: "" },
+            // Beaches
+            { id: "beach-1", name: "Firefly Island Beach", icon: "beach", type: "beach", y: 248, x: 1843, image: "" },
+            { id: "beach-2", name: "Beechwood Beach", icon: "beach", type: "beach", y: 682, x: 2214, image: "" },
+            { id: "beach-3", name: "Meadow Beach", icon: "beach", type: "beach", y: 1199, x: 2138, image: "" },
+            { id: "beach-4", name: "Bohan Beach", icon: "beach", type: "beach", y: 1694, x: 1641, image: "" },
+            { id: "beach-5", name: "Alderney Beach", icon: "beach", type: "beach", y: 1418, x: 913, image: "" },
+            { id: "beach-6", name: "Westdyke Beach", icon: "beach", type: "beach", y: 1297, x: 548, image: "" },
+            // Highways
+            { id: "highway-1", name: "Broker-Dukes Expressway", icon: "highway", type: "highway", y: 526, x: 2061, image: "" },
+            { id: "highway-2", name: "Union Drive East", icon: "highway", type: "highway", y: 487, x: 1478, image: "" },
+            { id: "highway-3", name: "Union Drive West", icon: "highway", type: "highway", y: 851, x: 1035, image: "" },
+            { id: "highway-4", name: "Plumbers Skyway", icon: "highway", type: "highway", y: 981, x: 418, image: "" },
+            { id: "highway-5", name: "Northern Expressway", icon: "highway", type: "highway", y: 1567, x: 1560, image: "" },
+            { id: "highway-6", name: "Broker-Dukes Expressway", icon: "highway", type: "highway", y: 981, x: 1954, image: "" },
+            { id: "highway-7", name: "Francis International Airport Expressway", icon: "highway", type: "highway", y: 874, x: 2387, image: "" },
+            { id: "highway-8", name: "Algonquin Expressway", icon: "highway", type: "highway", y: 809, x: 2135, image: "" },
+            { id: "highway-9", name: "Broker Expressway", icon: "highway", type: "highway", y: 476, x: 2017, image: "" },
+            { id: "highway-10", name: "Charge Island Expressway", icon: "highway", type: "highway", y: 973, x: 1765, image: "" },
+            // Regions
+            { id: "region-1", name: "Broker", icon: "region", type: "region", y: 458, x: 1863, image: "" },
+            { id: "region-2", name: "Dukes", icon: "region", type: "region", y: 965, x: 1946, image: "" },
+            { id: "region-3", name: "Bohan", icon: "region", type: "region", y: 1563, x: 1611, image: "" },
+            { id: "region-4", name: "Algonquin", icon: "region", type: "region", y: 783, x: 1215, image: "" },
+            { id: "region-5", name: "Alderney", icon: "region", type: "region", y: 1063, x: 646, image: "" },
+            // Districts
+            { id: "district-1", name: "Beachgate", icon: "district", type: "district", y: 257, x: 2012, image: "" },
+            { id: "district-2", name: "Firefly Island", icon: "district", type: "district", y: 256, x: 1796, image: "" },
+            { id: "district-3", name: "Hove Beach", icon: "district", type: "district", y: 479, x: 1783, image: "" },
+            { id: "district-4", name: "Firefly Projects", icon: "district", type: "district", y: 437, x: 1980, image: "" },
+            { id: "district-5", name: "East Hook", icon: "district", type: "district", y: 621, x: 1731, image: "" },
+            { id: "district-6", name: "Outlook", icon: "district", type: "district", y: 620, x: 1889, image: "" },
+            { id: "district-7", name: "South Slopes", icon: "district", type: "district", y: 583, x: 2008, image: "" },
+            { id: "district-8", name: "Schottler", icon: "district", type: "district", y: 691, x: 2016, image: "" },
+            { id: "district-9", name: "Rotterdam Hill", icon: "district", type: "district", y: 733, x: 1796, image: "" },
+            { id: "district-10", name: "Downtown Broker", icon: "district", type: "district", y: 769, x: 1881, image: "" },
+            { id: "district-11", name: "BOABO", icon: "district", type: "district", y: 852, x: 1739, image: "" },
+            { id: "district-12", name: "Beechwood City", icon: "district", type: "district", y: 769, x: 2136, image: "" },
+            { id: "district-13", name: "Cerveza Heights", icon: "district", type: "district", y: 867, x: 2008, image: "" },
+            { id: "district-14", name: "East Island City", icon: "district", type: "district", y: 933, x: 1865, image: "" },
+            { id: "district-15", name: "Steinway", icon: "district", type: "district", y: 1111, x: 1800, image: "" },
+            { id: "district-16", name: "Dukes Bay", icon: "district", type: "district", y: 1167, x: 1952, image: "" },
+            { id: "district-17", name: "Meadows Park", icon: "district", type: "district", y: 968, x: 2084, image: "" },
+            { id: "district-18", name: "Liberty City Pavilion", icon: "district", type: "district", y: 1074, x: 2145, image: "" },
+            { id: "district-19", name: "Meadow Hills", icon: "district", type: "district", y: 930, x: 2128, image: "" },
+            { id: "district-20", name: "Willis", icon: "district", type: "district", y: 967, x: 2210, image: "" },
+            { id: "district-21", name: "Francis International Airport", icon: "district", type: "district", y: 854, x: 2544, image: "" },
+            { id: "district-22", name: "Charge Island", icon: "district", type: "district", y: 1075, x: 1582, image: "" },
+            { id: "district-23", name: "South Bohan", icon: "district", type: "district", y: 1358, x: 1575, image: "" },
+            { id: "district-24", name: "Fortside", icon: "district", type: "district", y: 1505, x: 1590, image: "" },
+            { id: "district-25", name: "Chase Point", icon: "district", type: "district", y: 1381, x: 1740, image: "" },
+            { id: "district-26", name: "Industrial", icon: "district", type: "district", y: 1494, x: 1847, image: "" },
+            { id: "district-27", name: "Windmill", icon: "district", type: "district", y: 1463, x: 1700, image: "" },
+            { id: "district-28", name: "Little Bay", icon: "district", type: "district", y: 1526, x: 2046, image: "" },
+            { id: "district-29", name: "Northern Gardens", icon: "district", type: "district", y: 1660, x: 1919, image: "" },
+            { id: "district-30", name: "Boulevard", icon: "district", type: "district", y: 1663, x: 1571, image: "" },
+            { id: "district-31", name: "Northwood Heights", icon: "district", type: "district", y: 1491, x: 1289, image: "" },
+            { id: "district-32", name: "Northwood", icon: "district", type: "district", y: 1494, x: 1185, image: "" },
+            { id: "district-33", name: "East Holland", icon: "district", type: "district", y: 1338, x: 1279, image: "" },
+            { id: "district-34", name: "North Holland", icon: "district", type: "district", y: 1337, x: 1062, image: "" },
+            { id: "district-35", name: "Middle Park", icon: "district", type: "district", y: 1139, x: 1214, image: "" },
+            { id: "district-36", name: "Lancaster", icon: "district", type: "district", y: 1171, x: 1331, image: "" },
+            { id: "district-37", name: "Varsity Heights", icon: "district", type: "district", y: 1132, x: 1071, image: "" },
+            { id: "district-38", name: "Middle Park West", icon: "district", type: "district", y: 1034, x: 1048, image: "" },
+            { id: "district-39", name: "Middle Park East", icon: "district", type: "district", y: 1010, x: 1340, image: "" },
+            { id: "district-40", name: "Star Junction", icon: "district", type: "district", y: 781, x: 1214, image: "" },
+            { id: "district-41", name: "Purgatory", icon: "district", type: "district", y: 894, x: 1088, image: "" },
+            { id: "district-42", name: "Westminster", icon: "district", type: "district", y: 785, x: 1091, image: "" },
+            { id: "district-43", name: "Hatton Gardens", icon: "district", type: "district", y: 891, x: 1342, image: "" },
+            { id: "district-44", name: "Civilization Committee", icon: "district", type: "district", y: 880, x: 1402, image: "" },
+            { id: "district-45", name: "Lancet", icon: "district", type: "district", y: 810, x: 1342, image: "" },
+            { id: "district-46", name: "Colony Island", icon: "district", type: "district", y: 734, x: 1558, image: "" },
+            { id: "district-47", name: "Easton", icon: "district", type: "district", y: 663, x: 1333, image: "" },
+            { id: "district-48", name: "Presidents City", icon: "district", type: "district", y: 641, x: 1484, image: "" },
+            { id: "district-49", name: "The Triangle", icon: "district", type: "district", y: 647, x: 1214, image: "" },
+            { id: "district-50", name: "The Meat Quarter", icon: "district", type: "district", y: 678, x: 1076, image: "" },
+            { id: "district-51", name: "Suffolk", icon: "district", type: "district", y: 548, x: 1132, image: "" },
+            { id: "district-52", name: "Castle Gardens City", icon: "district", type: "district", y: 499, x: 1020, image: "" },
+            { id: "district-53", name: "City Hall", icon: "district", type: "district", y: 467, x: 1231, image: "" },
+            { id: "district-54", name: "Little Italy", icon: "district", type: "district", y: 512, x: 1231, image: "" },
+            { id: "district-55", name: "Chinatown", icon: "district", type: "district", y: 446, x: 1353, image: "" },
+            { id: "district-56", name: "Fishmarket North", icon: "district", type: "district", y: 534, x: 1437, image: "" },
+            { id: "district-57", name: "Fishmarket South", icon: "district", type: "district", y: 391, x: 1494, image: "" },
+            { id: "district-58", name: "The Exchange", icon: "district", type: "district", y: 323, x: 1293, image: "" },
+            { id: "district-59", name: "Castle Gardens", icon: "district", type: "district", y: 188, x: 1309, image: "" },
+            { id: "district-60", name: "Happiness Island", icon: "district", type: "district", y: 179, x: 1010, image: "" },
+            { id: "district-61", name: "Alderney State Correctional Facility", icon: "district", type: "district", y: 448, x: 775, image: "" },
+            { id: "district-62", name: "Acter Industrial Park", icon: "district", type: "district", y: 410, x: 386, image: "" },
+            { id: "district-63", name: "Tudor", icon: "district", type: "district", y: 650, x: 332, image: "" },
+            { id: "district-64", name: "Port Tudor", icon: "district", type: "district", y: 670, x: 668, image: "" },
+            { id: "district-65", name: "Normandy", icon: "district", type: "district", y: 929, x: 752, image: "" },
+            { id: "district-66", name: "Acter", icon: "district", type: "district", y: 828, x: 463, image: "" },
+            { id: "district-67", name: "Berchem", icon: "district", type: "district", y: 1000, x: 506, image: "" },
+            { id: "district-68", name: "Alderney City", icon: "district", type: "district", y: 1127, x: 686, image: "" },
+            { id: "district-69", name: "Leftwood", icon: "district", type: "district", y: 1327, x: 739, image: "" },
+            { id: "district-70", name: "Westdyke", icon: "district", type: "district", y: 1474, x: 741, image: "" },
+            { id: "district-71", name: "Lower Easton", icon: "district", type: "district", y: 534, x: 1335, image: "" },
+            // Churches
+            { id: "church-1", name: "Suffolk Church", enterable: "yes, story specific", icon: "church", type: "church", y: 512, x: 1172 },
+            { id: "church-2", name: "Meadows Park Church", icon: "church", type: "church", y: 1004, x: 2025 },
+            { id: "church-3", name: "Columbus Cathedral", icon: "church", type: "church", y: 883, x: 1321 },
+            { id: "church-4", name: "Leftwood Church", icon: "church", type: "church", y: 1381, x: 767 },
+            // Cemeteries
+            { id: "cemetery-1", name: "Dukes Cemetery / Dukes Bay Cemetery / Steinway Cemetery", icon: "cemetery", type: "cemetery", y: 1139, x: 1790 },
+            { id: "cemetery-2", name: "Meadows Park Church Cemetery", icon: "cemetery", type: "cemetery", y: 1013, x: 2014 },
+            { id: "cemetery-3", name: "Suffolk Church Cemetery", icon: "cemetery", type: "cemetery", y: 506, x: 1155 },
+            { id: "cemetery-4", name: "Colony Island Cemetery", icon: "cemetery", type: "cemetery", y: 825, x: 1558 },
+            { id: "cemetery-5", name: "Leftwood Church Cemetery", icon: "cemetery", type: "cemetery", y: 1376, x: 757 },
+            // Banks
+            { id: "bank-1", name: "Bank of Liberty", enterable: "yes via glitching", icon: "bank", type: "bank", y: 415, x: 1314, image: "https://warrenwoodhouse.github.io/maps/gta/iv/images-tbogt-bankofliberty.gif" },
+            { id: "bank-2", name: "Bank of Liberty (East Holland Branch)", icon: "bank", type: "bank", y: 1411, x: 1195, image: "" },
+            // Museums
+            { id: "museum-1", name: "LTA Museum", enterable: "no", icon: "museum", type: "museum", y: 660, x: 1826, image: "" },
+            { id: "museum-2", name: "The Libertonian", icon: "museum", type: "museum", y: 1119, x: 1265, image: "" },
+            // Libraries
+            { id: "library-1", name: "Broker Library", enterable: "no", icon: "library", type: "library", y: 633, x: 1901, image: "" },
+            // Art Galleries
+            { id: "art-1", name: "NUCA National Union of Contemporary Arts", icon: "art", type: "art", y: 1006, x: 1988, image: "" },
+            { id: "art-2", name: "Randolf Art Center", icon: "art", type: "art", y: 1002, x: 1071, image: "" },
+            // Car Showrooms
+            { id: "showroom-1", name: "Grotti", icon: "showroom", type: "showroom", y: 1111, x: 1349, image: "" },
+            { id: "showroom-2", name: "Westdyke Autos", icon: "showroom", type: "showroom", y: 1464, x: 769, image: "" },
+            { id: "showroom-3", name: "Used Cars", icon: "showroom", type: "showroom", y: 793, x: 2044, image: "" },
+            { id: "showroom-4", name: "Auto Eroticar", icon: "showroom", type: "showroom", y: 1272, x: 562, image: "" },
+            // RESTAURANTS
+            // Restaurants
+            // Cluckin’ Bell
+            { id: "cluckinbell-1", name: "Cluckin’ Bell", enterable: "yes", icon: "cluckinbell", type: "cluckinbell", y: 845, x: 1933, image: "" },
+            { id: "cluckinbell-2", name: "Cluckin’ Bell", enterable: "yes", icon: "cluckinbell", type: "cluckinbell", y: 691, x: 1247, image: "" },
+            { id: "cluckinbell-3", name: "Cluckin’ Bell (Abandoned)", enterable: "no", icon: "cluckinbell", type: "cluckinbell", y: 1388, x: 1181, image: "" },
+            { id: "cluckinbell-4", name: "Cluckin’ Bell (Abandoned)", enterable: "no", icon: "cluckinbell", type: "cluckinbell", y: 978, x: 561, image: "" },
+            // Burger Shot
+            { id: "burgershot-1", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 317, x: 1935, image: "" },
+            { id: "burgershot-2", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 772, x: 2159, image: "" },
+            { id: "burgershot-3", name: "Burger Shot (Abandoned)", enterable: "no", icon: "burgershot", type: "burgershot", y: 842, x: 1969, image: "" },
+            { id: "burgershot-4", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 1466, x: 1884, image: "" },
+            { id: "burgershot-5", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 1430, x: 1543, image: "" },
+            { id: "burgershot-6", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 803, x: 1224, image: "" },
+            { id: "burgershot-7", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 730, x: 1006, image: "" },
+            { id: "burgershot-8", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 1263, x: 1097, image: "" },
+            { id: "burgershot-9", name: "Burger Shot", enterable: "yes", icon: "burgershot", type: "burgershot", y: 1491, x: 803, image: "" },
+            // Street Vendors
+            { id: "vendor-1", name: "News Stand", icon: "vendor", type: "vendor", y: 616, x: 1989, image: "" },
+            { id: "vendor-2", name: "News Stand", icon: "vendor", type: "vendor", y: 914, x: 1741, image: "" },
+            // SERVICES
+            // Pay ’n’ Sprays
+            { id: "paynspray-1", name: "Pay ’n’ Spray", icon: "paynspray", type: "paynspray", y: 528, x: 1862, image: "" },
+            { id: "paynspray-2", name: "Pay ’n’ Spray", icon: "paynspray", type: "paynspray", y: 880, x: 1057, image: "" },
+            { id: "paynspray-3", name: "Pay ’n’ Spray", icon: "paynspray", type: "paynspray", y: 1504, x: 1162, image: "" },
+            { id: "paynspray-4", name: "Pay ’n’ Spray", icon: "paynspray", type: "paynspray", y: 1309, x: 740, image: "" },
+            { id: "paynspray-5", name: "Pay ’n’ Spray", icon: "paynspray", type: "paynspray", y: 823, x: 655, image: "" },
+            // Car Parks & Parking Garages
+            { id: "parking-1", name: "Crockett Avenue Car Park", icon: "parking", type: "parking", y: 368, x: 1872, image: "" },
+            { id: "parking-2", name: "Lancaster Underground Car Park", enterable: "yes", icon: "parking", type: "parking", y: 1232, x: 1333, image: "" },
+            { id: "parking-3", name: "Leftwood Parking Garage", enterable: "yes", icon: "parking", type: "parking", y: 1384, x: 816, image: "" },
+            { id: "parking-4", name: "Purgatory Parking Garage", enterable: "no", icon: "parking", type: "parking", y: 896, x: 971, image: "" },
+            { id: "parking-5", name: "Babbage Drive Car Park", icon: "parking", type: "parking", y: 974, x: 586, image: "" },
+            { id: "parking-6", name: "Lyndon Avenue Car Park", icon: "parking", type: "parking", y: 1211, x: 660, image: "" },
+            { id: "parking-7", name: "Rand Avenue Car Park", icon: "parking", type: "parking", y: 1180, x: 845, image: "" },
+            { id: "parking-8", name: "Albany Avenue Car Park", icon: "parking", type: "parking", y: 1152, x: 1391, image: "" },
+            { id: "parking-9", name: "Burlesque Car Park", icon: "parking", type: "parking", y: 886, x: 1158, image: "" },
+            { id: "parking-10", name: "Golden Pier Car Park", icon: "parking", type: "parking", y: 743, x: 1010, image: "" },
+            { id: "parking-11", name: "Castle Drive Car Park", icon: "parking", type: "parking", y: 595, x: 1016, image: "" },
+            { id: "parking-12", name: "Emerald Street Car Park", icon: "parking", type: "parking", y: 485, x: 1368, image: "" },
+            { id: "parking-13", name: "Union Drive West Car Park", icon: "parking", type: "parking", y: 338, x: 1182, image: "" },
+            { id: "parking-14", name: "Union Car Park", icon: "parking", type: "parking", y: 356, x: 1224, image: "" },
+            { id: "parking-15", name: "Frankfort Avenue Car Park", icon: "parking", type: "parking", y: 763, x: 1148, image: "" },
+            { id: "parking-16", name: "Frankfort Avenue-Galveston Avenue Building Car Park", icon: "parking", type: "parking", y: 1039, x: 1109, image: "" },
+            { id: "parking-17", name: "Galveston Avenue Car Park", icon: "parking", type: "parking", y: 889, x: 1082, image: "" },
+            { id: "parking-18", name: "Garnet Avenue Car Park", icon: "parking", type: "parking", y: 561, x: 1322, image: "" },
+            { id: "parking-19", name: "Topaz Street Car Park", icon: "parking", type: "parking", y: 1263, x: 1160, image: "" },
+            { id: "parking-20", name: "Pyrite Street Car Park", icon: "parking", type: "parking", y: 1059, x: 1069, image: "" },
+            { id: "parking-21", name: "Ivy Drive South Car Park", icon: "parking", type: "parking", y: 1234, x: 1054, image: "" },
+            { id: "parking-22", name: "Galveston Car Park", icon: "parking", type: "parking", y: 751, x: 1078, image: "" },
+            { id: "parking-23", name: "West Way Car Park", icon: "parking", type: "parking", y: 925, x: 1111, image: "" },
+            { id: "parking-24", name: "Applejack Street Car Park", icon: "parking", type: "parking", y: 1468, x: 1525, image: "" },
+            { id: "parking-25", name: "Folsom Way Car Park", icon: "parking", type: "parking", y: 1536, x: 1560, image: "" },
+            { id: "parking-26", name: "Delaware Avenue Car Park", icon: "parking", type: "parking", y: 499, x: 1723, image: "" },
+            { id: "parking-27", name: "Cassidy Street Car Park", icon: "parking", type: "parking", y: 726, x: 1900, image: "" },
+            { id: "parking-28", name: "Inchon Avenue Car Park", icon: "parking", type: "parking", y: 874, x: 1970, image: "" },
+            { id: "parking-29", name: "Hooper Street Car Park", icon: "parking", type: "parking", y: 944, x: 1782, image: "" },
+            { id: "parking-30", name: "Hooper Street-Dukes Boulevard Car Park", icon: "parking", type: "parking", y: 940, x: 1913, image: "" },
+            { id: "parking-31", name: "Freetown Avenue Car Park", icon: "parking", type: "parking", y: 858, x: 2220, image: "" },
+            { id: "parking-32", name: "Silverback Studios Car Park", icon: "parking", type: "parking", y: 952, x: 1862, image: "" },
+            { id: "parking-33", name: "Francis International Airport Overnight & Long Stay Parking", icon: "parking", type: "parking", y: 794, x: 2481, image: "" },
+            { id: "parking-34", name: "Colony Island Car Park", icon: "parking", type: "parking", y: 807, x: 1553, image: "" },
+            { id: "parking-35", name: "FMA Park", icon: "fma", type: "parking", y: 768, x: 1071, image: "" },
+            { id: "parking-36", name: "FMA Park", icon: "fma", type: "parking", y: 758, x: 1113, image: "" },
+            { id: "parking-37", name: "FMA Park", icon: "fma", type: "parking", y: 886, x: 1147, image: "" },
+            { id: "parking-38", name: "FMA Park", icon: "fma", type: "parking", y: 751, x: 1187, image: "" },
+            { id: "parking-39", name: "FMA Park", icon: "fma", type: "parking", y: 481, x: 1426, image: "" },
+            { id: "parking-40", name: "FMA Park", icon: "fma", type: "parking", y: 618, x: 1104, image: "" },
+            { id: "parking-41", name: "FMA Park", icon: "fma", type: "parking", y: 938, x: 1244, image: "" },
+            { id: "parking-42", name: "FMA Park", icon: "fma", type: "parking", y: 938, x: 1153, image: "" },
+            { id: "parking-43", name: "FMA Park", icon: "fma", type: "parking", y: 1016, x: 571, image: "" },
+            // Toll Booths
+            { id: "toll-1", name: "Toll Booth", icon: "toll", type: "toll", y: 1062, x: 1600, image: "" },
+            { id: "toll-2", name: "Toll Booth", icon: "toll", type: "toll", y: 1155, x: 2008, image: "" },
+            // Gas Stations
+            { id: "gas-1", name: "RON Gas Station", icon: "ron", type: "gas", y: 469, x: 1894, image: "" },
+            { id: "gas-2", name: "RON Gas Station", icon: "ron", type: "gas", y: 758, x: 1720, image: "" },
+            { id: "gas-3", name: "RON Gas Station", icon: "ron", type: "gas", y: 823, x: 1899, image: "" },
+            { id: "gas-4", name: "RON Gas Station", icon: "ron", type: "gas", y: 1083, x: 2228, image: "" },
+            { id: "gas-5", name: "RON Gas Station", icon: "ron", type: "gas", y: 1537, x: 2053, image: "" },
+            { id: "gas-6", name: "RON Gas Station", icon: "ron", type: "gas", y: 1551, x: 640, image: "" },
+            { id: "gas-7", name: "RON Gas Station", icon: "ron", type: "gas", y: 634, x: 1098, image: "" },
+            { id: "gas-8", name: "Globe Oil Gas Station", icon: "globeoil", type: "gas", y: 542, x: 1076, image: "" },
+            { id: "gas-9", name: "Globe Oil Gas Station", icon: "globeoil", type: "gas", y: 681, x: 616, image: "" },
+            { id: "gas-10", name: "Terroil Gas Station", icon: "terroil", type: "gas", y: 1235, x: 1374, image: "" },
+            // Laundromats & Dry Cleaning Services
+            { id: "laundromat-1", name: "Vinewood Laundromat", enterable: "yes", phone: "555-5123", icon: "laundromat", type: "laundromat", y: 483, x: 1842, image: "" },
+            { id: "laundromat-2", name: "Downtown Broker Laundromat", icon: "laundromat", type: "laundromat", y: 708, x: 1821, image: "" },
+            { id: "laundromat-3", name: "Coin Wash Laundromat", icon: "laundromat", type: "laundromat", y: 983, x: 1877, image: "" },
+            { id: "laundromat-4", name: "Come Clean Laundromat", icon: "laundromat", type: "laundromat", y: 665, x: 1974, image: "" },
+            { id: "laundromat-5", name: "Cayuga Avenue Laundromat", icon: "laundromat", type: "laundromat", y: 655, x: 2002, image: "" },
+            { id: "laundromat-6", name: "Earp Street Laundromat", icon: "laundromat", type: "laundromat", y: 670, x: 1908, image: "" },
+            { id: "laundromat-7", name: "Tinconderoga Avenue Laundromat", icon: "laundromat", type: "laundromat", y: 1018, x: 1898, image: "" },
+            { id: "laundromat-8", name: "Mr. Wong’s Launderette", description: "If it ain’t Wong’s, it ain’t white!", phone: "1-808-555-9664", icon: "laundromat", type: "laundromat", y: 706, x: 1938, image: "" },
+            { id: "laundromat-9", name: "Stains Laundromat", icon: "laundromat", type: "laundromat", y: 929, x: 518, image: "" },
+            { id: "laundromat-10", name: "Star Planet Laundromat", icon: "laundromat", type: "laundromat", y: 983, x: 1912, image: "" },
+            { id: "laundromat-11", name: "Capital Laundromat", icon: "laundromat", type: "laundromat", y: 698, x: 2043, image: "" },
+            { id: "laundromat-12", name: "Cleaners Laundromat", icon: "laundromat", type: "laundromat", y: 1491, x: 1631, image: "" },
+            { id: "laundromat-13", name: "Cockerell Avenue Laundromat", icon: "laundromat", type: "laundromat", y: 990, x: 533, image: "" },
+            { id: "laundromat-14", name: "Koresh Square Laundromat", icon: "laundromat", type: "laundromat", y: 1050, x: 594, image: "" },
+            { id: "laundromat-15", name: "San Quentin Avenue Laundromat", icon: "laundromat", type: "laundromat", y: 1366, x: 1581, image: "" },
+            { id: "laundromat-16", name: "Willis Laundromat", icon: "laundromat", type: "laundromat", y: 902, x: 2240, image: "" },
+            { id: "laundromat-17", name: "Alderney Laundromat", enterable: "yes", icon: "laundromat", type: "laundromat", y: 1231, x: 790, image: "" },
+            // MAINTENANCE
+            // Construction Sites
+            { id: "construction-1", name: "Construction Site", phone: "555-127-473 , 555-1274", icon: "construction", type: "construction", y: 696, x: 1295, image: "" },
+            { id: "construction-2", name: "Construction Site", icon: "construction", type: "construction", y: 648, x: 1134, image: "" },
+            { id: "construction-3", name: "Construction Site", icon: "construction", type: "construction", y: 1415, x: 1871, image: "" },
+            { id: "construction-4", name: "Construction Site", icon: "construction", type: "construction", y: 1300, x: 1566, image: "" },
+            { id: "construction-5", name: "Construction Site", icon: "construction", type: "construction", y: 1440, x: 1683, image: "" },
+            { id: "construction-6", name: "Construction Site", icon: "construction", type: "construction", y: 1129, x: 845, image: "" },
+            { id: "construction-7", name: "Construction Site", icon: "construction", type: "construction", y: 193, x: 1391, image: "" },
+            { id: "construction-8", name: "Construction Site", icon: "construction", type: "construction", y: 846, x: 1712, image: "" },
+            { id: "construction-9", name: "Construction Site", icon: "construction", type: "construction", y: 407, x: 1918, image: "" },
+            // Window Washing Lifts
+            { id: "windowlift-1", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 268, x: 1323, image: "" },
+            { id: "windowlift-2", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 383, x: 1463, image: "" },
+            { id: "windowlift-3", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 667, x: 1360, image: "" },
+            { id: "windowlift-4", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 760, x: 1403, image: "" },
+            { id: "windowlift-5", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 842, x: 1362, image: "" },
+            { id: "windowlift-6", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 939, x: 1333, image: "" },
+            { id: "windowlift-7", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 767, x: 1168, image: "" },
+            { id: "windowlift-8", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 835, x: 1159, image: "" },
+            { id: "windowlift-9", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 978, x: 1105, image: "" },
+            { id: "windowlift-10", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 1073, x: 670, image: "" },
+            { id: "windowlift-11", name: "Window Washing Lift", icon: "windowlift", type: "windowlift", y: 1199, x: 596, image: "" },
+            // Taxi Services
+            { id: "taxi-1", name: "Express Car Service (Also Known As: Bellic & Bellic Enterprises)", description: "Roman Bellic and his cousin Niko Bellic run this failing taxi cab service in the Russian occupied area of Hove Beach.", enterable: "yes via a glitch", phone: "555-2222 , 555-3333", icon: "taxi", type: "taxi", y: 524, x: 1739, image: "" },
+            // ENTERTAINMENT & NIGHTLIFE
+            // Air Hockey
+            { id: "airhockey-1", name: "Air Hockey", icon: "airhockey", type: "airhockey", dlc: "eflc", y: 310, x: 1919, image: "" },
+            { id: "airhockey-2", name: "Air Hockey", icon: "airhockey", type: "airhockey", dlc: "eflc", y: 695, x: 1011, image: "" },
+            // Bars
+            { id: "bar-1", name: "Comrades Bar", enterable: "no", icon: "bar", type: "bar", y: 406, x: 1794, image: "" },
+            { id: "bar-2", name: "Steinway Beer Garden", icon: "bar", type: "bar", y: 1034, x: 1904, image: "" },
+            { id: "bar-3", name: "Jerkov’s / Cossieur’s Bar", icon: "bar", type: "bar", y: 939, x: 1374, image: "" },
+            { id: "bar-4", name: "Hell Gate Bar", icon: "bar", type: "bar", y: 859, x: 1117, image: "" },
+            { id: "bar-5", name: "Leopolds", icon: "bar", type: "bar", dlc: "eflc", y: 600, x: 1325, image: "" },
+            { id: "bar-6", name: "Fan Dang", icon: "bar", type: "bar", dlc: "eflc", y: 1126, x: 818, image: "" },
+            { id: "bar-7", name: "Diner Bar Cocktails", icon: "bar", type: "bar", dlc: "eflc", y: 896, x: 617, image: "" },
+            // Bowling Alleys
+            { id: "bowling-1", name: "Memory Lanes", icon: "bowling", type: "bowling", y: 313, x: 1927, image: "" },
+            { id: "bowling-2", name: "Memory Lanes", icon: "bowling", type: "bowling", y: 692, x: 1021, image: "" },
+            // Cabaret Clubs
+            { id: "cabaret-1", name: "Perestroika", icon: "cabaret", type: "cabaret", y: 504, x: 1808, image: "" },
+            // Clubs
+            { id: "club-1", name: "Club Liberty", icon: "club", type: "club", y: 1372, x: 1073, image: "" },
+            // Comedy Clubs
+            { id: "comedy-1", name: "Split Sides Comedy Club", icon: "comedy", type: "comedy", y: 743, x: 1144, image: "" },
+            // Darts Clubs
+            { id: "dart-1", name: "Lucky Winkles", icon: "dart", type: "dart", y: 887, x: 1096, image: "" },
+            { id: "dart-2", name: "Steinway Beer Garden", icon: "dart", type: "dart", y: 1037, x: 1910, image: "" },
+            // Nightclubs
+            { id: "nightclub-1", name: "Maisonette 9", enterable: "yes, only in The Ballad of Gay Tony DLC", icon: "maisonette9", type: "nightclub", dlc: "tbogt", y: 727, x: 1075, image: "" },
+            { id: "nightclub-2", name: "Hercules", enterable: "yes, only in The Ballad of Gay Tony DLC", icon: "hercules", type: "nightclub", dlc: "tbogt", y: 838, x: 1096, image: "" },
+            { id: "nightclub-3", name: "Bahama Mamas", icon: "bahamamamas", type: "nightclub", dlc: "tbogt", y: 856, x: 1122, image: "" },
+            // Pool Halls
+            { id: "pool-1", name: "Homebrew Café", icon: "pool", type: "pool", y: 681, x: 2074, image: "" },
+            // Strip Clubs / Gentlemen’s Clubs
+            { id: "strip-1", name: "The Triangle Club", enterable: "yes", icon: "strip", type: "strip", y: 1520, x: 1920, image: "" },
+            { id: "strip-2", name: "Honkers", enterable: "yes", icon: "strip", type: "strip", y: 663, x: 510, image: "" },
+            // Dancing
+            { id: "dancing-1", name: "Dancing", icon: "dancing", type: "dancing", dlc: "tbogt", y: 727, x: 1075, image: "" },
+            { id: "dancing-2", name: "Dancing", icon: "dancing", type: "dancing", dlc: "tbogt", y: 838, x: 1096, image: "" },
+            { id: "dancing-3", name: "Dancing", icon: "dancing", type: "dancing", dlc: "tbogt", y: 856, x: 1122, image: "" },
+            // Card Games
+            { id: "card-1", name: "Cards", icon: "card", type: "card", dlc: "tlad", y: 817, x: 440, image: "" },
+            // Golf Clubs
+            { id: "golf-1", name: "Golf", icon: "golf", type: "golf", dlc: "tbogt", y: 651, x: 1006, image: "" },
+            // EMERGENCY SERVICES
+            // Police Stations
+            { id: "police-1", name: "Broker Police Precinct", icon: "police", type: "police", y: 484, x: 1778, image: "" },
+            { id: "police-2", name: "Schottler Police Precinct", icon: "police", type: "police", y: 602, x: 1946, image: "" },
+            { id: "police-3", name: "Dukes Police Precinct", icon: "police", type: "police", y: 930, x: 1949, image: "" },
+            { id: "police-4", name: "Northern Gardens Police Precinct", icon: "police", type: "police", y: 1622, x: 1828, image: "" },
+            { id: "police-5", name: "South Bohan Police Precinct", icon: "police", type: "police", y: 1464, x: 1546, image: "" },
+            { id: "police-6", name: "North Holland Police Precinct", icon: "police", type: "police", y: 1347, x: 1330, image: "" },
+            { id: "police-7", name: "Varsity Heights Police Precinct", icon: "police", type: "police", y: 1221, x: 1111, image: "" },
+            { id: "police-8", name: "Middle Park East Police Precinct", icon: "police", type: "police", y: 988, x: 1349, image: "" },
+            { id: "police-9", name: "Purgatory Police Precinct", icon: "police", type: "police", y: 795, x: 1110, image: "" },
+            { id: "police-10", name: "LCPD Recruitment Office", phone: "555-732-7848 (555-RECRUIT)", icon: "police", type: "police", y: 718, x: 1224, image: "" },
+            { id: "police-11", name: "Fishmarket North Police Precinct", icon: "police", type: "police", y: 537, x: 1434, image: "" },
+            { id: "police-12", name: "Suffolk Police Precinct", icon: "police", type: "police", y: 505, x: 1121, image: "" },
+            { id: "police-13", name: "Alderney Police Precinct", icon: "police", type: "police", y: 1302, x: 852, image: "" },
+            { id: "police-14", name: "Tudor Police Precinct", icon: "police", type: "police", y: 795, x: 436, image: "" },
+            { id: "police-15", name: "Acter Police Precinct", icon: "police", type: "police", y: 522, x: 692, image: "" },
+            { id: "police-16", name: "FIA Francis International Airport Police Precinct", icon: "police", type: "police", y: 876, x: 2431, image: "" },
+            // Fire Departments
+            { id: "fire-1", name: "Broker Fire Department", icon: "fire", type: "fire", y: 736, x: 1807, image: "" },
+            { id: "fire-2", name: "FIA Francis International Airport Fire Department", icon: "fire", type: "fire", y: 788, x: 2524, image: "" },
+            { id: "fire-3", name: "Bohan Fire Department", icon: "fire", type: "fire", y: 1612, x: 1902, image: "" },
+            { id: "fire-4", name: "Northwood Fire Department", icon: "fire", type: "fire", y: 1495, x: 1180, image: "" },
+            { id: "fire-5", name: "Fishmarket Fire Department", icon: "fire", type: "fire", y: 483, x: 1465, image: "" },
+            { id: "fire-6", name: "Alderney Fire Department", icon: "fire", type: "fire", y: 978, x: 520, image: "" },
+            { id: "fire-7", name: "Tudor Fire Department", icon: "fire", type: "fire", y: 764, x: 224, image: "" },
+            // Hospitals
+            { id: "hospital-1", name: "Schottler Hospital", icon: "hospital", type: "hospital", y: 784, x: 1943, image: "" },
+            { id: "hospital-2", name: "Dukes Hospital", icon: "hospital", type: "hospital", y: 943, x: 1964, image: "" },
+            { id: "hospital-3", name: "Northern Gardens Medical & Dental Center", icon: "hospital", type: "hospital", y: 1663, x: 1825, image: "" },
+            { id: "hospital-4", name: "South Algonquin Hospital", icon: "hospital", type: "hospital", y: 384, x: 1213, image: "" },
+            { id: "hospital-5", name: "Hatton Gardens Hospital", icon: "hospital", type: "hospital", y: 765, x: 1371, image: "" },
+            { id: "hospital-6", name: "North Holland Hospital", icon: "hospital", type: "hospital", y: 1366, x: 1118, image: "" },
+            { id: "hospital-7", name: "Westdyke Hospital", icon: "hospital", type: "hospital", y: 1367, x: 649, image: "" },
+            { id: "hospital-8", name: "Alderney Hospital", icon: "hospital", type: "hospital", y: 881, x: 544, image: "" },
+            // PUBLIC TRANSPORT
+            // Subway Stations & El-Train Stations
+            { id: "subway-1", name: "Hove Beach Station", icon: "38", type: "subway", y: 360, x: 1847, image: "https://warrenwoodhouse.github.io/maps/gta/iv/images-hovebeachstation2.gif" },
+            { id: "subway-2", name: "Schottler Station", icon: "38", type: "subway", y: 624, x: 1993, image: "" },
+            { id: "subway-3", name: "Huntington Street High Station", icon: "subwayexchange", type: "subway", y: 853, x: 2047, image: "https://warrenwoodhouse.github.io/maps/gta/iv/images-huntingtonstreethighstation.gif" },
+            { id: "subway-4", name: "Steinway Station (Abandoned)", icon: "38", type: "subway", y: 1045, x: 1967, image: "" },
+            { id: "subway-5", name: "Francis International Airport Station", icon: "38", type: "subway", y: 882, x: 2497, image: "" },
+            { id: "subway-6", name: "Lynch Street Station", icon: "38", type: "subway", y: 854, x: 2165, image: "" },
+            { id: "subway-7", name: "Huntington Street Low Station", icon: "subwayexchange", type: "subway", y: 847, x: 2052, image: "" },
+            { id: "subway-8", name: "Manganese East Station", icon: "ja", type: "subway", y: 944, x: 1377, image: "" },
+            { id: "subway-9", name: "Quartz East Station", icon: "ja", type: "subway", y: 1139, x: 1378, image: "" },
+            { id: "subway-10", name: "Vespucci Circus Station", icon: "ja", type: "subway", y: 1376, x: 1261, image: "" },
+            { id: "subway-11", name: "Frankfort Low Station", icon: "subwayexchange", type: "subway", y: 1367, x: 1121, image: "" },
+            { id: "subway-12", name: "Vauxite Station", icon: "ja", type: "subway", y: 1317, x: 1058, image: "" },
+            { id: "subway-13", name: "Quartz West Station", icon: "ja", type: "subway", y: 1123, x: 1047, image: "" },
+            { id: "subway-14", name: "Manganese West Station", icon: "ja", type: "subway", y: 910, x: 1076, image: "" },
+            { id: "subway-15", name: "Hematite Station", icon: "ja", type: "subway", y: 640, x: 1055, image: "" },
+            { id: "subway-16", name: "Feldspar Station", icon: "ja", type: "subway", y: 453, x: 1152, image: "" },
+            { id: "subway-17", name: "Castle Gardens Station", icon: "ja", type: "subway", y: 287, x: 1383, image: "" },
+            { id: "subway-18", name: "Emerald Station", icon: "ja", type: "subway", y: 516, x: 1374, image: "" },
+            { id: "subway-19", name: "Easton Station / Grand Easton Terminal", icon: "subwayexchange", type: "subway", y: 651, x: 1299, image: "" },
+            { id: "subway-20", name: "East Park Station", icon: "kc", type: "subway", y: 995, x: 1289, image: "" },
+            { id: "subway-21", name: "North Park Station", icon: "kc", type: "subway", y: 1237, x: 1247, image: "" },
+            { id: "subway-22", name: "Frankfort High Station", icon: "subwayexchange", type: "subway", y: 1393, x: 1137, image: "" },
+            { id: "subway-23", name: "San Quentin Avenue Station", icon: "eb", type: "subway", y: 1495, x: 1519, image: "" },
+            { id: "subway-24", name: "Windmill Street Station", icon: "eb", type: "subway", y: 1417, x: 1691, image: "" },
+            { id: "subway-25", name: "West Park Station", icon: "kc", type: "subway", y: 993, x: 1132, image: "" },
+            { id: "subway-26", name: "Frankfort Avenue Station", icon: "kc", type: "subway", y: 819, x: 1131, image: "" },
+            { id: "subway-27", name: "Suffolk Station", icon: "kc", type: "subway", y: 565, x: 1181, image: "" },
+            { id: "subway-28", name: "City Hall Station", icon: "kc", type: "subway", y: 404, x: 1284, image: "" },
+            // Skycar Stations
+            { id: "skycar-1", name: "Algonquin Island Skycar Station", icon: "skycar", type: "skycar", y: 767, x: 1415, image: "" },
+            { id: "skycar-2", name: "Colony Island Skycar Station", icon: "skycar", type: "skycar", y: 770, x: 1545, image: "" },
+            // Ferry Stops & Ferry Terminals
+            { id: "ferry-1", name: "Liberty Ferry Terminal", enterable: "yes", icon: "ferryterminal", type: "ferry", y: 991, x: 831, image: "" },
+            { id: "ferry-2", name: "The Exchange Ferry Stop", icon: "ferry", type: "ferry", y: 320, x: 1131, image: "" },
+            { id: "ferry-3", name: "Castle Gardens Ferry Terminal", icon: "ferryterminal", type: "ferry", y: 171, x: 1407, image: "" },
+            { id: "ferry-4", name: "Charge Island Ferry Stop", icon: "ferry", type: "ferry", y: 1209, x: 1533, image: "" },
+            { id: "ferry-5", name: "Dukes Ferry Stop", icon: "ferry", type: "ferry", y: 1183, x: 1912, image: "" },
+            { id: "ferry-6", name: "East Island Ferry Terminal", icon: "ferryterminal", type: "ferry", y: 677, x: 1639, image: "" },
+            // Bus Stops & Bus Depots
+            { id: "bus-1", name: "FIA Francis International Airport Bus Stop", icon: "bus", type: "bus", y: 853, x: 2512, image: "" },
+            { id: "bus-2", name: "Broker Bus Depot", icon: "busdepot", type: "bus", y: 789, x: 1858, image: "" },
+            // Abandoned Railways & Abandoned Railway Lines
+            { id: "railway-1", name: "Westminster Disused Subway Spur", icon: "railway", type: "railway", y: 618, x: 1102, image: "" },
+            // LOCAL GOVERNMENT & PUBLIC SERVICES
+            // Local Government & Public Services
+            { id: "government-1", name: "City Hall", icon: "mayor", type: "government", y: 472, x: 1231, image: "" },
+            { id: "government-2", name: "Department of Sanitation", enterable: "yes", icon: "sanitation", type: "government", y: 435, x: 1506, image: "" },
+            { id: "government-3", name: "FIB Building", icon: "government", type: "government", y: 708, x: 1371, image: "" },
+            { id: "government-4", name: "Civic Citadel", icon: "government", type: "government", y: 445, x: 1272, image: "" },
+            { id: "government-5", name: "ULP United Liberty Paper Merchants", icon: "government", type: "government", y: 679, x: 1284, image: "" },
+            { id: "government-6", name: "Liberty State Courthouse", icon: "mayor", type: "government", y: 477, x: 1220, image: "" },
+            // INTERACTIONS
+            // ATMs
+            { id: "atm-1", name: "ATM", icon: "atm", type: "atm", y: 365, x: 1801, image: "" },
+            { id: "atm-2", name: "ATM", icon: "atm", type: "atm", y: 505, x: 1791, image: "" },
+            { id: "atm-3", name: "ATM", icon: "atm", type: "atm", y: 575, x: 1913, image: "" },
+            { id: "atm-4", name: "ATM", icon: "atm", type: "atm", y: 634, x: 1994, image: "" },
+            { id: "atm-5", name: "ATM", icon: "atm", type: "atm", y: 718, x: 1927, image: "" },
+            { id: "atm-6", name: "ATM", icon: "atm", type: "atm", y: 741, x: 1955, image: "" },
+            { id: "atm-7", name: "ATM", icon: "atm", type: "atm", y: 866, x: 2155, image: "" },
+            { id: "atm-8", name: "ATM", icon: "atm", type: "atm", y: 879, x: 2500, image: "" },
+            { id: "atm-9", name: "ATM", icon: "atm", type: "atm", y: 1076, x: 2233, image: "" },
+            { id: "atm-10", name: "ATM", icon: "atm", type: "atm", y: 976, x: 1937, image: "" },
+            { id: "atm-11", name: "ATM", icon: "atm", type: "atm", y: 1520, x: 1927, image: "" },
+            { id: "atm-12", name: "ATM", icon: "atm", type: "atm", y: 1359, x: 1616, image: "" },
+            { id: "atm-13", name: "ATM", icon: "atm", type: "atm", y: 1409, x: 1192, image: "" },
+            { id: "atm-14", name: "ATM", icon: "atm", type: "atm", y: 1220, x: 1344, image: "" },
+            { id: "atm-15", name: "ATM", icon: "atm", type: "atm", y: 1259, x: 1124, image: "" },
+            { id: "atm-16", name: "ATM", icon: "atm", type: "atm", y: 914, x: 1345, image: "" },
+            { id: "atm-17", name: "ATM", icon: "atm", type: "atm", y: 762, x: 1209, image: "" },
+            { id: "atm-18", name: "ATM", icon: "atm", type: "atm", y: 781, x: 1152, image: "" },
+            { id: "atm-19", name: "ATM", icon: "atm", type: "atm", y: 336, x: 1323, image: "" },
+            { id: "atm-20", name: "ATM", icon: "atm", type: "atm", y: 1338, x: 686, image: "" },
+            { id: "atm-21", name: "ATM", icon: "atm", type: "atm", y: 1308, x: 732, image: "" },
+            { id: "atm-22", name: "ATM", icon: "atm", type: "atm", y: 1228, x: 682, image: "" },
+            { id: "atm-23", name: "ATM", icon: "atm", type: "atm", y: 986, x: 570, image: "" },
+            // Computers
+            { id: "computer-1", name: "Computer", icon: "tladcomputer", type: "computer", dlc: "tlad", y: 831, x: 443, image: "" },
+            { id: "computer-2", name: "Computer", icon: "computer", type: "computer", y: 1086, x: 1374, image: "" },
+            { id: "computer-3", name: "Computer", icon: "computer", type: "computer", y: 522, x: 1809, image: "" },
+            // Binoculars
+            { id: "binocular-1", name: "Binoculars", icon: "binocular", type: "binocular", y: 918, x: 1732, image: "" },
+            { id: "binocular-2", name: "Binoculars", icon: "binocular", type: "binocular", y: 304, x: 1879, image: "" },
+            { id: "binocular-3", name: "Binoculars", icon: "binocular", type: "binocular", y: 314, x: 1777, image: "" },
+            { id: "binocular-4", name: "Binoculars", icon: "binocular", type: "binocular", y: 372, x: 1704, image: "" },
+            // SPAWNING
+            // Vehicles
+            { id: "vehicle-1", name: "Bus", icon: "vehicle", type: "vehicle", y: 792, x: 1849, image: "" },
+            { id: "vehicle-2", name: "Bus", icon: "vehicle", type: "vehicle", y: 872, x: 1220, image: "" },
+            { id: "vehicle-3", name: "Bus", icon: "vehicle", type: "vehicle", y: 904, x: 1210, image: "" },
+            { id: "vehicle-4", name: "Bus", icon: "vehicle", type: "vehicle", y: 921, x: 1210, image: "" },
+            { id: "vehicle-5", name: "Bus", icon: "vehicle", type: "vehicle", y: 913, x: 1190, image: "" },
+            { id: "vehicle-6", name: "Bus", icon: "vehicle", type: "vehicle", y: 840, x: 1208, image: "" },
+            { id: "vehicle-7", name: "Bus", icon: "vehicle", type: "vehicle", y: 837, x: 1222, image: "" },
+            { id: "vehicle-8", name: "Bus", icon: "vehicle", type: "vehicle", y: 845, x: 1221, image: "" },
+            { id: "vehicle-9", name: "Bus", icon: "vehicle", type: "vehicle", y: 764, x: 1210, image: "" },
+            { id: "vehicle-10", name: "Bus", icon: "vehicle", type: "vehicle", y: 765, x: 1227, image: "" },
+            { id: "vehicle-11", name: "Bus", icon: "vehicle", type: "vehicle", y: 746, x: 1232, image: "" },
+            { id: "vehicle-12", name: "Bus", icon: "vehicle", type: "vehicle", y: 717, x: 1209, image: "" },
+            { id: "vehicle-13", name: "Bus", icon: "vehicle", type: "vehicle", y: 707, x: 1209, image: "" },
+            { id: "vehicle-14", name: "Bus", icon: "vehicle", type: "vehicle", y: 717, x: 1229, image: "" },
+            { id: "vehicle-15", name: "Bus", icon: "vehicle", type: "vehicle", y: 705, x: 1232, image: "" },
+            { id: "vehicle-16", name: "Bus", icon: "vehicle", type: "vehicle", y: 456, x: 1471, image: "" },
+            { id: "vehicle-17", name: "Bus", icon: "vehicle", type: "vehicle", y: 463, x: 1470, image: "" },
+            { id: "vehicle-18", name: "Bus", icon: "vehicle", type: "vehicle", y: 431, x: 1470, image: "" },
+            { id: "vehicle-19", name: "Bus", icon: "vehicle", type: "vehicle", y: 406, x: 1471, image: "" },
+            { id: "vehicle-20", name: "Bus", icon: "vehicle", type: "vehicle", y: 403, x: 1471, image: "" },
+            { id: "vehicle-21", name: "Bus", icon: "vehicle", type: "vehicle", y: 346, x: 1492, image: "" },
+            { id: "vehicle-22", name: "Bus", icon: "vehicle", type: "vehicle", y: 341, x: 1487, image: "" },
+            { id: "vehicle-23", name: "Bus", icon: "vehicle", type: "vehicle", y: 332, x: 1481, image: "" },
+            { id: "vehicle-24", name: "Bus", icon: "vehicle", type: "vehicle", y: 320, x: 1474, image: "" },
+            { id: "vehicle-25", name: "Bus", icon: "vehicle", type: "vehicle", y: 280, x: 1447, image: "" },
+            { id: "vehicle-26", name: "Bus", icon: "vehicle", type: "vehicle", y: 794, x: 1837, image: "" },
+            { id: "vehicle-27", name: "Bus", icon: "vehicle", type: "vehicle", y: 786, x: 1840, image: "" },
+            { id: "vehicle-28", name: "Bus", icon: "vehicle", type: "vehicle", y: 780, x: 1857, image: "" },
+            // OTHER
+            // Easter Eggs
+            { id: "easteregg-1", name: "AC/DC “For Those About to Rock (We Salute You)” Easter Egg", description: "A monument with the inscription “Roll of Honor - War of the Deadline 1869-1869” referencing the band AC/DC.", icon: "easteregg", type: "easteregg", y: 1013, x: 2014, image: "" },
+            { id: "easteregg-2", name: "Grand Theft Auto IV Opening Logo Cinematic Location Easter Egg", description: "This is where Niko gets off when he arrives in Hove Beach.", icon: "easteregg", type: "easteregg", y: 532, x: 1687, image: "https://warrenwoodhouse.github.io/maps/gta/iv/images-openinglogo.gif" },
+            { id: "easteregg-3", name: "Various GTA Reference Easter Eggs", description: "You can find the Middle Park pond from GTA IV, Ocean View Hotel from GTA VC, World’s Largest Cock from GTA SA, Jefferson Towers from GTA SA, Glen Park from GTA SA, Vice City Lighthouse from GTA VC, Los Santos Bridges & Storm Drain from GTA SA and Hilltop Farm from GTA SA.", icon: "easteregg", type: "easteregg", y: 313, x: 1891, image: "" },
+            { id: "easteregg-4", name: "Mr. Wong’s Launderette Easter Egg", icon: "easteregg", type: "easteregg", y: 705, x: 1935, image: "" },
+            { id: "easteregg-5", name: "Microsoft Windows Vista Easter Egg", description: "The computer screen during the cutscenes at the Cab Depot use Windows Vista on the screens.", icon: "easteregg", type: "easteregg", y: 521, x: 1741, image: "" },
+            { id: "easteregg-6", name: "Odd Map Easter Egg", description: "Found on the Bridge.", icon: "easteregg", type: "easteregg", y: 500, x: 1672, image: "" },
+            { id: "easteregg-7", name: "Sex Toy Easter Egg", description: "Found in the Bunk Rooms is a Sex Toy placed in each toilet.", icon: "easteregg", type: "easteregg", y: 497, x: 1667, image: "" },
+            { id: "easteregg-8", name: "The Platypus Clone Easter Egg", description: "A clone of the ship from Broker Navy Yard, minus the interior.", icon: "easteregg", type: "easteregg", y: 778, x: 801, image: "" },
+            { id: "easteregg-9", name: "Hilary Clinton’s Face Easter Egg", description: "Hilary Clinton’s face is used with a smile on the face of the Statue of Happiness.", icon: "easteregg", type: "easteregg", y: 275, x: 1007, image: "" },
+            { id: "easteregg-10", name: "Cup of Bean Machine Coffee Easter Egg", description: "The Statue of Happiness is holding a cup of Bean Machine Coffee and on closer inspection, one can witness steam emanating from the top.", icon: "easteregg", type: "easteregg", y: 270, x: 1018, image: "" },
+            { id: "easteregg-11", name: "The Beating Heart of Liberty City Easter Egg", description: "If you jump from a helicopter directly above the statue, you’ll find a rooftop access area, there is a door here which you can go through and inside is a ladder. Climb the ladder to the top to find a physically beating heart inside the head of the statue.", icon: "easteregg", type: "easteregg", y: 283, x: 992, image: "" },
+            // Glitches
+            { id: "glitch-1", name: "Swingset Glitch", description: "Spam the melee button while walking into the swingset or drive your vehicle into it to cause havoc. Save your game before you attempt this glitch.", icon: "glitch", type: "glitch", y: 527, x: 2011, image: "" },
+            { id: "glitch-2", name: "Express Car Service Office Door Glitch", description: "If you spam the melee button, you’ll eventually be able to enter through to the office area. This also works in multiplayer.", icon: "glitch", type: "glitch", y: 524, x: 1739, image: "" },
+            // Crimewave
+            { id: "crimewave-1", name: "Crimewave 1", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1666, x: 1778, image: "" },
+            { id: "crimewave-2", name: "Crimewave 2", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1649, x: 1698, image: "" },
+            { id: "crimewave-3", name: "Crimewave 3", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1615, x: 693, image: "" },
+            { id: "crimewave-4", name: "Crimewave 4", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1609, x: 1219, image: "" },
+            { id: "crimewave-5", name: "Crimewave 5", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1604, x: 1105, image: "" },
+            { id: "crimewave-6", name: "Crimewave 6", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1547, x: 1204, image: "" },
+            { id: "crimewave-7", name: "Crimewave 7", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1527, x: 668, image: "" },
+            { id: "crimewave-8", name: "Crimewave 8", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1518, x: 1928, image: "" },
+            { id: "crimewave-9", name: "Crimewave 9", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1513, x: 798, image: "" },
+            { id: "crimewave-10", name: "Crimewave 10", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1513, x: 1995, image: "" },
+            { id: "crimewave-11", name: "Crimewave 11", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1475, x: 1646, image: "" },
+            { id: "crimewave-12", name: "Crimewave 12", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1467, x: 1279, image: "" },
+            { id: "crimewave-13", name: "Crimewave 13", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1458, x: 2077, image: "" },
+            { id: "crimewave-14", name: "Crimewave 14", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1444, x: 1788, image: "" },
+            { id: "crimewave-15", name: "Crimewave 15", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1427, x: 1663, image: "" },
+            { id: "crimewave-16", name: "Crimewave 16", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1419, x: 978, image: "" },
+            { id: "crimewave-17", name: "Crimewave 17", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1404, x: 1676, image: "" },
+            { id: "crimewave-18", name: "Crimewave 18", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1373, x: 1606, image: "" },
+            { id: "crimewave-19", name: "Crimewave 19", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1370, x: 539, image: "" },
+            { id: "crimewave-20", name: "Crimewave 20", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1370, x: 1940, image: "" },
+            { id: "crimewave-21", name: "Crimewave 21", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1362, x: 1204, image: "" },
+            { id: "crimewave-22", name: "Crimewave 22", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1350, x: 1042, image: "" },
+            { id: "crimewave-23", name: "Crimewave 23", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1327, x: 696, image: "" },
+            { id: "crimewave-24", name: "Crimewave 24", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1290, x: 1556, image: "" },
+            { id: "crimewave-25", name: "Crimewave 25", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1268, x: 768, image: "" },
+            { id: "crimewave-26", name: "Crimewave 26", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1262, x: 2177, image: "" },
+            { id: "crimewave-27", name: "Crimewave 27", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1245, x: 940, image: "" },
+            { id: "crimewave-28", name: "Crimewave 28", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1245, x: 1259, image: "" },
+            { id: "crimewave-29", name: "Crimewave 29", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1245, x: 1646, image: "" },
+            { id: "crimewave-30", name: "Crimewave 30", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1239, x: 1379, image: "" },
+            { id: "crimewave-31", name: "Crimewave 31", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1233, x: 536, image: "" },
+            { id: "crimewave-32", name: "Crimewave 32", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1208, x: 1222, image: "" },
+            { id: "crimewave-33", name: "Crimewave 33", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1196, x: 703, image: "" },
+            { id: "crimewave-34", name: "Crimewave 34", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1193, x: 1536, image: "" },
+            { id: "crimewave-35", name: "Crimewave 35", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1193, x: 1870, image: "" },
+            { id: "crimewave-36", name: "Crimewave 36", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1185, x: 818, image: "" },
+            { id: "crimewave-37", name: "Crimewave 37", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1171, x: 1401, image: "" },
+            { id: "crimewave-38", name: "Crimewave 38", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1162, x: 603, image: "" },
+            { id: "crimewave-39", name: "Crimewave 39", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1099, x: 1868, image: "" },
+            { id: "crimewave-40", name: "Crimewave 40", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1085, x: 2242, image: "" },
+            { id: "crimewave-41", name: "Crimewave 41", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1060, x: 1075, image: "" },
+            { id: "crimewave-42", name: "Crimewave 42", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1057, x: 1621, image: "" },
+            { id: "crimewave-43", name: "Crimewave 43", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1028, x: 2399, image: "" },
+            { id: "crimewave-44", name: "Crimewave 44", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1025, x: 481, image: "" },
+            { id: "crimewave-45", name: "Crimewave 45", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1025, x: 1820, image: "" },
+            { id: "crimewave-46", name: "Crimewave 46", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1014, x: 666, image: "" },
+            { id: "crimewave-47", name: "Crimewave 47", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 1011, x: 1202, image: "" },
+            { id: "crimewave-48", name: "Crimewave 48", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 994, x: 995, image: "" },
+            { id: "crimewave-49", name: "Crimewave 49", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 991, x: 843, image: "" },
+            { id: "crimewave-50", name: "Crimewave 50", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 991, x: 2329, image: "" },
+            { id: "crimewave-51", name: "Crimewave 51", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 963, x: 1843, image: "" },
+            { id: "crimewave-52", name: "Crimewave 52", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 951, x: 1274, image: "" },
+            { id: "crimewave-53", name: "Crimewave 53", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 946, x: 2082, image: "" },
+            { id: "crimewave-54", name: "Crimewave 54", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 934, x: 599, image: "" },
+            { id: "crimewave-55", name: "Crimewave 55", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 900, x: 519, image: "" },
+            { id: "crimewave-56", name: "Crimewave 56", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 891, x: 1711, image: "" },
+            { id: "crimewave-57", name: "Crimewave 57", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 877, x: 1397, image: "" },
+            { id: "crimewave-58", name: "Crimewave 58", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 874, x: 2234, image: "" },
+            { id: "crimewave-59", name: "Crimewave 59", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 872, x: 2681, image: "" },
+            { id: "crimewave-60", name: "Crimewave 60", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 869, x: 756, image: "" },
+            { id: "crimewave-61", name: "Crimewave 61", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 866, x: 1561, image: "" },
+            { id: "crimewave-62", name: "Crimewave 62", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 834, x: 943, image: "" },
+            { id: "crimewave-63", name: "Crimewave 63", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 834, x: 1788, image: "" },
+            { id: "crimewave-64", name: "Crimewave 64", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 829, x: 2456, image: "" },
+            { id: "crimewave-65", name: "Crimewave 65", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 803, x: 471, image: "" },
+            { id: "crimewave-66", name: "Crimewave 66", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 786, x: 342, image: "" },
+            { id: "crimewave-67", name: "Crimewave 67", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 786, x: 1406, image: "" },
+            { id: "crimewave-68", name: "Crimewave 68", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 772, x: 170, image: "" },
+            { id: "crimewave-69", name: "Crimewave 69", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 766, x: 2030, image: "" },
+            { id: "crimewave-70", name: "Crimewave 70", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 763, x: 1828, image: "" },
+            { id: "crimewave-71", name: "Crimewave 71", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 721, x: 282, image: "" },
+            { id: "crimewave-72", name: "Crimewave 72", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 706, x: 1299, image: "" },
+            { id: "crimewave-73", name: "Crimewave 73", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 706, x: 2279, image: "" },
+            { id: "crimewave-74", name: "Crimewave 74", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 681, x: 1993, image: "" },
+            { id: "crimewave-75", name: "Crimewave 75", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 675, x: 1352, image: "" },
+            { id: "crimewave-76", name: "Crimewave 76", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 675, x: 1743, image: "" },
+            { id: "crimewave-77", name: "Crimewave 77", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 672, x: 2065, image: "" },
+            { id: "crimewave-78", name: "Crimewave 78", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 666, x: 1072, image: "" },
+            { id: "crimewave-79", name: "Crimewave 79", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 661, x: 663, image: "" },
+            { id: "crimewave-80", name: "Crimewave 80", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 658, x: 895, image: "" },
+            { id: "crimewave-81", name: "Crimewave 81", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 652, x: 1137, image: "" },
+            { id: "crimewave-82", name: "Crimewave 82", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 641, x: 2404, image: "" },
+            { id: "crimewave-83", name: "Crimewave 83", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 624, x: 421, image: "" },
+            { id: "crimewave-84", name: "Crimewave 84", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 604, x: 1564, image: "" },
+            { id: "crimewave-85", name: "Crimewave 85", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 552, x: 1716, image: "" },
+            { id: "crimewave-86", name: "Crimewave 86", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 547, x: 1072, image: "" },
+            { id: "crimewave-87", name: "Crimewave 87", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 513, x: 1815, image: "" },
+            { id: "crimewave-88", name: "Crimewave 88", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 510, x: 504, image: "" },
+            { id: "crimewave-89", name: "Crimewave 89", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 424, x: 227, image: "" },
+            { id: "crimewave-90", name: "Crimewave 90", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 421, x: 1357, image: "" },
+            { id: "crimewave-91", name: "Crimewave 91", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 407, x: 1197, image: "" },
+            { id: "crimewave-92", name: "Crimewave 92", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 404, x: 676, image: "" },
+            { id: "crimewave-93", name: "Crimewave 93", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 396, x: 1808, image: "" },
+            { id: "crimewave-94", name: "Crimewave 94", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 370, x: 1858, image: "" },
+            { id: "crimewave-95", name: "Crimewave 95", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 350, x: 382, image: "" },
+            { id: "crimewave-96", name: "Crimewave 96", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 347, x: 569, image: "" },
+            { id: "crimewave-97", name: "Crimewave 97", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 342, x: 1374, image: "" },
+            { id: "crimewave-98", name: "Crimewave 98", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 322, x: 1793, image: "" },
+            { id: "crimewave-99", name: "Crimewave 99", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 296, x: 1903, image: "" },
+            { id: "crimewave-100", name: "Crimewave 100", description: "Crime zone marker from the Liberty City Police crime zones map.", icon: "crimewave", type: "crimewave", y: 185, x: 1404, image: "" }
+        ];
+
+        // 7. Registry to look up markers by ID
+        const markerRegistry = {};
+        let currentOpenMarkerId = null;
+
+        // 8. Initialize URL Parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlMarkerId = urlParams.get('marker');
+        const urlFilters = urlParams.get('filters') ? urlParams.get('filters').split(',') : null;
+        const urlDlc = urlParams.get('dlc') ? urlParams.get('dlc').split(',') : null;
+        const urlEnterable = urlParams.get('enterable') ? urlParams.get('enterable').split(',') : null;
+
+        // 9. Add Markers & Populate Layer Groups
+        locations.forEach(loc => {
+            const popupContent = `
+                <div>
+                    ${loc.image ? `<img src="${loc.image}" alt="${loc.name}" class="popup-image" onerror="this.style.display='none'">` : ''}
+                    ${loc.video ? `<iframe width="300px" height="170px" src="${loc.video}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>` : ''}
+                    <div class="popup-text">
+                        <strong>${loc.name}</strong>
+                        <strong>ID: ${loc.id}</strong>
+                        ${loc.description ? `<strong>Description: ${loc.description}</strong>` : ''}
+                        ${loc.phone ? `<strong>Telephone Number: ${loc.phone}</strong>` : ''}
+                        ${loc.address ? `<strong>Address: ${loc.address}</strong>` : ''}
+                        ${loc.dlc ? `<strong>DLC Related: ${loc.dlc.toUpperCase()}</strong>` : ''}
+                        ${loc.enterable ? `<strong>Can this location be Entered?: ${loc.enterable.toUpperCase()}</strong>` : ''}
+                    </div>
+                    ${window.MapFeatures.locationFoundControl(loc.id)}
+                    <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
+                </div>
+            `;
+
+            const markerIcon = customIcons[loc.icon] || customIcons[loc.type] || customIcons.poi;
+            const marker = L.marker([loc.y, loc.x], { icon: markerIcon }).bindPopup(popupContent);
+            window.MapFeatures.registerLocationMarker(loc.id, marker);
+            markerRegistry[loc.id] = { marker, type: loc.type, dlc: loc.dlc, enterable: loc.enterable, coords: [loc.y, loc.x] };
+
+            // Add marker to category filter group
+            if (filterGroups[loc.type]) {
+                marker.addTo(filterGroups[loc.type].group);
+            }
+
+            // Add marker to DLC filter tracking group if specified
+            if (loc.dlc && dlcGroups[loc.dlc]) {
+                marker.addTo(dlcGroups[loc.dlc].group);
+            }
+
+            // Add marker to Enterable filter tracking group if specified
+            if (loc.enterable && enterableGroups[loc.enterable]) {
+                marker.addTo(enterableGroups[loc.enterable].group);
+            }
+
+            // Update URL when a marker popup is opened/closed
+            marker.on('popupopen', () => {
+                currentOpenMarkerId = loc.id;
+                updateURL();
+            });
+
+            marker.on('popupclose', () => {
+                if (currentOpenMarkerId === loc.id) {
+                    currentOpenMarkerId = null;
+                    updateURL();
+                }
+            });
+        });
+
+        // 10. Combine Layer Groups into Control Menu
+        const layerControls = {};
+
+        // Add standard categories
+        Object.keys(filterGroups).forEach(key => {
+            const groupInfo = filterGroups[key];
+            layerControls[groupInfo.name] = groupInfo.group;
+
+            if (!urlFilters || urlFilters.includes(key)) {
+                groupInfo.group.addTo(map);
+            }
+        });
+
+        // Add DLC filter tracking list
+        Object.keys(dlcGroups).forEach(key => {
+            const dlcInfo = dlcGroups[key];
+            layerControls[dlcInfo.name] = dlcInfo.group;
+
+            if (urlDlc && urlDlc.includes(key)) {
+                dlcInfo.group.addTo(map);
+            } else if (!urlFilters && !urlDlc) {
+                // By default display all DLC filters on initial load
+                dlcInfo.group.addTo(map);
+            }
+        });
+
+        // Add Enterable filter tracking list
+        Object.keys(enterableGroups).forEach(key => {
+            const enterableInfo = enterableGroups[key];
+            layerControls[enterableInfo.name] = enterableInfo.group;
+
+            if (urlEnterable && urlEnterable.includes(key)) {
+                enterableInfo.group.addTo(map);
+            } else if (!urlFilters && !urlEnterable) {
+                // By default display all Enterable filters on initial load
+                enterableInfo.group.addTo(map);
+            }
+        });
+
+        // Add Leaflet Layer Control
+        L.control.layers(null, layerControls, { collapsed: true }).addTo(map);
+
+        // Sync URL parameters on overlay additions/removals
+        map.on('overlayadd overlayremove', updateURL);
+
+        // 11. URL Handling & Link Generators
+        function updateURL() {
+            const activeFilters = Object.keys(filterGroups).filter(key => map.hasLayer(filterGroups[key].group));
+            const activeDlcs = Object.keys(dlcGroups).filter(key => map.hasLayer(dlcGroups[key].group));
+            const activeEnterables = Object.keys(enterableGroups).filter(key => map.hasLayer(enterableGroups[key].group));
+            const params = new URLSearchParams();
+
+            if (activeFilters.length > 0 && activeFilters.length < Object.keys(filterGroups).length) {
+                params.set('filters', activeFilters.join(','));
+            }
+
+            if (activeDlcs.length > 0 && activeDlcs.length < Object.keys(dlcGroups).length) {
+                params.set('dlc', activeDlcs.join(','));
+            }
+
+            if (activeEnterables.length > 0 && activeEnterables.length < Object.keys(enterableGroups).length) {
+                params.set('enterable', activeEnterables.join(','));
+            }
+
+            if (currentOpenMarkerId) {
+                params.set('marker', currentOpenMarkerId);
+            }
+
+            const queryString = params.toString();
+            const newUrl = queryString ? `${window.location.pathname}?${queryString}` : window.location.pathname;
+            window.history.replaceState({}, '', newUrl);
+        }
+
+        function copyShareableUrl(markerId) {
+            const url = new URL(window.location.href);
+            url.searchParams.set('marker', markerId);
+            
+            navigator.clipboard.writeText(url.toString()).then(() => {
+                alert('Shareable link copied to Clipboard!');
+            }).catch(err => {
+                console.error('Error copying link: ', err);
+            });
+        }
+
+        // 12. Handle Deep-linking to Markers on Initial Load
+        if (urlMarkerId && markerRegistry[urlMarkerId]) {
+            const target = markerRegistry[urlMarkerId];
+            
+            // Ensure target category layer group is visible
+            if (filterGroups[target.type] && !map.hasLayer(filterGroups[target.type].group)) {
+                filterGroups[target.type].group.addTo(map);
+            }
+
+            // Ensure target DLC tracking layer group is visible if applicable
+            if (target.dlc && dlcGroups[target.dlc] && !map.hasLayer(dlcGroups[target.dlc].group)) {
+                dlcGroups[target.dlc].group.addTo(map);
+            }
+
+            // Ensure target Enterable tracking layer group is visible if applicable
+            if (target.enterable && enterableGroups[target.enterable] && !map.hasLayer(enterableGroups[target.enterable].group)) {
+                enterableGroups[target.enterable].group.addTo(map);
+            }
+
+            map.setView(target.coords, 1);
+            target.marker.openPopup();
+        } else {
+            map.fitBounds(bounds);
+        }
+    </script>
+</body>
+</html>
