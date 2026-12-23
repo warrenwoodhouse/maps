@@ -1,0 +1,366 @@
+<html>
+<head>
+    <title>Fallout Real Life Map - Maps - Warren Woodhouse</title>
+        
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- FontAwesome for custom icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        #map { width: 100vw; height: 100vh; }
+
+        /* Custom Dropdown Control Styles */
+        #controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            z-index: 1000; /* Ensures it sits above the map tiles */
+            background: rgba(44, 62, 80, 0.9);
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+            color: white;
+        }
+
+        #location-select {
+            padding: 8px;
+            font-size: 14px;
+            border-radius: 4px;
+            border: none;
+            background: #ecf0f1;
+            color: #2c3e50;
+            outline: none;
+            cursor: pointer;
+            width: 250px;
+        }
+
+        /* Popup Styles */
+        .custom-popup .leaflet-popup-content-wrapper {
+            background: #2c3e50;
+            color: #ecf0f1;
+            border-radius: 8px;
+        }
+        .custom-popup .leaflet-popup-tip {
+            background: #2c3e50;
+        }
+        .popup-title {
+            font-size: 3.0em;
+            font-weight: bold;
+            margin-bottom: 5px;
+            border-bottom: 1px solid #34495e;
+            padding-bottom: 5px;
+        }
+        .popup-type {
+            font-size: 2.5em;
+            line-height: 1.4;
+        }
+        .popup-game {
+            font-size: 2.5em;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Dropdown Controls -->
+    <div id="controls">
+        <label for="location-select" style="display: block; margin-bottom: 5px; font-weight: bold;">Jump to Location:</label>
+        <select id="location-select">
+            <option value="">-- Select a Location --</option>
+        </select>
+    </div>
+
+    <div id="map"></div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Map Data -->
+    <script>
+        // 1. Initialize the map
+        var map = L.map('map').setView([34.3109622, -118.2336634], 3);
+
+        // 2. Add standard OpenStreetMap tiles
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors | Map Created By: <a href="https://warrenwoodhouse.blogspot.com/">Warren Woodhouse</a>'
+        }).addTo(map);
+
+        // 3. Custom icon design          
+        var MapIcon = L.Icon.extend({
+           options: {
+                 iconSize:         [50,  50],
+                 iconAnchor:       [22,  94],
+                 popupAnchor:      [-3,  -76]
+           }
+        });
+
+        var settlementIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-settlement.png'}),
+               vaultIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault.png'}),
+               vault0Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault0.png'}),
+               vault3Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault3.png'}),
+               vault4Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault4.png'}),
+               vault6Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault6.png'}),
+               vault11Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault11.png'}),
+               vault12Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault12.png'}),
+               vault13Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault13.png'}),
+               vault15Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault15.png'}),
+               vault33Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault33.png'}),
+               vault39Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault39.png'}),
+               townIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-town.png'}),
+               landmarkIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-landmark.png'}),
+               eateryIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-eatery.png'}),
+               busstopIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-busstop.png'}),
+               lawIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-law.png'}),
+               cinemaIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-cinema.png'}),
+               shelterIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-shelter.png'}),
+               unmarkedIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-unmarked.png'}),
+               riverIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-river.png'}),
+               photoopIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-photoopportunity.png'}),
+               vaulttecIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vaulttec.png'}),
+               bosIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-bos.png'}),
+               milIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-military.png'}),
+               forestIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-forest.png'}),
+               streetIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-street.png'}),
+               wetlandIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-wetlands.png'}),
+               steelpalaceIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-steelpalace.png'}),
+               redrocketIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-redrocket.png'}),
+               pierIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-pier.png'}),
+               factoryIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-factory.png'}),
+               goldengatebridgeIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-goldengatebridge.png'}),
+               observatoryIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-observatory.png'}),
+               vaultblankIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vaultblank.png'}),
+               vaultnurseryIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vaultnursery.png'}),
+               vaultsecretIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vaultsecret.png'}),
+               vaultdemoIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vaultdemo.png'}),
+               vaultoftomorrowIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vaultoftomorrow.png'}),
+               viaductIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-viaduct.png'}),
+               trainstationIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-trainstation.png'}),
+               railwayIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-railway.png'}),
+               policeIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-police.png'}),
+               taloncompanyIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-taloncompany.png'}),
+               swanpondIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-swanpond.png'}),
+               societyIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-society.png'}),
+               skybridgeIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-skybridge.png'}),
+               bridgeIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-bridge.png'}),
+               vault118Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault118.png'}),
+               vault19Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault19.png'}),
+               vault21Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault21.png'}),
+               vault34Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault34.png'}),
+               vault51Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault51.png'}),
+               vault75Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault75.png'}),
+               vault94Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault94.png'}),
+               vault96Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-vault96.png'}),
+               shopIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-shop.png'}),
+               shipwreckIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-shipwreck.png'}),
+               shipIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-ship.png'}),
+               sentinelsiteIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-sentinelsite.png'}),
+               seaIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-sea.png'}),
+               earthIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-earth.png'}),
+               schoolIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-school.png'}),
+               museumIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-museum.png'}),
+               salemIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-salem.png'}),
+               ruinIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-ruin.png'}),
+               route66Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-route66.png'}),
+               i90Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-i90.png'}),
+               quarryIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-quarry.png'}),
+               railroadIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-railroad.png'}),
+               instituteIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-institute.png'}),
+               reillysrangersIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-reillysrangers.png'}),
+               publichouseIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-publichouse.png'}),
+               parkingIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-parking.png'}),
+               prydwenIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-prydwen.png'}),
+               oldstatehouseIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-oldstatehouse.png'}),
+               officeIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-office.png'}),
+               nukacolaIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-nukacola.png'}),
+               nuclearIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-nuclear.png'}),
+               mtaIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-mta.png'}),
+               minutemenIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-minutemen.png'}),
+               medicalIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-medical.png'}),
+               lighthouseIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-lighthouse.png'}),
+               libertaliaIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-libertalia.png'}),
+               homeIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-home.png'}),
+               graveyardIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-graveyard.png'}),
+               fortindependenceIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-fortindependence.png'}),
+               fomiamiIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-fomiami.png'}),
+               folondonIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-folondon.png'}),
+               focapitalwastelandIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-focapitalwasteland.png'}),
+               fo4nvIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-fo4nv.png'}),
+               boardwalkIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-boardwalk.png'}),
+               enclaveIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-enclave.png'}),
+               fairgroundIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-fairground.png'}),
+               fanueilhallIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-fanueilhall.png'}),
+               doorIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-door.png'}),
+               drivethrucinemaIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-drivethrucinema.png'}),
+               diamondcityIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-diamondcity.png'}),
+               damIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-dam.png'}),
+               customshouseIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-customshouse.png'}),
+               churchIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-church.png'}),
+               campsiteIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-campsite.png'}),
+               bunkerhillmonumentIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-bunkerhillmonument.png'}),
+               boswestIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-boswest.png'}),
+               bosoutcastIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-bosoutcasts.png'}),
+               blankIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-blank.png'}),
+               airportIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-airport.png'}),
+               houseIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-house.png'}),
+               npsIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-nps.png'}),
+               nativeamericanIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-native.png'}),
+               i66Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-i66.png'}),
+               i495Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-i495.png'}),
+               maryland108Icon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-maryland108.png'}),
+               cctvIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-cctv.png'}),
+               mountainIcon = new MapIcon({iconUrl: 'https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/reallife/fallout/icon-mountain.png'});
+
+        // 4. Add a Marker array
+        var locations = [
+            { name: "Vault 13", lat: 36.5784990, lng: -118.2922600, type: "Vault", game: "Fallout", icon: vault13Icon },
+            { name: "Boneyard", lat: 34.0522340, lng: -118.2436850, type: "Settlement", game: "Fallout", icon: settlementIcon },
+            { name: "The Hub", lat: 34.8957960, lng: -117.0172830, type: "Settlement", game: "Fallout", icon: settlementIcon },
+            { name: "Necropolis", lat: 35.3732920, lng: -119.0187120, type: "Settlement", game: "Fallout", icon: settlementIcon },
+            { name: "Vault 12", lat: 35.2709291, lng: -119.3236519, type: "Vault", game: "Fallout", icon: vault12Icon },
+            { name: "Lost Hills", lat: 35.6163490, lng: -119.6942940, type: "Brotherhood of Steel", game: "Fallout", icon: bosIcon },
+            { name: "Mariposa Military Base", lat: 37.4849377, lng: -119.9662843, type: "Military Base", game: "Fallout", icon: milIcon },
+            { name: "Vault 15", lat: 36.6766661, lng: -117.0676047, type: "Vault", game: "Fallout", icon: vault15Icon },
+            { name: "Shady Sands", lat: 36.6060444, lng: -118.0628654, type: "Settlement", game: "Fallout", icon: settlementIcon },
+            { name: "Modoc", lat: 41.6796500, lng: -120.8969220, type: "Settlement", game: "Fallout 2", icon: settlementIcon  },
+            { name: "Broken Hills", lat: 39.1035360, lng: -117.9695650, type: "Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "Navarro", lat: 39.1518430, lng: -123.5419560, type: "Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "Klamath", lat: 42.2248670, lng: -121.7816700, type: "Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "New Reno", lat: 39.5296330, lng: -119.8138030, type: "Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "Desperado", lat: 39.5291688, lng: -119.8146442, type: "Landmark", game: "Fallout 2", icon: landmarkIcon },
+            { name: "Virgin Street", lat: 39.5281622, lng: -119.8136810, type: "Street", game: "Fallout 2", icon: streetIcon },
+            { name: "Redding", lat: 40.5865400, lng: -122.3916750, type: "Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "San Francisco", lat: 37.7749300, lng: -122.4194160, type: "Major Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "Sierra Army Depot", lat: 40.2064960, lng: -120.1182660, type: "Military Base", game: "Fallout 2", icon: milIcon },
+            { name: "Town of New California Republic", lat: 36.6060444, lng: -118.0628654, type: "Major Settlement", game: "Fallout 2", icon: settlementIcon },
+            { name: "Golden Gate Bridge", lat: 37.8199286, lng: -122.4782551, type: "Landmark", game: "Fallout 2", icon: goldengatebridgeIcon },
+            { name: "Chinatown", lat: 37.7941378, lng: -122.4077914, type: "Landmark", game: "Fallout 2", icon: landmarkIcon },
+            { name: "Steel Palace", lat: 37.7951775, lng: -122.4027787, type: "Landmark", game: "Fallout 2", icon: steelpalaceIcon },
+            { name: "Shi-Town Docks", lat: 37.7968746, lng: -122.3951261, type: "Landmark", game: "Fallout 2", icon: landmarkIcon },
+            { name: "Area 51", lat: 37.2333300, lng: -115.8083300, type: "Landmark; Easter Egg; Cut Content", game: "Fallout 2", icon: landmarkIcon },
+            { name: "Brahmin Wood", lat: 42.2966861, lng: -89.6212271, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Buena Vista", lat: 38.8422178, lng: -106.1311288, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Canyon City", lat: 38.4494063, lng: -105.2253316, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Cheyenne Mountain", lat: 38.7372129, lng: -104.8808063, type: "Mountain", game: "Fallout: Tactics", icon: mountainIcon },
+            { name: "Vault 0", lat: 38.7372129, lng: -104.8808063, type: "Vault", game: "Fallout: Tactics", icon: vault0Icon },
+            { name: "Cold Water", lat: 37.2689131, lng: -99.3267808, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Great Bend", lat: 38.3644567, lng: -98.7648073, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Jefferson", lat: 38.5767017, lng: -92.1735164, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Junction City", lat: 39.0286093, lng: -96.8313978, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Kansas City", lat: 39.0997265, lng: -94.5785667, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Macomb", lat: 40.4592076, lng: -90.6717971, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Newton", lat: 38.0466779, lng: -97.3450365, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Peoria", lat: 40.6936488, lng: -89.5889864, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Quincy", lat: 39.9356016, lng: -91.4098726, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Rock Falls", lat: 41.7797533, lng: -89.6889967, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Springfield", lat: 39.7817213, lng: -89.6501481, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "St. Louis", lat: 38.6270025, lng: -90.1994042, type: "Major Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "Scott City", lat: 38.4825192, lng: -100.9070949, type: "Settlement", game: "Fallout: Tactics", icon: settlementIcon },
+            { name: "The Alamo", lat: 29.4260191, lng: -98.4861544, type: "Landmark, Tourist Attraction, Historical Trail, Settlement", game: "Fallout: Tactics: Brotherhood of Steel", icon: landmarkIcon },
+            { name: "Austin", lat: 30.2671530, lng: -97.7430608, type: "Settlement", game: "Fallout: Tactics: Brotherhood of Steel", icon: settlementIcon },
+            { name: "Carbon", lat: 32.2706904, lng: -98.8286719, type: "Settlement", game: "Fallout: Tactics: Brotherhood of Steel", icon: settlementIcon },
+            { name: "The Corpse", lat: 27.8005828, lng: -97.3963810, type: "Ruin, Naval Base", game: "Fallout: Tactics: Brotherhood of Steel", icon: milIcon },
+            { name: "Fort Worth", lat: 32.7554883, lng: -97.3307658, type: "Brotherhood of Steel", game: "Fallout: Tactics: Brotherhood of Steel", icon: bosIcon },
+            { name: "Los", lat: 32.7189902, lng: -101.9173774, type: "Settlement", game: "Fallout: Tactics: Brotherhood of Steel", icon: settlementIcon },
+            { name: "Vault 39", lat: 32.7189902, lng: -101.9173774, type: "Vault", game: "Fallout: Tactics: Brotherhood of Steel", icon: vault39Icon },
+            { name: "Lubbock", lat: 33.5778631, lng: -101.8551665, type: "Settlement, Cut Content", game: "Fallout: Tactics: Brotherhood of Steel", icon: settlementIcon },
+            { name: "Lone Star", lat: 32.4487364, lng: -99.7331439, type: "Settlement", game: "Fallout: Tactics: Brotherhood of Steel", icon: settlementIcon },
+            { name: "Truck Stop", lat: 35.1177114, lng: -101.9071296, type: "Settlement", game: "Fallout: Tactics: Brotherhood of Steel", icon: settlementIcon },
+            { name: "New Eden", lat: 26.9662460, lng: -98.4795316, type: "Forest", game: "Fallout: Tactics: Brotherhood of Steel", icon: forestIcon },
+            { name: "Fort Williamette", lat: 44.9773010, lng: -123.0356901, type: "Fort", game: "Fallout Extreme", icon: milIcon },
+            { name: "Mt. Hood", lat: 45.3736150, lng: -121.6959510, type: "Mountain", game: "Fallout Extreme", icon: mountainIcon },
+            { name: "The Sound", lat: 47.7236535, lng: -122.4713352, type: "Wetlands", game: "Fallout Extreme", icon: wetlandIcon },
+            { name: "Issaquah", lat: 47.5398305, lng: -122.0411153, type: "Society", game: "Fallout Extreme", icon: societyIcon },
+            { name: "Issaquah Nation Villages", lat: 47.5584317, lng: -122.0588751, type: "Settlement", game: "Fallout Extreme", icon: settlementIcon },
+            { name: "Mt. St. Helens", lat: 46.1914006, lng: -122.1955509, type: "Mountain", game: "Fallout Extreme", icon: mountainIcon },
+            { name: "Vault 6", lat: 46.2752687, lng: -122.2172120, type: "Vault", game: "Fallout Extreme", icon: vault6Icon },
+            { name: "Alaskan Pipeline", lat: 61.1682000, lng: -149.1497300, type: "Brotherhood of Steel", game: "Fallout Extreme", icon: bosIcon },
+            { name: "Seattle", lat: 47.6061389, lng: -122.3328481, type: "City", game: "Fallout Extreme", icon: townIcon },
+            { name: "Seattle Underground", lat: 47.6023525, lng: -122.3336804, type: "Home", game: "Fallout Extreme", icon: homeIcon },
+            { name: "Capitol Hill", lat: 47.6242661, lng: -122.3210070, type: "Area", game: "Fallout Extreme", icon: settlementIcon },
+            { name: "Troll Warren", lat: 47.6511954, lng: -122.3476932, type: "Super Mutant Settlement", game: "Fallout Extreme", icon: settlementIcon },
+            { name: "Kodiak Base", lat: 57.4912463, lng: -153.4950220, type: "Military", game: "Fallout Extreme", icon: milIcon },
+            { name: "Anchorage", lat: 61.2175758, lng: -149.8996785, type: "City", game: "Fallout Extreme", icon: townIcon },
+            { name: "Aleutian Research Station", lat: 51.9907617, lng: -176.6129135, type: "Military", game: "Fallout Extreme", icon: milIcon },
+            { name: "Port Liberty", lat: 47.7335809, lng: -122.6469868, type: "Town", game: "Fallout Extreme", icon: townIcon },
+            { name: "The Herd Lands", lat: 42.7951536, lng: 105.0323635, type: "Grazing Land", game: "Fallout Extreme", icon: forestIcon },
+            { name: "Bering Strait", lat: 65.8938131, lng: -168.3953957, type: "Sea", game: "Fallout Extreme", icon: seaIcon },
+            { name: "The Emperor’s Gardens", lat: 39.9215434, lng: 116.3967034, type: "Landmark", game: "Fallout Extreme", icon: landmarkIcon },
+            { name: "Abandoned Oil Refineries", lat: 23.8002145, lng: 120.2157963, type: "Factory", game: "Fallout Extreme", icon: factoryIcon },
+            { name: "Brotherhood Northern American Forward Operations Base", lat: 61.2536352, lng: -149.8112528, type: "Brotherhood of Steel", game: "Fallout Extreme", icon: bosIcon },
+            { name: "Brotherhood Re-education Camps", lat: 61.2335336, lng: -149.8570204, type: "Brotherhood of Steel", game: "Fallout Extreme", icon: bosIcon },
+            { name: "Satellite Relay Station Tango-Echo", lat: 61.2597100, lng: -149.2963700, type: "Brotherhood of Steel", game: "Fallout Extreme", icon: bosIcon },
+            { name: "The Great Convocation", lat: 65.7521798, lng: -168.9242550, type: "Settlement", game: "Fallout Extreme", icon: settlementIcon },
+            { name: "The Forbidden City", lat: 39.9149297, lng: 116.3908772, type: "Landmark", game: "Fallout Extreme", icon: landmarkIcon },
+            { name: "Libertyville", lat: 58.7777778, lng: -157.0530556, type: "Settlement", game: "Fallout Extreme", icon: settlementIcon },
+            { name: "Montauk Preserve", lat: 41.0381296, lng: -71.9579247, type: "Settlement", game: "Fallout Extreme", icon: settlementIcon },
+            { name: "Beijing", lat: 39.9042110, lng: 116.4073950, type: "Unmarked; Mentioned Only", game: "Fallout Extreme", icon: unmarkedIcon },
+            { name: "Boulder (Stone City) (Dome City)", lat: 40.0149856, lng: -105.2705456, type: "Ruin; Cut Content", game: "Project FO3: Van Buren", icon: ruinIcon },
+            { name: "Denver (Dog City) (Dog Town)", lat: 39.7392358, lng: -104.9902510, type: "Settlement; Cut Content", game: "Project FO3: Van Buren", icon: settlementIcon },
+            { name: "Grand Canyon", lat: 36.1069650, lng: -112.1129970, type: "Canyon; Cut Content", game: "Project FO3: Van Buren", icon: mountainIcon },
+            { name: "Mesa Verde", lat: 37.1552515, lng: -108.4642372, type: "Canyon; Cut Content", game: "Project FO3: Van Buren", icon: mountainIcon },
+            { name: "New Canaan", lat: 41.2230000, lng: -111.9738304, type: "Settlement; Cut Content", game: "Project FO3: Van Buren", icon: settlementIcon },
+            { name: "New Jerusalem", lat: 40.7607793, lng: -111.8910474, type: "Settlement; Cut Content", game: "Project FO3: Van Buren", icon: settlementIcon },
+            { name: "Nursery", lat: 38.5753940, lng: -107.7415960, type: "Vault; Cut Content", game: "Project FO3: Van Buren", icon: vaultnurseryIcon },
+            { name: "Reservation", lat: 35.8440580, lng: -106.2871620, type: "Military Base; Cut Content", game: "Project FO3: Van Buren", icon: milIcon },
+            { name: "Colorado River", lat: 35.5408576, lng: -114.6643023, type: "River; Cut Content", game: "Project FO3: Van Buren", icon: riverIcon },
+            { name: "Caesar’s Land", lat: 39.5500507, lng: -105.7820674, type: "Area; Cut Content", game: "Project FO3: Van Buren", icon: forestIcon },
+            { name: "Old Deserted City", lat: 47.6061389, lng: -122.3328481, type: "City; Cut Content", game: "Project V13: Fallout Online", icon: cityIcon },
+            { name: "Tesla Tower", lat: 40.9480491, lng: -72.8983589, type: "Factory; Landmark; Cut Content", game: "Project V13: Fallout Online", icon: landmarkIcon },
+            { name: "Swamp", lat: 47.6571817, lng: -122.2873154, type: "Swamp; Marshes; Wetlands; Cut Content", game: "Project V13: Fallout Online", icon: wetlandIcon },
+            { name: "Frozen Shipyard", lat: 47.5842061, lng: -122.3515266, type: "Shipyard; Factory; Cut Content", game: "Project V13: Fallout Online", icon: shipIcon }
+        ];
+
+        // Sort locations alphabetically to make the dropdown easier to use
+        locations.sort(function(a, b) { return a.name.localeCompare(b.name); });
+
+        var selectDropdown = document.getElementById('location-select');
+
+        // 5. Add Custom Icons to the Map & Populate Dropdown
+        locations.forEach(function(loc, index) {
+            
+            // Build Popup HTML
+            var popupContent = '<div class="popup-title">' + loc.name + '</div>' +
+                               '<div class="popup-type">' + loc.type + '</div>' +
+                               '<div class="popup-game">' + loc.game + '</div>';
+            
+            // FIX: Use the specific icon from the array, or default to unmarkedIcon
+            var currentIcon = loc.icon ? loc.icon : unmarkedIcon;
+
+            // Add marker to map using the corrected icon variable
+            loc.markerObj = L.marker([loc.lat, loc.lng], { icon: currentIcon })
+                .bindPopup(popupContent, { className: 'custom-popup' })
+                .addTo(map);
+
+            // Create dropdown option
+            var option = document.createElement('option');
+            option.value = index; 
+            option.text = loc.name + " (" + loc.game + ")";
+            selectDropdown.appendChild(option);
+        });
+
+        // 6. Handle Dropdown Selection Event
+        selectDropdown.addEventListener('change', function(e) {
+            var selectedIndex = e.target.value;
+            
+            if(selectedIndex !== "") {
+                var selectedLoc = locations[selectedIndex];
+                
+                // Fly to the marker and zoom in (10 is the zoom level)
+                map.flyTo([selectedLoc.lat, selectedLoc.lng], 10, {
+                    animate: true,
+                    duration: 1.5 // Duration in seconds
+                });
+
+                // Open the popup once we fly there
+                map.once('moveend', function() {
+                    selectedLoc.markerObj.openPopup();
+                });
+            }
+        });
+
+    </script>
+</body>
+</html>
