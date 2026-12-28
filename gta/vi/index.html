@@ -1,624 +1,84 @@
-<html>
-<head>
-<!-- UTF META DATA -->
-<meta charset="UTF-8">
-
-<!-- GENERATOR META DATA -->
-<meta name="Generator" content="Leaflet">
-
-<!-- AUTHOR META DATA -->
-<meta name="Discord" content="warrenwoodhouse">
-<meta name="me" content="Warren Woodhouse">
-<link rel="profile" href="https://warrenwoodhouse.blogspot.com/p/profile.html"/>
-<link rel="YouTube" href="https://youtube.com/user/warrenwoodhouse"/>
-  
-<!-- ICONS META DATA -->
-<link rel="icon" href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" type="image/ico"/>
-<link rel="shortcut icon" href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" type="image/ico"/>
-
-<!-- OPENGRAPH META DATA -->
-<meta name="og:title" content="Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse">
-<meta name="og:type" content="application">
-<meta name="og:url" content="https://warrenwoodhouse.github.io/maps/gta/vi">
-<meta name="og:image" content="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico">
-<meta name="og:site_name" content="Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse">
-<meta name="og:description" content="An interactive map for the games Grand Theft Auto VI and its DLCs, complete with points of interest and more.">
-<script type="application/ld+json">{"@context":"https://schema.org/","@type":"Application","name":"Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse"}</script>
-
-<!-- APPLE META DATA -->
-<meta name="apple-mobile-web-app-title" content="GTA VI Map">
-<link rel="apple-mobile-web-app" href="https://warrenwoodhouse.github.io/maps/gta/vi">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="mask-icon" href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" color="#000000">
-<meta name="theme-color" content="#090909-gradient" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000-translucent" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="https://warrenwoodhouse.github.io/site/site.webmanifest" crossorigin="use-credentials" id="manifest-link" />
-<link rel="icon" type="image/ico" href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" sizes="96x96" />
-<meta name="apple-mobile-web-app-status-bar-style" content="#000000">
-<meta name="apple-touch-fullscreen" content="yes">
-<link href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" rel="apple-touch-icon" type="image/ico">
-<link href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" rel="apple-ipad-icon" type="image/ico" sizes="72x72">
-<link href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" rel="apple-touch-startup-image" type="image/ico" sizes="152x152">
-<link rel="mask-icon" href="https://warrenwoodhouse.github.io/maps/gta/vi/favicon.ico" type="image/ico"/>
-
-<!-- MICROSOFT META DATA -->
-<meta name="mssmarttagspreventparsing" content="true">
-<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
-<meta name="msapplication-starturl" content="https://warrenwoodhouse.github.io/maps/gta/vi">
-<meta name="msapplication-window" content="width=800;height=600">
-<meta name="msapplication-navbutton-color" content="#000000">
-<meta name="application-name" content="GTA VI Map">
-<meta name="msapplication-tooltip" content="An interactive map for the games Grand Theft Auto VI and its DLCs, complete with points of interest and more.">
-<meta name="msapplication-task" content="name=About;action-uri=https://warrenwoodhouse.blogspot.com/p/about.html;icon-uri=https://warrenwoodhouse.blogspot.com/favicon.ico">
-<meta name="news_keywords" content="Grand Theft Auto VI Interactive Map, Grand Theft Auto VI, GTA VI, GTA 6, GTA 6 Map, GTA VI Map, Vice City Map, interactive map, interactive maps, game maps, game map, map, maps, gaming, warrenwoodhouse, #warrenwoodhouse, #GTAVI, #VI, State of Leonida">
-
-<!-- TITLE, DESCRIPTION & KEYWORDS META DATA -->
-<title>Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse</title>
-<meta name="description" content="An interactive map for Grand Theft Auto VI and its DLCs, complete with points of interest and more.">
-<meta name="keywords" content="Grand Theft Auto VI Interactive Map, Grand Theft Auto VI, GTA VI, GTA 6, GTA 6 Map, GTA VI Map, Vice City Map, interactive map, interactive maps, game maps, game map, map, maps, gaming, warrenwoodhouse, #warrenwoodhouse, #GTAVI, #VI, State of Leonida">
-
-<!-- STYLESHEETS -->
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <style>
-    html, body {
-        overflow: hidden;
-        position: fixed;
-        width: 100%;
-        height: 100%;
-        margin: 0;
-        padding: 0;
-        background-color: #000000;
-    }
-
-    body {
-        display: flex;
-        flex-direction: column;
-    }
-
-    #map {
-        width: 100vw;
-        height: auto;
-        flex: 1;
-        min-height: 0;
-        background-color: #111;
-        font-size: 20px;
-        touch-action: none;
-        -webkit-tap-highlight-color: transparent;
-    }
-
-    .filterControls {
-        font-size: 19px;
-    }
-
-    /* Make the Leaflet layer control menu scrollable */
-    .leaflet-control-layers-expanded {
-        max-height: 75vh;
-        overflow-y: auto;
-    }
-
-    .leaflet-popup-content-wrapper {
-        background: #ffffff;
-        color: #000000;
-        border: 1px solid #000000;
-        border-radius: 4px;
-        font-size: 19px;
-        max-width: 350px;
-    }
-    .leaflet-popup-tip {
-        background: #ffffff;
-        font-size: 19px;
-    }
-    .popup-image {
-        width: 100%;
-        height: auto;
-        margin-bottom: 10px;
-        border-radius: 4px;
-        max-height: 250px;
-        object-fit: cover;
-        display: block;
-    }
-    .popup-video {
-        width: 300px;
-        height: 170px;
-        margin-bottom: 10px;
-        border-radius: 4px;
-        max-height: 250px;
-        object-fit: cover;
-        display: block;
-    }
-    .popup-text {
-        margin: 8px 0;
-    }
-    .popup-text strong {
-        display: block;
-        font-size: 18px;
-        margin-bottom: 4px;
-    }
-    .popup-text small {
-        display: block;
-        color: #666;
-        font-size: 14px;
-    }
-    .share-btn {
-        margin-top: 8px;
-        padding: 6px 12px;
-        background-color: #111;
-        color: #fff;
-        border: none;
-        border-radius: 4px;
-        cursor: pointer;
-        font-size: 19px;
-        width: 100%;
-        box-sizing: border-box;
-    }
-    .share-btn:hover {
-        background-color: #333;
-    }
-</style>
-</head>
-<body>
-    <script src="plugin.js"></script>
-    <p style="color:white; margin: 10px;">Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse</p>
-    <p style="color:white; margin: 10px;">Map by Warren Woodhouse. <a href="https://warrenwoodhouse.github.io/maps" style="color: #4da6ff;">CLICK HERE</a> to see more Interactive Maps.</p>
-    <p style="color:white; margin: 10px;">Select the icon to the right to open the Filters and select anywhere on the map to close the Filters list, making it easier for you to navigate.</p>
-    <p style="color:white; margin: 10px;">Don’t forget you can scroll down on the Filters list as there are more than 50 categories available.</p>
-    <p style="color:white; margin: 10px;">Love this map and want to see more? Subscribe to my YouTube by <a href="https://youtube.com/user/warrenwoodhouse" style="color: #4da6ff;">CLICKING HERE</a> to support me.</p>
-
-    <div id="map"></div>
-
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script>
-        // 1. Define Map Dimensions
-        const mapWidth = 3446;
-        const mapHeight = 3446;
-
-        // 2. Initialize Map with CRS.Simple (for flat images instead of globes)
-        const map = L.map('map', {
-            crs: L.CRS.Simple,
-            minZoom: -1,
-            maxZoom: 3,
-        });
-
-        // 3. Set Bounds [Bottom-Left, Top-Right]
-        const bounds = [[0, 0], [mapHeight, mapWidth]];
-
-        // 4. Load the 3446x3446 Image Overlay
-        L.imageOverlay('https://warrenwoodhouse.github.io/maps/gta/vi/map.png', bounds).addTo(map);
-        map.fitBounds(bounds);
-
-        // 5. Create Layer Groups for Filters
-        const filterGroups = {
-            poi: { name: "Points of Interests", group: L.layerGroup() },
-            safehouse: { name: "Safehouses", group: L.layerGroup() },
-            operation: { name: "Illegal Operations", group: L.layerGroup() },
-            bank: { name: "Banks", group: L.layerGroup() },
-            bigbank: { name: "Big Banks", group: L.layerGroup() },
-            payday: { name: "Payday Loans", group: L.layerGroup() },
-            smash: { name: "Smash ’n’ Grabs", group: L.layerGroup() },
-            atm: { name: "ATMs", group: L.layerGroup() },
-            garage: { name: "Garages", group: L.layerGroup() },
-            fence: { name: "Fences", group: L.layerGroup() },
-            safe: { name: "Safes", group: L.layerGroup() },
-            randy: { name: "Randy’s Wishlist", group: L.layerGroup() },
-            mose: { name: "Vehicles for Moses", group: L.layerGroup() },
-            card: { name: "Collectible Cards", group: L.layerGroup() },
-            jackofheartscard: { name: "Jack of Hearts Cards", group: L.layerGroup() },
-            delightcard: { name: "Delights Cards", group: L.layerGroup() },
-            wainklandmark: { name: "WAiNK Landmarks", group: L.layerGroup() },
-            wainksculpture: { name: "WAiNK Sculptures", group: L.layerGroup() },
-            wainkcuriosity: { name: "WAiNK Curiosities", group: L.layerGroup() },
-            book: { name: "Book Swaps", group: L.layerGroup() },
-            magazine: { name: "Magazines", group: L.layerGroup() },
-            standoutvehicle: { name: "Standout Vehicles", group: L.layerGroup() },
-            basketball: { name: "Basketball Hoops", group: L.layerGroup() },
-            flightstunt: { name: "Flight Stunts", group: L.layerGroup() },
-            uniqueplaylist: { name: "Unique Playlists", group: L.layerGroup() },
-            mural: { name: "Murals", group: L.layerGroup() },
-            story: { name: "Story Missions", group: L.layerGroup() },
-            random: { name: "Random Events", group: L.layerGroup() },
-            race: { name: "Races", group: L.layerGroup() },
-            shooting: { name: "Shooting Ranges", group: L.layerGroup() },
-            drone: { name: "Drone Races", group: L.layerGroup() },
-            stunt: { name: "Stunt Jumps", group: L.layerGroup() },
-            base: { name: "BASE Jumps", group: L.layerGroup() },
-            gym: { name: "Gyms", group: L.layerGroup() },
-            golf: { name: "Golf Clubs", group: L.layerGroup() },
-            fishing: { name: "Fishing Spots", group: L.layerGroup() },
-            pool: { name: "Pool Tables", group: L.layerGroup() },
-            arcade: { name: "Arcade Machines", group: L.layerGroup() },
-            nightclub: { name: "Nightclubs", group: L.layerGroup() },
-            airhockey: { name: "Air Hockey", group: L.layerGroup() },
-            bowling: { name: "Bowling Alleys", group: L.layerGroup() },
-            club: { name: "Clubs", group: L.layerGroup() },
-            comedy: { name: "Comedy Clubs", group: L.layerGroup() },
-            dart: { name: "Dart Halls", group: L.layerGroup() },
-            strip: { name: "Strip Clubs", group: L.layerGroup() },
-            dancing: { name: "Dancing", group: L.layerGroup() },
-            mod: { name: "Vehicle Mod Shops", group: L.layerGroup() },
-            paynspray: { name: "Pay ’n’ Sprays", group: L.layerGroup() },
-            gas: { name: "Gas Stations", group: L.layerGroup() },
-            carwash: { name: "Car Washes", group: L.layerGroup() },
-            evcharger: { name: "EV Chargers & EV Car Parks", group: L.layerGroup() },
-            parking: { name: "Car Parks & Parking Garages", group: L.layerGroup() },
-            toll: { name: "Toll Booths", group: L.layerGroup() },
-            laundromat: { name: "Laundromats & Dry Cleaning Services", group: L.layerGroup() },
-            rental: { name: "Vehicle Rentals", group: L.layerGroup() },
-            ammunation: { name: "Ammu-Nation", group: L.layerGroup() },
-            ammunationpremium: { name: "Ammu-Nation - Premium", group: L.layerGroup() },
-            ammunationhunting: { name: "Ammu-Nation - Hunting", group: L.layerGroup() },
-            ammunationpawn: { name: "Ammu-Nation - Pawn", group: L.layerGroup() },
-            taxi: { name: "Taxi Companies", group: L.layerGroup() },
-            casualandstreetwear: { name: "Casualwear & Streetwear Stores", group: L.layerGroup() },
-            sportswear: { name: "Sportswear Stores", group: L.layerGroup() },
-            formalwear: { name: "Formalwear Stores", group: L.layerGroup() },
-            souvenir: { name: "Souvenir Stores", group: L.layerGroup() },
-            swimwear: { name: "Swimwear Stores", group: L.layerGroup() },
-            thrift: { name: "Thrift Stores", group: L.layerGroup() }
-        };
-
-        // DLCs & Editions Tracking Filters
-        const dlcGroups = {
-            dlc01: { name: "DLC: DLC01", group: L.layerGroup() },
-            dlc02: { name: "DLC: DLC02", group: L.layerGroup() },
-            dlc03: { name: "DLC: DLC03", group: L.layerGroup() },
-            gtao: { name: "Feature: Grand Theft Auto Online", group: L.layerGroup() }
-        };
-
-        // Enterable Locations Tracking Filter
-        const enterableGroups = {
-            enterable: { name: "Enterable", group: L.layerGroup() }
-        };
-
-        // Create custom icons for each marker type
-        const customIcons = {
-            poi: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-poi.png', iconSize: [42, 42] }),
-            store: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-store.png', iconSize: [42, 42] }),
-            eatery: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-cafeandtakeout.png', iconSize: [42, 42] }),
-            fastfood: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-fastfood.png', iconSize: [42, 42] }),
-            police: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-police.png', iconSize: [52, 52] }),
-            fire: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-fire.png', iconSize: [52, 52] }),
-            hospital: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-hospital.png', iconSize: [52, 52] }),
-            paynspray: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-paynspray.png', iconSize: [52, 52] }),
-            weapon: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon.png', iconSize: [52, 52] }),
-            landmark: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-landmark.png', iconSize: [52, 52] }),
-            park: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-park.png', iconSize: [52, 52] }),
-            parking: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-parking-park.png', iconSize: [52, 52] }),
-            fma: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-parking-fma.png', iconSize: [52, 52] }),
-            gas: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas.png', iconSize: [52, 52] }),
-            ron: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas-ron.png', iconSize: [52, 52] }),
-            terroil: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas-terroil.png', iconSize: [52, 52] }),
-            globeoil: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-gas-globeoil.png', iconSize: [52, 52] }),
-            subway: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-subwaystation.png', iconSize: [52, 52] }),
-            subwayexchange: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-subwaystation-exchangehere.png', iconSize: [52, 52] }),
-            skycar: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-skycar.png', iconSize: [52, 52] }),
-            lake: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-lake.png', iconSize: [52, 52] }),
-            bay: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-lake.png', iconSize: [52, 52] }),
-            river: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-river.png', iconSize: [52, 52] }),
-            bridge: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bridge.png', iconSize: [52, 52] }),
-            tunnel: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tunnel.png', iconSize: [52, 52] }),
-            toll: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tollbooth.png', iconSize: [52, 52] }),
-            airport: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-airport.png', iconSize: [52, 52] }),
-            island: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-island.png', iconSize: [52, 52] }),
-            county: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-neighbourhood.png', iconSize: [52, 52] }),
-            district: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-neighbourhood.png', iconSize: [52, 52] }),
-            church: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-church.png', iconSize: [52, 52] }),
-            cemetery: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-cemetery.png', iconSize: [52, 52] }),
-            windowlift: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-windowlift.png', iconSize: [62, 62] }),
-            construction: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-construction.png', iconSize: [52, 52] }),
-            government: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-government.png', iconSize: [52, 52] }),
-            airhockey: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tlad-airhockey.png', iconSize: [52, 52] }),
-            strip: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-stripclub.png', iconSize: [52, 52] }),
-            comedy: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-comedyclub.png', iconSize: [52, 52] }),
-            club: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-club.png', iconSize: [52, 52] }),
-            cabaret: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-cabaretclub.png', iconSize: [52, 52] }),
-            bowling: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bowling.png', iconSize: [52, 52] }),
-            pool: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-pool.png', iconSize: [52, 52] }),
-            dart: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-darts.png', iconSize: [52, 52] }),
-            bar: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bar.png', iconSize: [52, 52] }),
-            dancing: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-dancing.png', iconSize: [52, 52] }),
-            atm: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-atm.png', iconSize: [52, 52] }),
-            vehicle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-car.png', iconSize: [52, 52] }),
-            computer: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-computer.png', iconSize: [52, 52] }),
-            safehouse: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-safehouse.png', iconSize: [52, 52] }),
-            easteregg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-easteregg.png', iconSize: [52, 52] }),
-            beach: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-beach.png', iconSize: [52, 52] }),
-            highway: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-ushighway.png', iconSize: [52, 52] }),
-            golf: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-tbogt-golf.png', iconSize: [52, 52] }),
-            vendor: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-vendor.png', iconSize: [52, 52] }),
-            binocular: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-binocular.png', iconSize: [52, 52] }),
-            glitch: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-glitch.png', iconSize: [52, 52] }),
-            railway: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-rail.png', iconSize: [52, 52] }),
-            online: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-multiplayer.png', iconSize: [52, 52] }),
-            laundromat: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-laundromat.png', iconSize: [52, 52] }),
-            ferry: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-ferry.png', iconSize: [52, 52] }),
-            ferryterminal: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-ferry.png', iconSize: [52, 52] }),
-            bus: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-busstop.png', iconSize: [52, 52] }),
-            busdepot: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-busdepot.png', iconSize: [52, 52] }),
-            assassination: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-assassination.png', iconSize: [52, 52] }),
-            helitour: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-helitour.png', iconSize: [52, 52] }),
-            boattour: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-boattour.png', iconSize: [52, 52] }),
-            unknowncontact: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-contact-unknown.png', iconSize: [52, 52] }),
-            lawyer: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-lawyer.png', iconSize: [52, 52] }),
-            taxi: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-taxi.png', iconSize: [52, 52] }),
-            armour: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-armour.png', iconSize: [52, 52] }),
-            assaultrifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-assaultrifle.png', iconSize: [52, 52] }),
-            baseballbat: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-baseballbat.png', iconSize: [52, 52] }),
-            carbinerifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-carbinerifle.png', iconSize: [52, 52] }),
-            combatpistol: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-combatpistol.png', iconSize: [52, 52] }),
-            combatshotgun: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-combatshotgun.png', iconSize: [52, 52] }),
-            combatsniperrifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-combatsniperrifle.png', iconSize: [52, 52] }),
-            grenade: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-grenade.png', iconSize: [52, 52] }),
-            aid: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-health.png', iconSize: [52, 52] }),
-            knife: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-knife.png', iconSize: [52, 52] }),
-            microsmg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-microsmg.png', iconSize: [52, 52] }),
-            molotovcocktail: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-molotovcocktail.png', iconSize: [52, 52] }),
-            pistol: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-pistol.png', iconSize: [52, 52] }),
-            pumpshotgun: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-pumpshotgun.png', iconSize: [52, 52] }),
-            rpg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-rpg.png', iconSize: [52, 52] }),
-            smg: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-smg.png', iconSize: [52, 52] }),
-            sniperrifle: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-weapon-sniperrifle.png', iconSize: [52, 52] }),
-            bank: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-bank.png', iconSize: [52, 52] }),
-            museum: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-museum.png', iconSize: [52, 52] }),
-            library: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-library.png', iconSize: [52, 52] }),
-            education: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-education.png', iconSize: [52, 52] }),
-            art: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-art.png', iconSize: [52, 52] }),
-            showroom: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-showroom.png', iconSize: [52, 52] }),
-            toilet: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/iv/icon-toilet.png', iconSize: [52, 52] }),
-            ammunation: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-ammunation.png', iconSize: [52, 52] }),
-            ammunationpremium: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-ammunation-premium.png', iconSize: [52, 52] }),
-            ammunationhunting: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-ammunation-hunting.png', iconSize: [52, 52] }),
-            ammunationpawn: L.icon({ iconUrl: 'https://warrenwoodhouse.github.io/maps/gta/vi/icon-ammunation-pawn.png', iconSize: [52, 52] })
-        };
-
-        // 6. Location Database
-        const locations = [
-            // POINT OF INTEREST
-            // Point of Interest
-            // Safehouses
-            // Parks
-            // Islands
-            // Tunnels
-            // Bridges
-            // Airports
-            // Rivers
-            // Bays
-            // Lakes
-            // Beaches
-            // Highways
-            // Counties
-            // Districts
-            // Churches
-            // Cemeteries
-            // Banks
-            // Museums
-            // Libraries
-            // Art Galleries
-            // FOOD & DRINK
-            // Convenience Stores
-            // Cafes & Takeouts
-            // Fast Food
-            // Street Vendors
-            // SERVICES
-            // Pay ’n’ Sprays
-            // Car Parks & Parking Garages
-            // Toll Booths
-            // Gas Stations
-            // Laundromats & Dry Cleaning Services
-            // MAINTENANCE
-            // Construction Sites
-            // Taxi Services
-            // ENTERTAINMENT & NIGHTLIFE
-            // Air Hockey
-            // Bars
-            // Bowling Alleys
-            // Cabaret Clubs
-            // Clubs
-            // Comedy Clubs
-            // Darts Clubs
-            // Nightclubs
-            // Pool Halls
-            // Strip Clubs / Gentlemen’s Clubs
-            // Dancing
-            // WEAPON SHOPS
-            // Ammu-Nation
-            // Ammu-Nation - Premium
-            { id: "ammunationpremium-1", name: "Iron & Oak", icon: "ammunationpremium", type: "ammunationpremium", y: 169, x: 350, image: "" }
-            // EMERGENCY SERVICES
-            // Police Stations
-            // Fire Departments
-            // Hospitals
-            // PUBLIC TRANSPORT
-            // Subway Stations & El-Train Stations
-            // Skycar Stations
-            // Ferry Stops & Ferry Terminals
-            // Bus Stops & Bus Depots
-            // Abandoned Railways & Abandoned Railway Lines
-            // LOCAL GOVERNMENT & PUBLIC SERVICES
-            // Local Government & Public Services
-            // INTERACTIONS
-            // Computers
-            // SPAWNING
-            // Vehicles
-            // OTHER
-            // Easter Eggs
-            // Glitches
-        ];
-
-        // 7. Registry to look up markers by ID
-        const markerRegistry = {};
-        let currentOpenMarkerId = null;
-
-        // 8. Initialize URL Parameters
-        const urlParams = new URLSearchParams(window.location.search);
-        const urlMarkerId = urlParams.get('marker');
-        const urlFilters = urlParams.get('filters') ? urlParams.get('filters').split(',') : null;
-        const urlDlc = urlParams.get('dlc') ? urlParams.get('dlc').split(',') : null;
-        const urlEnterable = urlParams.get('enterable') ? urlParams.get('enterable').split(',') : null;
-        const urlStore = urlParams.get('store') ? urlParams.get('store').split(',') : null;
-
-        // 9. Add Markers & Populate Layer Groups
-        locations.forEach(loc => {
-            const popupContent = `
-                <div>
-                    ${loc.image ? `<img src="${loc.image}" alt="${loc.name}" class="popup-image" onerror="this.style.display='none'">` : ''}
-                    ${loc.video ? `<iframe width="300px" height="170px" src="${loc.video}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>` : ''}
-                    <div class="popup-text">
-                        <strong>${loc.name}</strong>
-                        <strong>ID: ${loc.id}</strong>
-                        ${loc.description ? `<strong>Description: ${loc.description}</strong>` : ''}
-                        ${loc.phone ? `<strong>Telephone Number: ${loc.phone}</strong>` : ''}
-                        ${loc.address ? `<strong>Address: ${loc.address}</strong>` : ''}
-                        ${loc.county ? `<strong>County: ${loc.county}</strong>` : ''}
-                        ${loc.dlc ? `<strong>DLC Related: ${loc.dlc.toUpperCase()}</strong>` : ''}
-                        ${loc.enterable ? `<strong>Can this location be Entered?: ${loc.enterable.toUpperCase()}</strong>` : ''}
-                    </div>
-                    ${window.MapFeatures.locationFoundControl(loc.id)}
-                    <button class="share-btn" onclick="copyShareableUrl('${loc.id}')">📋 Copy Share Link</button>
-                </div>
-            `;
-
-            const markerIcon = customIcons[loc.icon] || customIcons[loc.type] || customIcons.poi;
-            const marker = L.marker([loc.y, loc.x], { icon: markerIcon }).bindPopup(popupContent);
-            window.MapFeatures.registerLocationMarker(loc.id, marker);
-            markerRegistry[loc.id] = { marker, type: loc.type, dlc: loc.dlc, enterable: loc.enterable, coords: [loc.y, loc.x] };
-
-            // Add marker to category filter group
-            if (filterGroups[loc.type]) {
-                marker.addTo(filterGroups[loc.type].group);
-            }
-
-            // Add marker to DLC filter tracking group if specified
-            if (loc.dlc && dlcGroups[loc.dlc]) {
-                marker.addTo(dlcGroups[loc.dlc].group);
-            }
-
-            // Add marker to Enterable filter tracking group if specified
-            if (loc.enterable && enterableGroups[loc.enterable]) {
-                marker.addTo(enterableGroups[loc.enterable].group);
-            }
-
-            // Update URL when a marker popup is opened/closed
-            marker.on('popupopen', () => {
-                currentOpenMarkerId = loc.id;
-                updateURL();
-            });
-
-            marker.on('popupclose', () => {
-                if (currentOpenMarkerId === loc.id) {
-                    currentOpenMarkerId = null;
-                    updateURL();
-                }
-            });
-        });
-
-        // 10. Combine Layer Groups into Control Menu
-        const layerControls = {};
-
-        // Add standard categories
-        Object.keys(filterGroups).forEach(key => {
-            const groupInfo = filterGroups[key];
-            layerControls[groupInfo.name] = groupInfo.group;
-
-            if (!urlFilters || urlFilters.includes(key)) {
-                groupInfo.group.addTo(map);
-            }
-        });
-
-        // Add DLC filter tracking list
-        Object.keys(dlcGroups).forEach(key => {
-            const dlcInfo = dlcGroups[key];
-            layerControls[dlcInfo.name] = dlcInfo.group;
-
-            if (urlDlc && urlDlc.includes(key)) {
-                dlcInfo.group.addTo(map);
-            } else if (!urlFilters && !urlDlc) {
-                // By default display all DLC filters on initial load
-                dlcInfo.group.addTo(map);
-            }
-        });
-
-        // Add Enterable filter tracking list
-        Object.keys(enterableGroups).forEach(key => {
-            const enterableInfo = enterableGroups[key];
-            layerControls[enterableInfo.name] = enterableInfo.group;
-
-            if (urlEnterable && urlEnterable.includes(key)) {
-                enterableInfo.group.addTo(map);
-            } else if (!urlFilters && !urlEnterable) {
-                // By default display all Enterable filters on initial load
-                enterableInfo.group.addTo(map);
-            }
-        });
-
-        // Add Leaflet Layer Control
-        L.control.layers(null, layerControls, { collapsed: true }).addTo(map);
-
-        // Sync URL parameters on overlay additions/removals
-        map.on('overlayadd overlayremove', updateURL);
-
-        // 11. URL Handling & Link Generators
-        function updateURL() {
-            const activeFilters = Object.keys(filterGroups).filter(key => map.hasLayer(filterGroups[key].group));
-            const activeDlcs = Object.keys(dlcGroups).filter(key => map.hasLayer(dlcGroups[key].group));
-            const activeEnterables = Object.keys(enterableGroups).filter(key => map.hasLayer(enterableGroups[key].group));
-            const params = new URLSearchParams();
-
-            if (activeFilters.length > 0 && activeFilters.length < Object.keys(filterGroups).length) {
-                params.set('filters', activeFilters.join(','));
-            }
-
-            if (activeDlcs.length > 0 && activeDlcs.length < Object.keys(dlcGroups).length) {
-                params.set('dlc', activeDlcs.join(','));
-            }
-
-            if (activeEnterables.length > 0 && activeEnterables.length < Object.keys(enterableGroups).length) {
-                params.set('enterable', activeEnterables.join(','));
-            }
-
-            if (currentOpenMarkerId) {
-                params.set('marker', currentOpenMarkerId);
-            }
-
-            const queryString = params.toString();
-            const newUrl = queryString ? `${window.location.pathname}?${queryString}` : window.location.pathname;
-            window.history.replaceState({}, '', newUrl);
-        }
-
-        function copyShareableUrl(markerId) {
-            const url = new URL(window.location.href);
-            url.searchParams.set('marker', markerId);
-            
-            navigator.clipboard.writeText(url.toString()).then(() => {
-                alert('Shareable link copied to Clipboard!');
-            }).catch(err => {
-                console.error('Error copying link: ', err);
-            });
-        }
-
-        // 12. Handle Deep-linking to Markers on Initial Load
-        if (urlMarkerId && markerRegistry[urlMarkerId]) {
-            const target = markerRegistry[urlMarkerId];
-            
-            // Ensure target category layer group is visible
-            if (filterGroups[target.type] && !map.hasLayer(filterGroups[target.type].group)) {
-                filterGroups[target.type].group.addTo(map);
-            }
-
-            // Ensure target DLC tracking layer group is visible if applicable
-            if (target.dlc && dlcGroups[target.dlc] && !map.hasLayer(dlcGroups[target.dlc].group)) {
-                dlcGroups[target.dlc].group.addTo(map);
-            }
-
-            // Ensure target Enterable tracking layer group is visible if applicable
-            if (target.enterable && enterableGroups[target.enterable] && !map.hasLayer(enterableGroups[target.enterable].group)) {
-                enterableGroups[target.enterable].group.addTo(map);
-            }
-
-            map.setView(target.coords, 1);
-            target.marker.openPopup();
-        } else {
-            map.fitBounds(bounds);
-        }
-    </script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse</title><meta name="description" content="Grand Theft Auto VI Leonida interactive map with selectable regions, markers, filters, found checkboxes, search, offline support.">
+<link rel="icon" href="favicon.ico"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b1026">
+<link rel="stylesheet" href="assets/leaflet.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#0b1026;color:#fff;font-family:system-ui,sans-serif}
+.hero{text-align:center;padding:14px 10px 4px}.hero img{max-width:min(520px,92vw);height:auto}
+.hero p{max-width:860px;margin:8px auto;color:#dbe7ff}.hero a{color:#ff7ac8}
+.searchbar{max-width:860px;margin:10px auto;padding:0 12px}.searchbar input{width:100%;padding:13px;border-radius:10px;border:2px solid #ff2e88;font-size:17px}
+#results{max-width:860px;margin:0 auto;padding:0 12px}.result-row{display:flex;gap:10px;align-items:center;justify-content:space-between;background:#172044;border:1px solid #334;margin:6px 0;padding:9px;border-radius:9px}
+.result-row.found{opacity:.5;filter:grayscale(.8)}.jump{background:none;border:0;color:#fff;text-align:left;font-size:16px;cursor:pointer}
+#map{height:min(78vh,820px);min-height:480px;margin:12px;border:2px solid #ff2e88;border-radius:14px;background:#35a7c9}
+.leaflet-container{background:#35a7c9}.leaflet-control-attribution{background:rgba(11,16,38,.85)!important;color:#fff!important}.leaflet-control-attribution a{color:#ff7ac8!important}
+.region-label{background:rgba(11,16,38,.72);color:#fff;border:1px solid rgba(255,255,255,.75);border-radius:6px;padding:3px 8px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;cursor:pointer;text-shadow:0 1px 2px #000}
+.region-label:hover{background:#ff2e88}
+.pin-dot{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.pin-dot span{transform:rotate(45deg)}
+.found-pin{opacity:.35!important;filter:grayscale(1)}
+.filter-control{background:#fff;color:#111;border-radius:10px;overflow:hidden}.filter-control button{padding:10px 14px;font-weight:800;cursor:pointer}
+.filter-panel{display:none;max-height:55vh;overflow:auto;padding:10px 14px;min-width:230px}.filter-control.open .filter-panel{display:block}
+.filter-panel label{display:block;padding:5px 0}.share-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px}
+.share-row button,.share-row a{background:#ff2e88;color:#fff;border:0;border-radius:9px;padding:10px 14px;font-weight:800;text-decoration:none;cursor:pointer}
+#progress{text-align:center;font-weight:800}.hint{color:#dbe7ff;text-align:center;padding:0 14px 22px}
+@media(max-width:560px){#map{height:68vh;min-height:430px;margin:8px}.region-label{font-size:10px;padding:2px 5px}}
+</style></head><body>
+<script src="../../plugins/header/plugin.js"></script><site-header data-brand="gtavi" title="Grand Theft Auto VI Interactive Map - Maps - Warren Woodhouse"></site-header>
+<div class="hero"><img src="logo.png" alt="Grand Theft Auto VI Interactive Map">
+<p>Leonida markers placed from community maps, trailer locations, official region names. Positions approximate, nudge pins welcome. Select a region name on the map to filter that county or town. <a href="state/">Visit Leonida state map</a></p></div>
+<div class="searchbar"><input id="search" list="pin-names" placeholder="Search places, counties, categories…" autocomplete="off" aria-label="Search map markers"><datalist id="pin-names"></datalist></div>
+<div id="results"></div><p id="progress"></p>
+<div id="map" aria-label="Grand Theft Auto VI interactive map"></div>
+<div class="share-row"><button id="share-filters">Copy share link with filters</button><button id="share-embed">Copy embed code</button><button id="clear-region">Show all regions</button></div>
+<p class="hint">Found pins dim, stay dimmed when filters change. Progress saved on this device. Works offline after first visit.</p>
+<script>window.MARKERS=[{"id": 1, "title": "Vice City", "cat": "Cities", "region": "Vice-Dale County", "sx": 6450, "sy": 5350, "mx": 635, "my": 548, "guide": "Main city, south-east Leonida. Downtown, Little Cuba, Stockyard, Crosstown districts."}, {"id": 2, "title": "Vice Beach", "cat": "Cities", "region": "Vice-Dale County", "sx": 8350, "sy": 4700, "mx": 798, "my": 486, "guide": "Beach island east of Vice City. Ocean Beach, Washington Beach."}, {"id": 3, "title": "Ocean Beach", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 8550, "sy": 5050, "mx": 815, "my": 520, "guide": "Vice Beach southern strip. Malibu Club area."}, {"id": 4, "title": "Malibu Club", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 8450, "sy": 4900, "mx": 807, "my": 506, "guide": "Ocean Beach landmark club."}, {"id": 5, "title": "Starfish Island", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 8000, "sy": 5000, "mx": 768, "my": 515, "guide": "Mansion island between Vice City, Vice Beach."}, {"id": 6, "title": "Vercetti Estate", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 7950, "sy": 5080, "mx": 764, "my": 523, "guide": "Starfish Island mansion."}, {"id": 7, "title": "Downtown Vice City", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 6850, "sy": 5450, "mx": 669, "my": 558, "guide": "Downtown towers, waterfront."}, {"id": 8, "title": "Little Cuba", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 6400, "sy": 5480, "mx": 630, "my": 561, "guide": "Vice City district west of Downtown."}, {"id": 9, "title": "Stockyard", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 6800, "sy": 4650, "mx": 665, "my": 482, "guide": "Northern Vice City district."}, {"id": 10, "title": "Sahara Arena", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 7300, "sy": 5000, "mx": 708, "my": 515, "guide": "Waterfront arena east of Downtown."}, {"id": 11, "title": "Port Vice City", "cat": "Landmarks", "region": "Vice-Dale County", "sx": 8250, "sy": 5450, "mx": 790, "my": 558, "guide": "Port, docks south-east Vice City."}, {"id": 12, "title": "Vice City International Airport (VCIA)", "cat": "Airports", "region": "Vice-Dale County", "sx": 5600, "sy": 5750, "mx": 562, "my": 586, "guide": "Main airport, runways west of Vice City."}, {"id": 13, "title": "Hamlet", "cat": "Cities", "region": "Mariana County", "sx": 5650, "sy": 6950, "mx": 566, "my": 700, "guide": "Town south of Grassrivers, gateway to Leonida Keys."}, {"id": 14, "title": "Key Lento", "cat": "Cities", "region": "Mariana County", "sx": 5650, "sy": 8400, "mx": 566, "my": 838, "guide": "Leonida Keys town on State Route 1A. Jason house area."}, {"id": 15, "title": "Southwind", "cat": "Cities", "region": "Mariana County", "sx": 3350, "sy": 8750, "mx": 368, "my": 871, "guide": "Southern keys town near Mile Zero."}, {"id": 16, "title": "Mile Zero Air Station", "cat": "Airports", "region": "Mariana County", "sx": 3000, "sy": 8850, "mx": 338, "my": 881, "guide": "Air station, far south-west keys."}, {"id": 17, "title": "Maroon Key", "cat": "Landmarks", "region": "Mariana County", "sx": 4300, "sy": 8850, "mx": 450, "my": 881, "guide": "Key on Route 1A chain."}, {"id": 18, "title": "Abismo Key", "cat": "Landmarks", "region": "Mariana County", "sx": 4550, "sy": 9050, "mx": 471, "my": 900, "guide": "Southern key, Route 1A."}, {"id": 19, "title": "Corsair Key", "cat": "Landmarks", "region": "Mariana County", "sx": 6500, "sy": 7300, "mx": 639, "my": 734, "guide": "Key south of Hamlet."}, {"id": 20, "title": "Shoeless Keys", "cat": "Landmarks", "region": "Mariana County", "sx": 6150, "sy": 7550, "mx": 609, "my": 757, "guide": "Keys south of Hamlet, Route 1A."}, {"id": 21, "title": "Grassrivers", "cat": "Cities", "region": "Mariana County", "sx": 4350, "sy": 6850, "mx": 454, "my": 691, "guide": "Wetlands, southern interior. Airboat country."}, {"id": 22, "title": "Watson Bay", "cat": "Cities", "region": "Mariana County", "sx": 4250, "sy": 7150, "mx": 446, "my": 719, "guide": "Coastal settlement south-west Grassrivers."}, {"id": 23, "title": "Pelican Valley", "cat": "Landmarks", "region": "Mariana County", "sx": 5450, "sy": 7350, "mx": 549, "my": 738, "guide": "Grassrivers valley south of Hamlet."}, {"id": 24, "title": "Big Pine", "cat": "Landmarks", "region": "Mariana County", "sx": 4000, "sy": 6250, "mx": 424, "my": 634, "guide": "Grassrivers north settlement."}, {"id": 25, "title": "Port Gellhorn", "cat": "Cities", "region": "Kelly County", "sx": 3200, "sy": 3950, "mx": 355, "my": 415, "guide": "West coast city, Kelly County. Starlet Motel area."}, {"id": 26, "title": "Draper Island", "cat": "Landmarks", "region": "Kelly County", "sx": 2550, "sy": 3000, "mx": 299, "my": 325, "guide": "Island north-west of Port Gellhorn."}, {"id": 27, "title": "Wild Hog Point", "cat": "Landmarks", "region": "Kelly County", "sx": 3000, "sy": 4150, "mx": 338, "my": 434, "guide": "Point south of Port Gellhorn."}, {"id": 28, "title": "Gellhorn Raceway", "cat": "Activities", "region": "Kelly County", "sx": 3650, "sy": 4550, "mx": 394, "my": 472, "guide": "Raceway east of Port Gellhorn."}, {"id": 29, "title": "Leonida State Prison", "cat": "Landmarks", "region": "Kelly County", "sx": 4550, "sy": 3000, "mx": 471, "my": 325, "guide": "Prison, north Kelly County."}, {"id": 30, "title": "Capri", "cat": "Cities", "region": "Kelly County", "sx": 2950, "sy": 5400, "mx": 334, "my": 553, "guide": "South-west coastal town, Route 183."}, {"id": 31, "title": "Belpoint", "cat": "Landmarks", "region": "Kelly County", "sx": 2050, "sy": 5650, "mx": 256, "my": 577, "guide": "Island west of Capri."}, {"id": 32, "title": "Ambrosia", "cat": "Cities", "region": "Leonard County", "sx": 5450, "sy": 3900, "mx": 549, "my": 410, "guide": "Inland town west of Lake Leonida, U.S. Route 35."}, {"id": 33, "title": "Ambrosia Raceway Park", "cat": "Activities", "region": "Leonard County", "sx": 5750, "sy": 4080, "mx": 574, "my": 428, "guide": "Raceway near Ambrosia."}, {"id": 34, "title": "Allied Crystal Sugar Refinery", "cat": "Landmarks", "region": "Leonard County", "sx": 5300, "sy": 3720, "mx": 536, "my": 393, "guide": "Industrial refinery, Ambrosia."}, {"id": 35, "title": "Lake Leonida", "cat": "Landmarks", "region": "Leonard County", "sx": 6150, "sy": 3150, "mx": 609, "my": 339, "guide": "Large lake, Leonard County."}, {"id": 36, "title": "Belville", "cat": "Cities", "region": "Leonard County", "sx": 6600, "sy": 4050, "mx": 648, "my": 425, "guide": "Town east of Ambrosia."}, {"id": 37, "title": "Waning Sands", "cat": "Cities", "region": "Leonard County", "sx": 7450, "sy": 3300, "mx": 721, "my": 354, "guide": "East coast town, Route 97."}, {"id": 38, "title": "Vinewood Beach", "cat": "Landmarks", "region": "Leonard County", "sx": 7800, "sy": 3450, "mx": 751, "my": 368, "guide": "Beach east of Waning Sands."}, {"id": 39, "title": "Richard Barebone State Park", "cat": "Landmarks", "region": "Leonard County", "sx": 7300, "sy": 2850, "mx": 708, "my": 311, "guide": "State park, north-east coast."}, {"id": 40, "title": "Millport", "cat": "Cities", "region": "Lummox County", "sx": 6700, "sy": 2300, "mx": 656, "my": 258, "guide": "Northern town, east Lummox County."}, {"id": 41, "title": "Mount Kalaga National Park", "cat": "Landmarks", "region": "Lummox County", "sx": 4950, "sy": 2250, "mx": 506, "my": 254, "guide": "Mountains, forest, northern Leonida."}, {"id": 42, "title": "Grayson", "cat": "Cities", "region": "Lummox County", "sx": 3850, "sy": 2150, "mx": 411, "my": 244, "guide": "North-west mountain town, Route 628."}, {"id": 43, "title": "Bonanza", "cat": "Cities", "region": "Lummox County", "sx": 4750, "sy": 1350, "mx": 488, "my": 168, "guide": "Far north town."}, {"id": 44, "title": "Moreau", "cat": "Cities", "region": "Lummox County", "sx": 4950, "sy": 1600, "mx": 506, "my": 192, "guide": "Town south of Bonanza."}, {"id": 45, "title": "Manifest Canyon", "cat": "Landmarks", "region": "Lummox County", "sx": 4000, "sy": 2850, "mx": 424, "my": 311, "guide": "Canyon south of Grayson."}, {"id": 46, "title": "MacAlister Gold Mine", "cat": "Landmarks", "region": "Lummox County", "sx": 5200, "sy": 2050, "mx": 527, "my": 235, "guide": "Gold mine, Mount Kalaga area."}, {"id": 47, "title": "Hyde Island", "cat": "Landmarks", "region": "Lummox County", "sx": 5850, "sy": 1050, "mx": 583, "my": 140, "guide": "Northern island."}, {"id": 48, "title": "Frampton Islands", "cat": "Landmarks", "region": "Lummox County", "sx": 6400, "sy": 1400, "mx": 630, "my": 173, "guide": "North-east islands."}, {"id": 49, "title": "Featherstone Islands", "cat": "Landmarks", "region": "Lummox County", "sx": 3850, "sy": 1450, "mx": 411, "my": 178, "guide": "North-west islands."}, {"id": 50, "title": "Zephyr Islands", "cat": "Landmarks", "region": "Kelly County", "sx": 2700, "sy": 2450, "mx": 312, "my": 273, "guide": "Islands west of Kelly County."}, {"id": 51, "title": "Lucia Apartment, Vice City", "cat": "Safehouse", "region": "Vice-Dale County", "sx": 6600, "sy": 5600, "mx": 648, "my": 572, "guide": "Safehouse area, Vice City."}, {"id": 52, "title": "Jason House, Key Lento", "cat": "Safehouse", "region": "Mariana County", "sx": 5550, "sy": 8500, "mx": 557, "my": 848, "guide": "Safehouse area, Key Lento."}, {"id": 53, "title": "Ammu-Nation, Vice City", "cat": "Ammu-Nation", "region": "Vice-Dale County", "sx": 6750, "sy": 5250, "mx": 660, "my": 539, "guide": "Weapons store, Vice City."}, {"id": 54, "title": "Ammu-Nation, Port Gellhorn", "cat": "Ammu-Nation", "region": "Kelly County", "sx": 3350, "sy": 4100, "mx": 368, "my": 430, "guide": "Weapons store, Port Gellhorn."}, {"id": 55, "title": "Ammu-Nation, Ambrosia", "cat": "Ammu-Nation", "region": "Leonard County", "sx": 5500, "sy": 4000, "mx": 553, "my": 420, "guide": "Weapons store, Ambrosia."}, {"id": 56, "title": "Ammu-Nation Hunting, Grassrivers", "cat": "Ammu-Nation Hunting", "region": "Mariana County", "sx": 4500, "sy": 6750, "mx": 467, "my": 681, "guide": "Hunting store, Grassrivers."}, {"id": 57, "title": "Ammu-Nation Pawn, Hamlet", "cat": "Ammu-Nation Pawn", "region": "Mariana County", "sx": 5750, "sy": 7050, "mx": 574, "my": 710, "guide": "Pawn store, Hamlet."}, {"id": 58, "title": "Ammu-Nation Premium, Vice Beach", "cat": "Ammu-Nation Premium", "region": "Vice-Dale County", "sx": 8300, "sy": 4850, "mx": 794, "my": 501, "guide": "Premium store, Vice Beach."}, {"id": 59, "title": "Cafe and Takeout, Vice City", "cat": "Cafe and Takeout", "region": "Vice-Dale County", "sx": 6950, "sy": 5350, "mx": 678, "my": 548, "guide": "Cafe, Downtown Vice City."}, {"id": 60, "title": "Cafe and Takeout, Waning Sands", "cat": "Cafe and Takeout", "region": "Leonard County", "sx": 7500, "sy": 3400, "mx": 725, "my": 363, "guide": "Cafe, Waning Sands."}, {"id": 61, "title": "Fast Food, Vice City", "cat": "Fast Food", "region": "Vice-Dale County", "sx": 6550, "sy": 5750, "mx": 643, "my": 586, "guide": "Fast food, south Vice City."}, {"id": 62, "title": "Fast Food, Port Gellhorn", "cat": "Fast Food", "region": "Kelly County", "sx": 3100, "sy": 4250, "mx": 347, "my": 444, "guide": "Fast food, Port Gellhorn."}, {"id": 63, "title": "Ferry, Vice Beach", "cat": "Ferry", "region": "Vice-Dale County", "sx": 8150, "sy": 5300, "mx": 781, "my": 544, "guide": "Ferry point, Vice Beach."}, {"id": 64, "title": "Ferry, Key Lento", "cat": "Ferry", "region": "Mariana County", "sx": 5800, "sy": 8550, "mx": 579, "my": 852, "guide": "Ferry point, Leonida Keys."}, {"id": 65, "title": "Store, Vice City", "cat": "Store", "region": "Vice-Dale County", "sx": 7050, "sy": 5150, "mx": 686, "my": 529, "guide": "Store, Vice City."}, {"id": 66, "title": "Store, Capri", "cat": "Store", "region": "Kelly County", "sx": 3000, "sy": 5550, "mx": 338, "my": 567, "guide": "Store, Capri."}, {"id": 67, "title": "Store, Millport", "cat": "Store", "region": "Lummox County", "sx": 6750, "sy": 2450, "mx": 660, "my": 273, "guide": "Store, Millport."}, {"id": 68, "title": "Street Vendor, Ocean Beach", "cat": "Street Vendor", "region": "Vice-Dale County", "sx": 8500, "sy": 5200, "mx": 811, "my": 534, "guide": "Street vendor, Ocean Beach."}, {"id": 69, "title": "Street Vendor, Downtown", "cat": "Street Vendor", "region": "Vice-Dale County", "sx": 6900, "sy": 5550, "mx": 673, "my": 567, "guide": "Street vendor, Downtown."}, {"id": 70, "title": "Thrillbilly Mud Club", "cat": "Activities", "region": "Kelly County", "sx": 4200, "sy": 3200, "mx": 441, "my": 344, "guide": "Off-road events, north Kelly County."}, {"id": 71, "title": "Paradise RV Park", "cat": "Landmarks", "region": "Mariana County", "sx": 4700, "sy": 7000, "mx": 484, "my": 705, "guide": "RV park, Grassrivers."}, {"id": 72, "title": "Henry J Edwards Airport", "cat": "Airports", "region": "Mariana County", "sx": 5200, "sy": 6600, "mx": 527, "my": 667, "guide": "Small airport, Mariana County."}, {"id": 73, "title": "Wild Hog Airfield", "cat": "Airports", "region": "Kelly County", "sx": 3300, "sy": 4400, "mx": 364, "my": 458, "guide": "Airfield near Port Gellhorn."}];window.REGIONS=[["Lummox County", 513, 174], ["Leonard County", 628, 305], ["Kelly County", 424, 365], ["Leonida", 522, 437], ["Vice-Dale County", 683, 556], ["Mariana County", 420, 729], ["Vice City", 620, 510], ["Port Gellhorn", 330, 530], ["Grassrivers", 440, 620], ["Mount Kalaga", 500, 160]];window.ICONS={"Ammu-Nation": "icon-ammunation.png", "Ammu-Nation Hunting": "icon-ammunation-hunting.png", "Ammu-Nation Pawn": "icon-ammunation-pawn.png", "Ammu-Nation Premium": "icon-ammunation-premium.png", "Cafe and Takeout": "icon-cafeandtakeout.png", "Fast Food": "icon-fastfood.png", "Ferry": "icon-ferry.png", "Safehouse": "icon-safehouse.png", "Store": "icon-store.png", "Street Vendor": "icon-streetvendor.png"};window.MODE="main";window.ROOT="";</script>
+<script src="assets/leaflet.js"></script><script>
+var markers=window.MARKERS,KEY='gtavi-found-'+window.MODE;
+var found={};try{found=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+var params=new URLSearchParams(location.search);
+var activeCats=params.get('filters')?params.get('filters').split(',').filter(Boolean):null;
+var regionFilter=params.get('region')||'';
+var cats=[...new Set(markers.map(m=>m.cat))].sort();
+if(!activeCats)activeCats=cats.slice();
+var H=window.MODE==='state'?1368:1000,W=1000;
+var map=L.map('map',{crs:L.CRS.Simple,minZoom:-2,maxZoom:3,zoomSnap:.25,attributionControl:true});
+var bounds=[[0,0],[H,W]];L.imageOverlay('map-clean.png',bounds).addTo(map);map.fitBounds(bounds);map.setMaxBounds(bounds);
+map.attributionControl.setPrefix('Map by Warren Woodhouse');
+function ll(m){return window.MODE==='state'?[H-m.sy/1000*H,m.sx/10]:[1000-m.my,m.mx/10*10/10*10/10];}
+function latlng(m){return window.MODE==='state'?[H-(m.sy/10)/1000*H,m.sx/10]:[1000-m.my,m.mx];}
+var colours={Cities:'#ff2e88',Landmarks:'#7b2ff7',Airports:'#0077ff',Activities:'#ff8c00'};
+function iconFor(m){var f=window.ICONS[m.cat];var cls=found[m.id]?'found-pin':'';
+ if(f)return L.icon({iconUrl:window.ROOT+f,iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-16],className:cls});
+ return L.divIcon({className:'',html:'<div class="pin-dot '+cls+'" style="background:'+(colours[m.cat]||'#ff2e88')+'"><span>'+m.cat[0]+'</span></div>',iconSize:[30,30],iconAnchor:[15,28],popupAnchor:[0,-26]});}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function shareUrl(extra){var u=location.href.split('?')[0].split('#')[0];return u+'?'+extra}
+function popup(m){return '<h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+' · '+esc(m.region)+'</em></p><p>'+esc(m.guide)+'</p><label><input type="checkbox" data-found="'+m.id+'" '+(found[m.id]?'checked':'')+'> Found</label><p><a href="'+shareUrl('pin='+m.id)+'">Share this marker</a></p>'}
+var layer=L.layerGroup().addTo(map),objs={};
+function visible(m){return activeCats.includes(m.cat)&&(!regionFilter||m.region===regionFilter||m.title.toLowerCase().includes(regionFilter.toLowerCase()))}
+function render(){layer.clearLayers();objs={};markers.filter(visible).forEach(m=>{var mk=L.marker(latlng(m),{icon:iconFor(m),title:m.title}).bindPopup(popup(m));mk.addTo(layer);objs[m.id]=mk});
+ document.getElementById('progress').textContent=markers.filter(m=>found[m.id]).length+' of '+markers.length+' found'+(regionFilter?' · Region: '+regionFilter:'');
+ renderResults(document.getElementById('search').value.trim().toLowerCase());}
+window.REGIONS.forEach(r=>{var y=window.MODE==='state'?H-r[2]/1000*H:1000-r[2];
+ var mk=L.marker([y,r[1]],{icon:L.divIcon({className:'',html:'<div class="region-label">'+esc(r[0])+'</div>',iconSize:null}),keyboard:true,title:r[0]});
+ mk.on('click',()=>{regionFilter=(r[0]==='Leonida'?'':r[0]);map.flyTo([y,r[1]],Math.max(map.getZoom(),0));render()});mk.addTo(map);});
+var FilterControl=L.Control.extend({options:{position:'topright'},onAdd:function(){var d=L.DomUtil.create('div','leaflet-bar filter-control');
+ d.innerHTML='<button type="button">Filters</button><div class="filter-panel"><h3>Filters</h3>'+cats.map(c=>'<label><input type="checkbox" data-cat="'+esc(c)+'" '+(activeCats.includes(c)?'checked':'')+'> '+esc(c)+'</label>').join('')+'</div>';
+ L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);
+ d.querySelector('button').onclick=()=>d.classList.toggle('open');
+ d.querySelectorAll('[data-cat]').forEach(cb=>cb.onchange=()=>{activeCats=[...d.querySelectorAll('[data-cat]:checked')].map(x=>x.dataset.cat);render()});
+ return d;}});map.addControl(new FilterControl());
+var dl=document.getElementById('pin-names');markers.forEach(m=>{var o=document.createElement('option');o.value=m.title;dl.appendChild(o)});
+cats.concat([...new Set(markers.map(m=>m.region))]).forEach(v=>{var o=document.createElement('option');o.value=v;dl.appendChild(o)});
+function renderResults(q){var box=document.getElementById('results');if(!q){box.innerHTML='';return}
+ var hits=markers.filter(m=>(m.title+' '+m.cat+' '+m.region).toLowerCase().includes(q)).slice(0,20);
+ box.innerHTML=hits.length?hits.map(m=>'<div class="result-row '+(found[m.id]?'found':'')+'"><button class="jump" data-jump="'+m.id+'">'+esc(m.title)+' <small>'+esc(m.cat)+' · '+esc(m.region)+'</small></button><label><input type="checkbox" data-found="'+m.id+'" '+(found[m.id]?'checked':'')+'> Found</label></div>').join(''):'<p class="hint">No pins match.</p>';}
+document.getElementById('search').addEventListener('input',e=>renderResults(e.target.value.trim().toLowerCase()));
+document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.found!==undefined){found[e.target.dataset.found]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(found))}catch(err){}render();}});
+document.addEventListener('click',e=>{var id=e.target.dataset&&e.target.dataset.jump;if(id){var m=markers.find(x=>x.id==id);regionFilter='';if(!activeCats.includes(m.cat))activeCats.push(m.cat);render();map.flyTo(latlng(m),1);setTimeout(()=>objs[id]&&objs[id].openPopup(),450);}});
+function copy(t){navigator.clipboard&&navigator.clipboard.writeText(t);alert('Copied: '+t)}
+document.getElementById('share-filters').onclick=()=>copy(shareUrl('filters='+encodeURIComponent(activeCats.join(','))+(regionFilter?'&region='+encodeURIComponent(regionFilter):'')));
+document.getElementById('share-embed').onclick=()=>copy('<iframe src="'+shareUrl('filters='+encodeURIComponent(activeCats.join(','))+'&embed=1')+'" width="100%" height="700" style="border:0" loading="lazy" title="Grand Theft Auto VI Interactive Map"></iframe>');
+document.getElementById('clear-region').onclick=()=>{regionFilter='';map.fitBounds(bounds);render()};
+render();
+var pin=params.get('pin');if(pin){var m=markers.find(x=>x.id==pin);if(m){regionFilter='';if(!activeCats.includes(m.cat))activeCats.push(m.cat);render();map.setView(latlng(m),1);setTimeout(()=>objs[pin]&&objs[pin].openPopup(),300);}}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
