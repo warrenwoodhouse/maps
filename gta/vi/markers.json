@@ -1010,5 +1010,159 @@
   "mx": 347,
   "my": 886,
   "guide": "THEORISED end-of-road marker, unconfirmed."
+ },
+ {
+  "id": 93,
+  "title": "Interstate 97, East Coast",
+  "cat": "Roads",
+  "region": "Leonard County",
+  "sx": 7450,
+  "sy": 3600,
+  "mx": 721,
+  "my": 382,
+  "guide": "Route number visible on Visit Leonida state map. East coast north-south."
+ },
+ {
+  "id": 94,
+  "title": "U.S. Route 35, Ambrosia to Vice City",
+  "cat": "Roads",
+  "region": "Leonard County",
+  "sx": 5450,
+  "sy": 4550,
+  "mx": 549,
+  "my": 472,
+  "guide": "Route number visible on state map. Central north-south."
+ },
+ {
+  "id": 95,
+  "title": "Interstate 404, Port Gellhorn to Vice City",
+  "cat": "Roads",
+  "region": "Kelly County",
+  "sx": 4300,
+  "sy": 5200,
+  "mx": 450,
+  "my": 534,
+  "guide": "Route number visible on state map. West-east southern route."
+ },
+ {
+  "id": 96,
+  "title": "State Route 183, Capri to Kelly County",
+  "cat": "Roads",
+  "region": "Kelly County",
+  "sx": 3600,
+  "sy": 5000,
+  "mx": 390,
+  "my": 515,
+  "guide": "Route number visible on state map."
+ },
+ {
+  "id": 97,
+  "title": "State Route 82, Grassrivers North",
+  "cat": "Roads",
+  "region": "Mariana County",
+  "sx": 4050,
+  "sy": 6000,
+  "mx": 428,
+  "my": 610,
+  "guide": "Route number visible on state map."
+ },
+ {
+  "id": 98,
+  "title": "State Route 628, Grayson to Millport",
+  "cat": "Roads",
+  "region": "Lummox County",
+  "sx": 5400,
+  "sy": 2050,
+  "mx": 544,
+  "my": 235,
+  "guide": "Route number visible on state map. Northern route."
+ },
+ {
+  "id": 99,
+  "title": "State Route 297, Mount Kalaga South",
+  "cat": "Roads",
+  "region": "Lummox County",
+  "sx": 4700,
+  "sy": 2600,
+  "mx": 484,
+  "my": 287,
+  "guide": "Route number visible on state map."
+ },
+ {
+  "id": 100,
+  "title": "State Route 397, Vice City South",
+  "cat": "Roads",
+  "region": "Vice-Dale County",
+  "sx": 6900,
+  "sy": 5600,
+  "mx": 673,
+  "my": 572,
+  "guide": "Route number visible on state map."
+ },
+ {
+  "id": 101,
+  "title": "State Route 1A, Leonida Keys",
+  "cat": "Roads",
+  "region": "Mariana County",
+  "sx": 5600,
+  "sy": 8000,
+  "mx": 562,
+  "my": 800,
+  "guide": "Route number visible on state map. Keys causeway road."
+ },
+ {
+  "id": 102,
+  "title": "THEORISED Ocean Drive, Vice Beach",
+  "cat": "Roads",
+  "region": "Vice-Dale County",
+  "sx": 8450,
+  "sy": 4950,
+  "mx": 807,
+  "my": 510,
+  "guide": "THEORISED named road, unreleased, Vice Beach strip guess."
+ },
+ {
+  "id": 103,
+  "title": "THEORISED Leonida Turnpike",
+  "cat": "Roads",
+  "region": "Vice-Dale County",
+  "sx": 6200,
+  "sy": 5200,
+  "mx": 613,
+  "my": 534,
+  "guide": "THEORISED named road, unreleased."
+ },
+ {
+  "id": 104,
+  "title": "THEORISED Grassrivers Causeway",
+  "cat": "Roads",
+  "region": "Mariana County",
+  "sx": 5000,
+  "sy": 7000,
+  "mx": 510,
+  "my": 705,
+  "guide": "THEORISED named road, unreleased."
+ },
+ {
+  "id": 105,
+  "title": "THEORISED Kalaga Mountain Pass",
+  "cat": "Roads",
+  "region": "Lummox County",
+  "sx": 5000,
+  "sy": 2350,
+  "mx": 510,
+  "my": 263,
+  "guide": "THEORISED named road, unreleased."
+ },
+ {
+  "id": 106,
+  "title": "THEORISED Gellhorn Coastal Highway",
+  "cat": "Roads",
+  "region": "Kelly County",
+  "sx": 3200,
+  "sy": 4700,
+  "mx": 355,
+  "my": 486,
+  "guide": "THEORISED named road, unreleased."
  }
 ]
