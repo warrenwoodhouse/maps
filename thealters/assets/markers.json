@@ -1,0 +1,386 @@
+[
+ {
+  "id": 1,
+  "title": "Mobile Base",
+  "category": "Base",
+  "x": 800,
+  "y": 620,
+  "guide": "Home base. Command Centre, Workshop, Womb, Captain's Quarters. Build modules, research, sleep before radiation curfew."
+ },
+ {
+  "id": 2,
+  "title": "Escape Pod",
+  "category": "Prologue",
+  "x": 620,
+  "y": 760,
+  "guide": "Prologue landing site. Follow flares, find crew capsules, run for base when radiation storm hits."
+ },
+ {
+  "id": 3,
+  "title": "Shallow Metals Deposit",
+  "category": "Resources",
+  "x": 700,
+  "y": 700,
+  "guide": "First shallow metals outside base. Mine fully for Workshop metals. Trophy path: The Fundamentals."
+ },
+ {
+  "id": 4,
+  "title": "Organics Mining Field",
+  "category": "Resources",
+  "x": 520,
+  "y": 520,
+  "guide": "Blue smoke field. Scan with five pylons, place Mining Outpost on darkest red spot, connect pylons to base."
+ },
+ {
+  "id": 5,
+  "title": "Rapidium Shallow Deposit",
+  "category": "Rapidium",
+  "x": 980,
+  "y": 520,
+  "guide": "Glitchy distorted ground signals Rapidium. Drain shallow deposit, return sample to base, unlock Womb."
+ },
+ {
+  "id": 6,
+  "title": "Rapidium Deep Deposit Act 1",
+  "category": "Rapidium",
+  "x": 1120,
+  "y": 420,
+  "guide": "Deep Rapidium vein. Mining Outpost plus pylons. Needed for creating Alters plus Rapidium Arks."
+ },
+ {
+  "id": 7,
+  "title": "Enriched Metals Deposit",
+  "category": "Resources",
+  "x": 380,
+  "y": 380,
+  "guide": "Enriched Metals field west. Cargo pod sits between Metals plus Enriched Metals fields."
+ },
+ {
+  "id": 8,
+  "title": "Minerals Field",
+  "category": "Resources",
+  "x": 760,
+  "y": 300,
+  "guide": "Minerals field north. Tunnel north leads towards Damaged Qubit Chip 1."
+ },
+ {
+  "id": 9,
+  "title": "Cargo Pod: Calendar, Book, Movie",
+  "category": "Trophy Collectibles",
+  "x": 560,
+  "y": 820,
+  "guide": "Prologue pod. Calendar, Book, The History of the Universe movie. Gifts count towards Not Just An Object."
+ },
+ {
+  "id": 10,
+  "title": "Cargo Pod: Multitool",
+  "category": "Trophy Collectibles",
+  "x": 900,
+  "y": 800,
+  "guide": "Prologue pod. Multitool personal item gift."
+ },
+ {
+  "id": 11,
+  "title": "Cargo Pod: Trading Card, Rubber Duck",
+  "category": "Trophy Collectibles",
+  "x": 460,
+  "y": 460,
+  "guide": "Act 1. West of base between mining deposits. Secret Alien movie inside."
+ },
+ {
+  "id": 12,
+  "title": "Damaged Qubit Chip 1",
+  "category": "Trophy Collectibles",
+  "x": 800,
+  "y": 220,
+  "guide": "Act 1. Through tunnel north of Minerals field. Upgrades Quantum Computer, more Alters."
+ },
+ {
+  "id": 13,
+  "title": "Cargo Pod: Marked Cards, Watch",
+  "category": "Trophy Collectibles",
+  "x": 1020,
+  "y": 640,
+  "guide": "Act 1 pod. Personal item gifts."
+ },
+ {
+  "id": 14,
+  "title": "Cargo Pod: People Who Always Finish Your Sentences",
+  "category": "Trophy Collectibles",
+  "x": 940,
+  "y": 260,
+  "guide": "Act 1. North along eastern path from Mineral field, near lava river, anomaly corridor, short climb."
+ },
+ {
+  "id": 15,
+  "title": "Cargo Pod: Lava Lamp",
+  "category": "Trophy Collectibles",
+  "x": 1180,
+  "y": 700,
+  "guide": "Act 1 pod. Lava Lamp gift."
+ },
+ {
+  "id": 16,
+  "title": "Damaged Qubit Chip 2",
+  "category": "Trophy Collectibles",
+  "x": 300,
+  "y": 620,
+  "guide": "Act 2. White cargo box on small rise near Enriched Metals deposit."
+ },
+ {
+  "id": 17,
+  "title": "Cargo Pod: Soccer Ball, Body Swap",
+  "category": "Trophy Collectibles",
+  "x": 1240,
+  "y": 360,
+  "guide": "Act 2 higher level pod near crashed cargo pod. Upgraded Climbing Hook helps."
+ },
+ {
+  "id": 18,
+  "title": "Cargo Pod: University Hoodie, Lucky Keychain",
+  "category": "Trophy Collectibles",
+  "x": 660,
+  "y": 180,
+  "guide": "Act 2 pod. Future Ex-Girlfriend movie inside."
+ },
+ {
+  "id": 19,
+  "title": "Broken Qubit Chip 3",
+  "category": "Trophy Collectibles",
+  "x": 220,
+  "y": 300,
+  "guide": "Act 2. Northwest of Rapidium deposit, cave under bridge to forest. Anomalies dense, bring Luminator plus batteries. Full Quantum Computer."
+ },
+ {
+  "id": 20,
+  "title": "Cargo Pod: Class Photo, Night Sky Projector",
+  "category": "Trophy Collectibles",
+  "x": 340,
+  "y": 180,
+  "guide": "Act 2. Northwest tunnel from Metals deposit."
+ },
+ {
+  "id": 21,
+  "title": "Cargo Pod: Mind Wipe, TUR Vehicle",
+  "category": "Trophy Collectibles",
+  "x": 820,
+  "y": 940,
+  "guide": "Act 2. Ruined TUR vehicle, southern gorge. Mind Wipe movie inside."
+ },
+ {
+  "id": 22,
+  "title": "Cargo Pod: Scout Badge",
+  "category": "Trophy Collectibles",
+  "x": 1080,
+  "y": 180,
+  "guide": "Act 3. Cave from Rapidium towards Enriched Metals, ledge path south, pod at edge."
+ },
+ {
+  "id": 23,
+  "title": "Cargo Pod: Self-Made Mug",
+  "category": "Trophy Collectibles",
+  "x": 480,
+  "y": 900,
+  "guide": "Act 3. Dark canyon southwest of base."
+ },
+ {
+  "id": 24,
+  "title": "Cargo Pod: Aliens Have Finally Responded",
+  "category": "Trophy Collectibles",
+  "x": 1320,
+  "y": 560,
+  "guide": "Act 3. Rebels base containers. Movie collectible."
+ },
+ {
+  "id": 25,
+  "title": "Cargo Pod: Two Movies Cave",
+  "category": "Trophy Collectibles",
+  "x": 1040,
+  "y": 300,
+  "guide": "Act 3. North of Rapidium deposit, climb ledge, cave holds Ask Me Something Only I Would Know plus Secret Message From Earth."
+ },
+ {
+  "id": 26,
+  "title": "Cargo Pod: Bong",
+  "category": "Trophy Collectibles",
+  "x": 600,
+  "y": 1020,
+  "guide": "Act 3 pod. Personal item gift."
+ },
+ {
+  "id": 27,
+  "title": "Cargo Pod: Band T-Shirt",
+  "category": "Trophy Collectibles",
+  "x": 1360,
+  "y": 820,
+  "guide": "Act 3 pod. Band T-Shirt gift."
+ },
+ {
+  "id": 28,
+  "title": "Interal Vein Act 1",
+  "category": "Anomalies",
+  "x": 1160,
+  "y": 240,
+  "guide": "Glowing green Interal Vein. Planetary Samples for advanced research. Appears as sun closes in."
+ },
+ {
+  "id": 29,
+  "title": "Interal Vein Act 2",
+  "category": "Anomalies",
+  "x": 260,
+  "y": 760,
+  "guide": "Planetary Samples source. Purple question mark on in-game map."
+ },
+ {
+  "id": 30,
+  "title": "Pulsating Anomaly Field",
+  "category": "Anomalies",
+  "x": 880,
+  "y": 420,
+  "guide": "Anomaly field. Walk into anomalies deliberately with shield until counter reaches twenty for trophy progress."
+ },
+ {
+  "id": 31,
+  "title": "Prism Anomaly Zone Act 3",
+  "category": "Anomalies",
+  "x": 1220,
+  "y": 920,
+  "guide": "Act 3 prism anomalies dense. Clear with Luminator before exploring."
+ },
+ {
+  "id": 32,
+  "title": "Time Dilation Anomaly",
+  "category": "Anomalies",
+  "x": 720,
+  "y": 860,
+  "guide": "Time dilation anomaly. Sneak around edge, avoid losing hours."
+ },
+ {
+  "id": 33,
+  "title": "Lava River Crossing",
+  "category": "Areas",
+  "x": 980,
+  "y": 180,
+  "guide": "Lava river east. Climbing hook routes north."
+ },
+ {
+  "id": 34,
+  "title": "Forest Bridge",
+  "category": "Areas",
+  "x": 300,
+  "y": 420,
+  "guide": "Bridge towards forest part, cave beneath holds Broken Qubit Chip 3 route."
+ },
+ {
+  "id": 35,
+  "title": "Southern Gorge",
+  "category": "Areas",
+  "x": 760,
+  "y": 980,
+  "guide": "Southern gorge, TUR vehicle wreck, Mind Wipe pod."
+ },
+ {
+  "id": 36,
+  "title": "Rebels Base",
+  "category": "Areas",
+  "x": 1280,
+  "y": 620,
+  "guide": "Act 3 rebels base. Movie pod among containers. Reunited storyline area."
+ },
+ {
+  "id": 37,
+  "title": "Sheep Pen, Molly",
+  "category": "Trophies",
+  "x": 860,
+  "y": 560,
+  "guide": "Pet Molly sheep during Prologue for Baaa! missable. Sheep leaves base in Act 2."
+ },
+ {
+  "id": 38,
+  "title": "Rapidium Arks Site",
+  "category": "Trophies",
+  "x": 920,
+  "y": 700,
+  "guide": "Build all five Rapidium Arks before finale for Ark trophies."
+ },
+ {
+  "id": 39,
+  "title": "Act 2 Treatment Choice Save Point",
+  "category": "Trophies",
+  "x": 800,
+  "y": 580,
+  "guide": "Save manually on day of Act 2 treatment choice. Implants gives Corporate Plug, alternative gives Bold Science branch."
+ },
+ {
+  "id": 40,
+  "title": "Tabula Rasa Creation",
+  "category": "Trophies",
+  "x": 840,
+  "y": 600,
+  "guide": "Create Tabula Rasa Alter for Awareness. Crew planning matters, six slots from nine named plus Tabula Rasa."
+ },
+ {
+  "id": 41,
+  "title": "Demo: Captain's Pod",
+  "category": "Demo",
+  "x": 660,
+  "y": 700,
+  "guide": "2024/2025 demo. Prologue route, captain capsule found intact on climb from landing site."
+ },
+ {
+  "id": 42,
+  "title": "Demo: Crew Capsules Beach",
+  "category": "Demo",
+  "x": 560,
+  "y": 660,
+  "guide": "2024/2025 demo. Vista over beach capsules, no survivors, mobile base opposite."
+ },
+ {
+  "id": 43,
+  "title": "Demo: Radiation Run to Base",
+  "category": "Demo",
+  "x": 720,
+  "y": 680,
+  "guide": "2024/2025 demo. Radiation warning, sprint to shielded mobile base."
+ },
+ {
+  "id": 44,
+  "title": "Demo: Communications Room, Unknown Call",
+  "category": "Demo",
+  "x": 780,
+  "y": 600,
+  "guide": "2024/2025 demo. First base call, static contact listed Unknown."
+ },
+ {
+  "id": 45,
+  "title": "Demo: Shallow Organics Deposit",
+  "category": "Demo",
+  "x": 480,
+  "y": 580,
+  "guide": "2024/2025 demo. Blue smoke organics near base, early surveying plus pylons."
+ },
+ {
+  "id": 46,
+  "title": "Demo: Quantum Computer",
+  "category": "Demo",
+  "x": 820,
+  "y": 640,
+  "guide": "2024/2025 demo. Branching life tree, Technician Jan path chosen."
+ },
+ {
+  "id": 47,
+  "title": "Demo: Womb, Technician Jan",
+  "category": "Demo",
+  "x": 860,
+  "y": 660,
+  "guide": "2024/2025 demo. First Alter created, Technician Jan wakes."
+ },
+ {
+  "id": 48,
+  "title": "Demo: First Journey Departure",
+  "category": "Demo",
+  "x": 900,
+  "y": 620,
+  "guide": "2024/2025 demo ending beat. Base journey begins with Technician Jan aboard."
+ }
+]

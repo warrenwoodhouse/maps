@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last Variable DLC Map - The Alters Interactive Map - Warren Woodhouse</title><meta name="description" content="Leaflet interactive map for The Alters DLC Last Variable. Pink beacon pins for the Oasis, Rocky Valley, Misty Gorge, Far Hill, Waterfall, facilities, story points, trophies. Filters, search, found checkboxes, share links, offline support."><link rel="icon" href="../favicon.ico"><link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="../assets/leaflet.css"><style>
+body{margin:0;font-family:Georgia,serif;background:#000000;color:#ffffff}
+header.hero{text-align:center;padding:14px}header.hero img{display:block;margin:0 auto;max-width:min(560px,92vw)}header.hero img.hero-logo-main{max-width:min(560px,92vw)}header.hero img.hero-logo-dlc{max-width:min(520px,92vw);margin-top:10px}
+header.hero a{color:#ff0055}
+#layout{display:block}
+#mapwrap{position:relative;height:82vh;min-height:560px}
+#map{position:absolute;inset:0;background:#000000}
+.leaflet-container{background:#000000;font-family:Georgia,serif}
+.leaflet-control-attribution{background:rgba(13,31,44,.85)!important;color:#ffffff!important}
+.leaflet-control-attribution a{color:#ff0055!important}
+input[type=search]{width:100%;padding:10px;border-radius:8px;box-sizing:border-box}
+button{background:#ff0055;border:0;padding:9px 13px;border-radius:8px;font-weight:bold;cursor:pointer;margin:4px 4px 4px 0;font-family:Georgia,serif}
+.navlink{display:inline-block;background:#ff0055;color:#000000!important;padding:9px 13px;border-radius:8px;font-weight:bold;text-decoration:none;margin:4px}
+.card{background:#160a1e;border:1px solid #ff0055;border-radius:12px;padding:10px;margin:9px 0}
+.card h3{margin:2px 0;font-size:1rem}.card p{margin:5px 0;font-size:.9rem}
+.pinkbeacon{filter:drop-shadow(0 0 7px rgba(255,0,85,.95)) drop-shadow(0 3px 3px rgba(0,0,0,.55));opacity:1}
+.pinkbeacon.found{filter:grayscale(1) drop-shadow(0 2px 2px rgba(0,0,0,.4));opacity:.38}
+.card.found{opacity:.55;filter:grayscale(.7)}
+.card.found h3{text-decoration:line-through}
+.sharebox{margin-top:8px}.sharebox input{width:100%;box-sizing:border-box;padding:6px;font-size:.78rem}
+.pop h3{margin:2px 0}.pop label{display:block;margin-top:8px;cursor:pointer}
+#status{padding:8px 14px;color:#ff0055;text-align:center}
+.smallprint{font-size:.85rem;color:#e9d5ff}
+@media(max-width:760px){#mapwrap{height:72vh;min-height:480px}}
+.filter-control{background:#000000;color:#ffffff;padding:8px;border:1px solid #ff0055!important;border-radius:12px;max-width:min(300px,80vw);box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.filter-control .filter-toggle{width:100%;margin:0}
+.filter-control .filter-panel{padding-top:8px}
+.filter-control.collapsed .filter-panel{display:none}
+.filter-control h2{font-size:1rem;margin:8px 0 4px}
+.filter-control label{display:block;margin:7px 0;cursor:pointer}
+.filter-control a{color:#ff0055;font-weight:bold}
+.search-results{max-height:38vh;overflow:auto;margin-top:6px}
+.search-results .hint{font-size:.85rem;color:#e9d5ff;margin:6px 0}
+.result-row{display:flex;align-items:center;gap:6px;background:#160a1e;border:1px solid #ff0055;border-radius:10px;padding:6px;margin:6px 0}
+.result-row.found{opacity:.55;filter:grayscale(.7)}
+.result-row.found .jump-btn{text-decoration:line-through}
+.result-row .jump-btn{flex:1;text-align:left;margin:0}
+.result-row .jump-btn small{display:block;font-weight:normal}
+.result-row label{margin:0;white-space:nowrap;font-size:.85rem}
+</style></head><body>
+    <script src="https://warrenwoodhouse.github.io/games/plugins/header/plugin.js"></script>
+    <site-header data-brand="thealters"></site-header>
+<header class="hero"><img class="hero-logo" src="../logo.png" alt="The Alters Interactive Map"><img class="hero-logo-dlc" src="logo.png" alt="Last Variable"><p>Game map by <a href="https://warrenwoodhouse.github.io/">Warren Woodhouse</a>. ©2026 Warren Woodhouse.</p>
+<h1>Last Variable DLC Map</h1>
+<p>Original schematic plan for the DLC. Pink beacon pins mark areas, facilities, story points, trophies. Pins are approximate. Nudge pins in game. Tick found, progress saves on this device.</p>
+<p id="progress"></p><p><a href="https://warrenwoodhouse.github.io/maps/thealters/">Return to Main Game Map</a></p><button type="button" id="resetview">Reset view</button><a class="navlink" href="../">Main Map</a><a class="navlink" href="../collectibles/">Trophy Collectibles</a>
+<p class="smallprint">Offline support registers the service worker from the map folder above this page. Its scope covers this DLC page.</p></header>
+<p id="status">Loading Leaflet map…</p>
+<div id="layout"><div id="mapwrap"><div id="map" aria-label="Interactive Leaflet map for Last Variable DLC"></div></div></div>
+<script>window.TBWM_MARKERS=[{"id": 101, "title": "Oasis", "cat": "Areas", "x": 520, "y": 620, "guide": "Green heart of the DLC area. Water, plants, JanBot story beats gather here. Start searches from the pool edge."}, {"id": 102, "title": "Rocky Valley", "cat": "Areas", "x": 1150, "y": 430, "guide": "Boulder-strewn valley in the east. ENC Generator sits within the valley. Watch footing between rocks."}, {"id": 103, "title": "Misty Gorge", "cat": "Areas", "x": 360, "y": 300, "guide": "Mist-filled gorge in the north-west. Move slowly, keep bearings from the gorge rim."}, {"id": 104, "title": "Far Hill", "cat": "Areas", "x": 1330, "y": 240, "guide": "High ground in the north-east. Good landmark for judging bearings across Rocky Valley."}, {"id": 105, "title": "Waterfall", "cat": "Areas", "x": 650, "y": 880, "guide": "Falls south of the Oasis. Follow the water south from the pool to reach the plunge pool."}, {"id": 106, "title": "Metals Outpost (South)", "cat": "Facilities", "x": 900, "y": 985, "guide": "Southern metals outpost. Keep the supply line back towards the Field Laboratory in mind."}, {"id": 107, "title": "Field Laboratory", "cat": "Facilities", "x": 760, "y": 560, "guide": "Field laboratory east of the Oasis. Research hub for DLC samples, substances, story work."}, {"id": 108, "title": "Cryosleep Chamber", "cat": "Facilities", "x": 700, "y": 430, "guide": "Cryosleep chamber north of the Field Laboratory. Story point. Check the chamber before moving on."}, {"id": 109, "title": "ENC Generator (Rocky Valley)", "cat": "Facilities", "x": 1220, "y": 520, "guide": "ENC Generator inside Rocky Valley. Power point for valley work. Clear the route before hauling supplies in."}, {"id": 110, "title": "JanBot", "cat": "Story", "x": 580, "y": 700, "guide": "JanBot near the Oasis. Talk, help, keep checking back as the DLC story moves."}, {"id": 111, "title": "Old Scientist Grave", "cat": "Story", "x": 1420, "y": 760, "guide": "Grave of the old scientist in the east. Quiet story point. Read everything nearby."}, {"id": 112, "title": "Sample Analysis Module", "cat": "Facilities", "x": 820, "y": 500, "guide": "Sample Analysis Module beside the Field Laboratory. Bring DLC samples here for analysis."}, {"id": 113, "title": "Terraformer Site (North)", "cat": "Facilities", "x": 1050, "y": 220, "guide": "Northern terraformer site between Far Hill and Rocky Valley. One of the terraformer sites to restore."}, {"id": 114, "title": "Terraformer Site (Central)", "cat": "Facilities", "x": 980, "y": 660, "guide": "Central terraformer site east of the Field Laboratory. One of the terraformer sites to restore."}, {"id": 115, "title": "Terraformer Site (South)", "cat": "Facilities", "x": 420, "y": 985, "guide": "Southern terraformer site beyond the Waterfall. One of the terraformer sites to restore."}, {"id": 116, "title": "Trophy: Space Gardener", "cat": "Trophies", "x": 470, "y": 560, "guide": "DLC trophy point at the Oasis planting ground. Tend the DLC plants here. Check the trophy description in game for the exact target."}, {"id": 117, "title": "Trophy: Mastering Rapidium", "cat": "Trophies", "x": 1080, "y": 760, "guide": "DLC trophy point for Rapidium work in the east. Keep Rapidium tasks ticking over. Check the trophy description in game for the exact target."}, {"id": 118, "title": "Trophy: Mix and Match", "cat": "Trophies", "x": 760, "y": 700, "guide": "DLC trophy point near the Field Laboratory mixing work. Try substance combinations here. Check the trophy description in game for the exact target."}, {"id": 119, "title": "Trophy: Substance Genius", "cat": "Trophies", "x": 880, "y": 440, "guide": "DLC trophy point for substance work near the Sample Analysis Module. Analyse samples thoroughly. Check the trophy description in game for the exact target."}, {"id": 120, "title": "Trophy: Wait, You Can Do That?", "cat": "Trophies", "x": 640, "y": 780, "guide": "DLC trophy point on the Waterfall route. Try the unusual interaction when the story offers it. Check the trophy description in game for the exact target."}, {"id": 121, "title": "Trophy: Caring After All", "cat": "Trophies", "x": 620, "y": 640, "guide": "DLC trophy point beside JanBot at the Oasis. Look after JanBot when choices appear. Check the trophy description in game for the exact target."}, {"id": 122, "title": "Trophy: The Reason I Stayed", "cat": "Trophies", "x": 1360, "y": 860, "guide": "DLC trophy point on the eastern story route past the grave. Follow the closing story beats. Check the trophy description in game for the exact target."}, {"id": 123, "title": "Easter Egg: Dr Janhattan, Watchmen", "cat": "Easter Eggs", "x": 760, "y": 620, "guide": "CONFIRMED DLC reference. Optional task Dr Janhattan: Alter vanishes in anomaly, translucent sightings around base, Rematerializer by Quantum Computer. Nod to Doctor Manhattan from Watchmen."}];</script><script src="../assets/leaflet.js"></script><script>
+var W=1600,H=1200,markers=window.TBWM_MARKERS||[],active={},map=null,layer=null,pinIcon=null,pinIconFound=null,markerObjs={};
+var store={get:function(){try{return JSON.parse(localStorage.getItem('thealters-dlc-found')||'{}');}catch(e){return {};}},set:function(v){try{localStorage.setItem('thealters-dlc-found',JSON.stringify(v));}catch(e){}}};
+var found=store.get();
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function progress(){var n=markers.filter(function(m){return found[m.id];}).length;document.getElementById('progress').textContent=n+' of '+markers.length+' found';}
+function save(){store.set(found);progress();}
+function cats(){var c=[];markers.forEach(function(m){if(c.indexOf(m.cat)<0)c.push(m.cat);});return c;}
+function queryText(){var qEl=document.getElementById('q');return qEl?qEl.value.trim().toLowerCase():'';}
+function visible(m){var q=queryText();return active[m.cat]&&(!q||(m.title+' '+m.cat+' '+m.guide).toLowerCase().indexOf(q)>=0);}
+function shareUrl(m){return location.href.split('#')[0].split('?')[0]+'?pin='+m.id;}
+function embedCode(m){return '<iframe src="'+shareUrl(m)+'" width="100%" height="600" style="border:0" loading="lazy" title="The Alters DLC map: '+m.title.replace(/"/g,'')+'"></iframe>';}
+function copyText(txt,btn){function done(){if(btn){var old=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=old;},1600);}}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fallback();});}else fallback();
+ function fallback(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){window.prompt('Copy this:',txt);}document.body.removeChild(t);}}
+function shareHtml(m){return '<div class="sharebox"><input type="text" readonly value="'+esc(shareUrl(m))+'" aria-label="Share link for '+esc(m.title)+'">'
+ +'<button type="button" data-share="'+m.id+'">Copy share link</button>'
+ +'<button type="button" data-embed="'+m.id+'">Copy embed code</button></div>';}
+function byId(id){for(var i=0;i<markers.length;i++)if(String(markers[i].id)===String(id))return markers[i];return null;}
+function pinFor(m,isFound){var slug=String(m.cat).toLowerCase().replace(/[^a-z0-9]+/g,'-');return L.icon({iconUrl:'../assets/pins/icon-'+slug+'.png',iconSize:[34,45],iconAnchor:[17,45],popupAnchor:[0,-42],className:'pinkbeacon'+(isFound?' found':'')});}
+function applyFound(id){
+ var isFound=!!found[id];
+ var mk=markerObjs[id];
+ if(mk){
+  var mm=byId(id);if(mm)mk.setIcon(pinFor(mm,isFound));
+  mk.setOpacity(isFound?0.45:1);
+  var el=mk.getElement?mk.getElement():null;
+  if(el){
+   el.classList.add('pinkbeacon');
+   el.classList.toggle('found',isFound);
+   el.style.opacity=isFound?'0.45':'1';
+   el.style.filter=isFound?'grayscale(1) drop-shadow(0 2px 2px rgba(0,0,0,.4))':'drop-shadow(0 0 7px rgba(255,0,85,.95)) drop-shadow(0 3px 3px rgba(0,0,0,.55))';
+  }
+ }
+ document.querySelectorAll('[data-card="'+id+'"]').forEach(function(c){
+  c.classList.toggle('found',isFound);
+  c.style.opacity=isFound?'0.55':'1';
+  c.style.filter=isFound?'grayscale(.7)':'none';
+ });
+ document.querySelectorAll('input[data-found="'+id+'"]').forEach(function(c){c.checked=isFound;});
+}
+function popupHtml(m){return '<div class="pop"><h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+'</em></p><p>'+esc(m.guide)+'</p><label><input type="checkbox" data-found="'+m.id+'"'+(found[m.id]?' checked':'')+'> Found</label>'+shareHtml(m)+'</div>';}
+function updateResults(){
+ var box=document.getElementById('results');
+ if(!box)return;
+ var q=queryText();
+ if(!q){box.innerHTML='<p class="hint">Type to search. Matching pins list here with jump buttons.</p>';return;}
+ var matches=markers.filter(visible);
+ if(!matches.length){box.innerHTML='<p class="hint">No pins match. Check spelling. Check filters above.</p>';return;}
+ box.innerHTML=matches.map(function(m){
+  return '<div class="result-row'+(found[m.id]?' found':'')+'" data-card="'+m.id+'">'
+   +'<button type="button" class="jump-btn" data-jump="'+m.id+'">'+esc(m.title)+'<small>'+esc(m.cat)+' · Jump to pin</small></button>'
+   +'<label><input type="checkbox" data-found="'+m.id+'"'+(found[m.id]?' checked':'')+'> Found</label></div>';
+ }).join('');
+}
+function render(){
+  if(layer)layer.clearLayers();
+  markerObjs={};
+  markers.forEach(function(m){
+    if(!visible(m))return;
+    var latlng=[H-m.y,m.x];
+    if(layer){var mk=L.marker(latlng,{icon:pinFor(m,found[m.id]),title:m.title,opacity:found[m.id]?0.45:1}).bindPopup(popupHtml(m));mk.addTo(layer);markerObjs[m.id]=mk;}
+  });
+  progress();
+  updateResults();
+}
+function addFilterControl(){
+  var FilterControl=L.Control.extend({options:{position:'topright'},onAdd:function(){
+    var div=L.DomUtil.create('div','leaflet-bar filter-control');
+    var startCollapsed=window.innerWidth<760;
+    if(startCollapsed)div.classList.add('collapsed');
+    div.innerHTML='<button type="button" class="filter-toggle" aria-expanded="'+(!startCollapsed)+'">Filters</button>'
+      +'<div class="filter-panel"><h2>Filters</h2><div id="filters"></div>'
+      +'<h2>Search</h2><input type="search" id="q" placeholder="Search DLC markers" aria-label="Search DLC markers">'
+      +'<div id="results" class="search-results" aria-live="polite"></div>'
+      +'<p><a href="../">Main map</a> · <a href="../collectibles/">Trophy Collectibles list</a></p></div>';
+    var f=div.querySelector('#filters');
+    cats().forEach(function(c){
+      var n=markers.filter(function(m){return m.cat===c;}).length;
+      var l=document.createElement('label');
+      l.innerHTML='<input type="checkbox" checked data-cat="'+esc(c)+'"> '+esc(c)+' ('+n+')';
+      f.appendChild(l);
+    });
+    f.addEventListener('change',function(e){if(e.target.dataset.cat!==undefined){active[e.target.dataset.cat]=e.target.checked;render();}});
+    div.querySelector('#q').addEventListener('input',function(){render();});
+    var toggle=div.querySelector('.filter-toggle');
+    toggle.addEventListener('click',function(){
+      var collapsed=div.classList.toggle('collapsed');
+      toggle.setAttribute('aria-expanded',String(!collapsed));
+    });
+    L.DomEvent.disableClickPropagation(div);
+    L.DomEvent.disableScrollPropagation(div);
+    return div;
+  }});
+  map.addControl(new FilterControl());
+}
+function jumpTo(id){
+  if(map&&markerObjs[id]){
+    map.setView(markerObjs[id].getLatLng(),Math.max(map.getZoom(),1));
+    markerObjs[id].openPopup();
+    document.getElementById('mapwrap').scrollIntoView({behavior:'smooth'});
+  }
+}
+function init(){
+  cats().forEach(function(c){active[c]=true;});
+  document.body.addEventListener('change',function(e){
+    if(e.target.dataset&&e.target.dataset.found!==undefined){found[e.target.dataset.found]=e.target.checked;save();applyFound(e.target.dataset.found);}
+  });
+  document.body.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('[data-share],[data-embed],[data-jump]'):null;
+    if(!btn)return;
+    var ds=btn.dataset||{};
+    if(ds.share!==undefined){var sm=byId(ds.share);if(sm)copyText(shareUrl(sm),btn);return;}
+    if(ds.embed!==undefined){var em=byId(ds.embed);if(em)copyText(embedCode(em),btn);return;}
+    if(ds.jump!==undefined)jumpTo(ds.jump);
+  });
+  document.getElementById('resetview').addEventListener('click',function(){if(map)map.fitBounds([[0,0],[H,W]]);});
+  if(typeof L==='undefined'){document.getElementById('status').textContent='Map library failed to load. Search list still works once the library returns.';return;}
+  var bounds=[[0,0],[H,W]];
+  map=L.map('map',{crs:L.CRS.Simple,minZoom:-2,maxZoom:3,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:90,attributionControl:true,zoomControl:true,maxBounds:[[-200,-200],[H+200,W+200]],maxBoundsViscosity:0.8});
+  L.imageOverlay('../assets/dlc-plan.png',bounds,{attribution:'Original schematic DLC plan by Warren Woodhouse'}).addTo(map);
+  pinIcon=null;pinIconFound=null;
+  layer=L.layerGroup().addTo(map);
+  addFilterControl();
+  map.fitBounds(bounds);
+  L.control.scale({imperial:false}).addTo(map);
+  setTimeout(function(){map.invalidateSize();map.fitBounds(bounds);},150);
+  document.getElementById('status').textContent='Leaflet map loaded. Zoom with buttons, wheel, pinch. Drag to pan.';
+  render();
+  var pinParam=new URLSearchParams(location.search).get('pin');
+  if(pinParam!==null&&markerObjs[pinParam]){
+    setTimeout(function(){jumpTo(pinParam);},250);
+  }
+}
+document.addEventListener('DOMContentLoaded',init);
+/* Offline: the worker script lives in the map root folder, so its default scope is that folder. That scope covers lastvariable/ below it. */
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('../serviceworker.js').catch(function(){});}
+</script></body></html>

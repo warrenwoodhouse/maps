@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Alters Interactive Map - Warren Woodhouse</title><meta name="description" content="Leaflet interactive map of the alien planet with trophy guides, pink beacon pins, filters, found checkboxes, offline support."><link rel="icon" href="favicon.ico"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="assets/leaflet.css"><style>
+body{margin:0;font-family:Georgia,serif;background:#000000;color:#ffffff}
+header.hero{text-align:center;padding:14px}header.hero img{max-width:min(560px,92vw)}
+header.hero a{color:#ff0055}
+#layout{display:block}
+#mapwrap{position:relative;height:82vh;min-height:560px}
+#map{position:absolute;inset:0;background:#000000}
+.leaflet-container{background:#000000;font-family:Georgia,serif}
+.leaflet-control-attribution{background:rgba(13,31,44,.85)!important;color:#ffffff!important}
+.leaflet-control-attribution a{color:#ff0055!important}
+input[type=search]{width:100%;padding:10px;border-radius:8px;box-sizing:border-box}
+button{background:#ff0055;border:0;padding:9px 13px;border-radius:8px;font-weight:bold;cursor:pointer;margin:4px 4px 4px 0}
+.card{background:#160a1e;border:1px solid #ff0055;border-radius:12px;padding:10px;margin:9px 0}
+.card h3{margin:2px 0;font-size:1rem}.card p{margin:5px 0;font-size:.9rem}
+.pinkbeacon{filter:drop-shadow(0 0 7px rgba(255,0,85,.95)) drop-shadow(0 3px 3px rgba(0,0,0,.55));opacity:1}
+.pinkbeacon.found{filter:grayscale(1) drop-shadow(0 2px 2px rgba(0,0,0,.4));opacity:.38}
+.card.found{opacity:.55;filter:grayscale(.7)}
+.card.found h3{text-decoration:line-through}
+.sharebox{margin-top:8px}.sharebox input{width:100%;box-sizing:border-box;padding:6px;font-size:.78rem}
+.copied{color:#701a75;font-weight:bold;font-size:.82rem}
+.pop h3{margin:2px 0}.pop label{display:block;margin-top:8px;cursor:pointer}
+#status{padding:8px 14px;color:#ff0055;text-align:center}
+@media(max-width:760px){#mapwrap{height:72vh;min-height:480px}}
+.filter-control{background:#000000;color:#ffffff;padding:8px;border:1px solid #ff0055!important;border-radius:12px;max-width:min(300px,80vw);box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.filter-control .filter-toggle{width:100%;margin:0}
+.filter-control .filter-panel{padding-top:8px}
+.filter-control.collapsed .filter-panel{display:none}
+.filter-control h2{font-size:1rem;margin:8px 0 4px}
+.filter-control label{display:block;margin:7px 0;cursor:pointer}
+.filter-control a{color:#ff0055;font-weight:bold}
+.navlink{display:inline-block;background:#ff0055;color:#000000!important;padding:9px 13px;border-radius:8px;font-weight:bold;text-decoration:none;margin:4px}
+.search-results{max-height:38vh;overflow:auto;margin-top:6px}
+.search-results .hint{font-size:.85rem;color:#e9d5ff;margin:6px 0}
+.result-row{display:flex;align-items:center;gap:6px;background:#160a1e;border:1px solid #ff0055;border-radius:10px;padding:6px;margin:6px 0}
+.result-row.found{opacity:.55;filter:grayscale(.7)}
+.result-row.found .jump-btn{text-decoration:line-through}
+.result-row .jump-btn{flex:1;text-align:left;margin:0}
+.result-row .jump-btn small{display:block;font-weight:normal}
+.result-row label{margin:0;white-space:nowrap;font-size:.85rem}
+</style></head><body>
+    <script src="https://warrenwoodhouse.github.io/games/plugins/header/plugin.js"></script>
+    <site-header data-brand="thealters"></site-header>
+<header class="hero"><img src="logo.png" alt="The Alters Interactive Map"><p>Game map by <a href="https://warrenwoodhouse.github.io/">Warren Woodhouse</a>. ©2026 Warren Woodhouse.</p><p id="progress"></p><p><a href="https://warrenwoodhouse.github.io/maps/thealters/lastvariable">Last Variable DLC Map</a></p><button type="button" id="resetview">Reset view</button><a class="navlink" href="collectibles/">Trophy Collectibles</a><a href="https://warrenwoodhouse.github.io/maps/thealters/lastvariable">Last Variable DLC Map</a></header>
+<p id="status">Loading Leaflet map…</p>
+<div id="layout"><div id="mapwrap"><div id="map" aria-label="Interactive Leaflet map"></div></div></div>
+<script>window.TBWM_MARKERS=[{"id": 1, "title": "Mobile Base", "cat": "Base", "x": 800, "y": 620, "guide": "Home base. Command Centre, Workshop, Womb, Captain's Quarters. Build modules, research, sleep before radiation curfew."}, {"id": 2, "title": "Escape Pod", "cat": "Prologue", "x": 620, "y": 760, "guide": "Prologue landing site. Follow flares, find crew capsules, run for base when radiation storm hits."}, {"id": 3, "title": "Shallow Metals Deposit", "cat": "Resources", "x": 700, "y": 700, "guide": "First shallow metals outside base. Mine fully for Workshop metals. Trophy path: The Fundamentals."}, {"id": 4, "title": "Organics Mining Field", "cat": "Resources", "x": 520, "y": 520, "guide": "Blue smoke field. Scan with five pylons, place Mining Outpost on darkest red spot, connect pylons to base."}, {"id": 5, "title": "Rapidium Shallow Deposit", "cat": "Rapidium", "x": 980, "y": 520, "guide": "Glitchy distorted ground signals Rapidium. Drain shallow deposit, return sample to base, unlock Womb."}, {"id": 6, "title": "Rapidium Deep Deposit Act 1", "cat": "Rapidium", "x": 1120, "y": 420, "guide": "Deep Rapidium vein. Mining Outpost plus pylons. Needed for creating Alters plus Rapidium Arks."}, {"id": 7, "title": "Enriched Metals Deposit", "cat": "Resources", "x": 380, "y": 380, "guide": "Enriched Metals field west. Cargo pod sits between Metals plus Enriched Metals fields."}, {"id": 8, "title": "Minerals Field", "cat": "Resources", "x": 760, "y": 300, "guide": "Minerals field north. Tunnel north leads towards Damaged Qubit Chip 1."}, {"id": 9, "title": "Cargo Pod: Calendar, Book, Movie", "cat": "Trophy Collectibles", "x": 560, "y": 820, "guide": "Prologue pod. Calendar, Book, The History of the Universe movie. Gifts count towards Not Just An Object."}, {"id": 10, "title": "Cargo Pod: Multitool", "cat": "Trophy Collectibles", "x": 900, "y": 800, "guide": "Prologue pod. Multitool personal item gift."}, {"id": 11, "title": "Cargo Pod: Trading Card, Rubber Duck", "cat": "Trophy Collectibles", "x": 460, "y": 460, "guide": "Act 1. West of base between mining deposits. Secret Alien movie inside."}, {"id": 12, "title": "Damaged Qubit Chip 1", "cat": "Trophy Collectibles", "x": 800, "y": 220, "guide": "Act 1. Through tunnel north of Minerals field. Upgrades Quantum Computer, more Alters."}, {"id": 13, "title": "Cargo Pod: Marked Cards, Watch", "cat": "Trophy Collectibles", "x": 1020, "y": 640, "guide": "Act 1 pod. Personal item gifts."}, {"id": 14, "title": "Cargo Pod: People Who Always Finish Your Sentences", "cat": "Trophy Collectibles", "x": 940, "y": 260, "guide": "Act 1. North along eastern path from Mineral field, near lava river, anomaly corridor, short climb."}, {"id": 15, "title": "Cargo Pod: Lava Lamp", "cat": "Trophy Collectibles", "x": 1180, "y": 700, "guide": "Act 1 pod. Lava Lamp gift."}, {"id": 16, "title": "Damaged Qubit Chip 2", "cat": "Trophy Collectibles", "x": 300, "y": 620, "guide": "Act 2. White cargo box on small rise near Enriched Metals deposit."}, {"id": 17, "title": "Cargo Pod: Soccer Ball, Body Swap", "cat": "Trophy Collectibles", "x": 1240, "y": 360, "guide": "Act 2 higher level pod near crashed cargo pod. Upgraded Climbing Hook helps."}, {"id": 18, "title": "Cargo Pod: University Hoodie, Lucky Keychain", "cat": "Trophy Collectibles", "x": 660, "y": 180, "guide": "Act 2 pod. Future Ex-Girlfriend movie inside."}, {"id": 19, "title": "Broken Qubit Chip 3", "cat": "Trophy Collectibles", "x": 220, "y": 300, "guide": "Act 2. Northwest of Rapidium deposit, cave under bridge to forest. Anomalies dense, bring Luminator plus batteries. Full Quantum Computer."}, {"id": 20, "title": "Cargo Pod: Class Photo, Night Sky Projector", "cat": "Trophy Collectibles", "x": 340, "y": 180, "guide": "Act 2. Northwest tunnel from Metals deposit."}, {"id": 21, "title": "Cargo Pod: Mind Wipe, TUR Vehicle", "cat": "Trophy Collectibles", "x": 820, "y": 940, "guide": "Act 2. Ruined TUR vehicle, southern gorge. Mind Wipe movie inside."}, {"id": 22, "title": "Cargo Pod: Scout Badge", "cat": "Trophy Collectibles", "x": 1080, "y": 180, "guide": "Act 3. Cave from Rapidium towards Enriched Metals, ledge path south, pod at edge."}, {"id": 23, "title": "Cargo Pod: Self-Made Mug", "cat": "Trophy Collectibles", "x": 480, "y": 900, "guide": "Act 3. Dark canyon southwest of base."}, {"id": 24, "title": "Cargo Pod: Aliens Have Finally Responded", "cat": "Trophy Collectibles", "x": 1320, "y": 560, "guide": "Act 3. Rebels base containers. Movie collectible."}, {"id": 25, "title": "Cargo Pod: Two Movies Cave", "cat": "Trophy Collectibles", "x": 1040, "y": 300, "guide": "Act 3. North of Rapidium deposit, climb ledge, cave holds Ask Me Something Only I Would Know plus Secret Message From Earth."}, {"id": 26, "title": "Cargo Pod: Bong", "cat": "Trophy Collectibles", "x": 600, "y": 1020, "guide": "Act 3 pod. Personal item gift."}, {"id": 27, "title": "Cargo Pod: Band T-Shirt", "cat": "Trophy Collectibles", "x": 1360, "y": 820, "guide": "Act 3 pod. Band T-Shirt gift."}, {"id": 28, "title": "Interal Vein Act 1", "cat": "Anomalies", "x": 1160, "y": 240, "guide": "Glowing green Interal Vein. Planetary Samples for advanced research. Appears as sun closes in."}, {"id": 29, "title": "Interal Vein Act 2", "cat": "Anomalies", "x": 260, "y": 760, "guide": "Planetary Samples source. Purple question mark on in-game map."}, {"id": 30, "title": "Pulsating Anomaly Field", "cat": "Anomalies", "x": 880, "y": 420, "guide": "Anomaly field. Walk into anomalies deliberately with shield until counter reaches twenty for trophy progress."}, {"id": 31, "title": "Prism Anomaly Zone Act 3", "cat": "Anomalies", "x": 1220, "y": 920, "guide": "Act 3 prism anomalies dense. Clear with Luminator before exploring."}, {"id": 32, "title": "Time Dilation Anomaly", "cat": "Anomalies", "x": 720, "y": 860, "guide": "Time dilation anomaly. Sneak around edge, avoid losing hours."}, {"id": 33, "title": "Lava River Crossing", "cat": "Areas", "x": 980, "y": 180, "guide": "Lava river east. Climbing hook routes north."}, {"id": 34, "title": "Forest Bridge", "cat": "Areas", "x": 300, "y": 420, "guide": "Bridge towards forest part, cave beneath holds Broken Qubit Chip 3 route."}, {"id": 35, "title": "Southern Gorge", "cat": "Areas", "x": 760, "y": 980, "guide": "Southern gorge, TUR vehicle wreck, Mind Wipe pod."}, {"id": 36, "title": "Rebels Base", "cat": "Areas", "x": 1280, "y": 620, "guide": "Act 3 rebels base. Movie pod among containers. Reunited storyline area."}, {"id": 37, "title": "Sheep Pen, Molly", "cat": "Trophies", "x": 860, "y": 560, "guide": "Pet Molly sheep during Prologue for Baaa! missable. Sheep leaves base in Act 2."}, {"id": 38, "title": "Rapidium Arks Site", "cat": "Trophies", "x": 920, "y": 700, "guide": "Build all five Rapidium Arks before finale for Ark trophies."}, {"id": 39, "title": "Act 2 Treatment Choice Save Point", "cat": "Trophies", "x": 800, "y": 580, "guide": "Save manually on day of Act 2 treatment choice. Implants gives Corporate Plug, alternative gives Bold Science branch."}, {"id": 40, "title": "Tabula Rasa Creation", "cat": "Trophies", "x": 840, "y": 600, "guide": "Create Tabula Rasa Alter for Awareness. Crew planning matters, six slots from nine named plus Tabula Rasa."}, {"id": 41, "title": "Demo: Captain's Pod", "cat": "Demo", "x": 660, "y": 700, "guide": "2024/2025 demo. Prologue route, captain capsule found intact on climb from landing site."}, {"id": 42, "title": "Demo: Crew Capsules Beach", "cat": "Demo", "x": 560, "y": 660, "guide": "2024/2025 demo. Vista over beach capsules, no survivors, mobile base opposite."}, {"id": 43, "title": "Demo: Radiation Run to Base", "cat": "Demo", "x": 720, "y": 680, "guide": "2024/2025 demo. Radiation warning, sprint to shielded mobile base."}, {"id": 44, "title": "Demo: Communications Room, Unknown Call", "cat": "Demo", "x": 780, "y": 600, "guide": "2024/2025 demo. First base call, static contact listed Unknown."}, {"id": 45, "title": "Demo: Shallow Organics Deposit", "cat": "Demo", "x": 480, "y": 580, "guide": "2024/2025 demo. Blue smoke organics near base, early surveying plus pylons."}, {"id": 46, "title": "Demo: Quantum Computer", "cat": "Demo", "x": 820, "y": 640, "guide": "2024/2025 demo. Branching life tree, Technician Jan path chosen."}, {"id": 47, "title": "Demo: Womb, Technician Jan", "cat": "Demo", "x": 860, "y": 660, "guide": "2024/2025 demo. First Alter created, Technician Jan wakes."}, {"id": 48, "title": "Demo: First Journey Departure", "cat": "Demo", "x": 900, "y": 620, "guide": "2024/2025 demo ending beat. Base journey begins with Technician Jan aboard."}, {"id": 49, "title": "Easter Egg: Secret Message from Earth", "cat": "Easter Eggs", "x": 1060, "y": 320, "guide": "CONFIRMED. Act 3 cave north of Rapidium, with Ask Me Something Only I Would Know. Watch in Social Room: hidden 11 bit studios office film, not approved by AllyCorp."}, {"id": 50, "title": "Easter Egg: Chris and Jack Movie Nights", "cat": "Easter Eggs", "x": 820, "y": 540, "guide": "CONFIRMED. Social Room movie nights. Nine collectible films are live-action Chris and Jack sci-fi comedy sketches: Secret Alien, Body Swap, Mind Wipe, Future Ex-Girlfriend, Aliens Have Finally Responded, more."}, {"id": 51, "title": "Easter Egg: Molly, Project Dolly", "cat": "Easter Eggs", "x": 880, "y": 580, "guide": "CONFIRMED reference. Molly cloned sheep plus Project Dolly name nod to Dolly, first mammal cloned from adult somatic cell in 1996."}, {"id": 52, "title": "Easter Egg: Frostpunk in Social Room", "cat": "Easter Eggs", "x": 780, "y": 500, "guide": "CONFIRMED, reported in guides. Frostpunk Easter egg inside Social Room, nod to 11 bit studios earlier survival game. Build Social Room, look around walls."}, {"id": 53, "title": "Film Reference: Moon, Mickey 17, Multiplicity", "cat": "Easter Eggs", "x": 800, "y": 660, "guide": "THEORISED comparison, not confirmed Easter egg. Reviewers compare clone crew, shady corporation premise with Moon (2009), Mickey 17, Multiplicity. Developer interviews suggest no specific antecedent intended."}, {"id": 54, "title": "Media Reference: Happy Sisyphus, Take It Easy Dude", "cat": "Easter Eggs", "x": 840, "y": 700, "guide": "THEORISED naming nods. Trophy names echo Camus Sisyphus myth plus Big Lebowski Dude. Complete Doctor storyline, Shrink storyline. Intent unconfirmed."}];</script><script src="assets/leaflet.js"></script><script>
+var W=1600,H=1200,markers=window.TBWM_MARKERS||[],active={},map=null,layer=null,pinIcon=null,pinIconFound=null,markerObjs={};
+var store={get:function(){try{return JSON.parse(localStorage.getItem('thealters-found')||'{}');}catch(e){return {};}},set:function(v){try{localStorage.setItem('thealters-found',JSON.stringify(v));}catch(e){}}};
+var found=store.get();
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function progress(){var n=markers.filter(function(m){return found[m.id];}).length;document.getElementById('progress').textContent=n+' of '+markers.length+' found';}
+function save(){store.set(found);progress();}
+function cats(){var c=[];markers.forEach(function(m){if(c.indexOf(m.cat)<0)c.push(m.cat);});return c;}
+function queryText(){var qEl=document.getElementById('q');return qEl?qEl.value.trim().toLowerCase():'';}
+function visible(m){var q=queryText();return active[m.cat]&&(!q||(m.title+' '+m.cat+' '+m.guide).toLowerCase().indexOf(q)>=0);}
+function updateResults(){
+ var box=document.getElementById('results');
+ if(!box)return;
+ var q=queryText();
+ if(!q){box.innerHTML='<p class="hint">Type to search. Matching pins list here with jump buttons.</p>';return;}
+ var matches=markers.filter(visible);
+ if(!matches.length){box.innerHTML='<p class="hint">No pins match. Check spelling. Check filters above.</p>';return;}
+ box.innerHTML=matches.map(function(m){
+  return '<div class="result-row'+(found[m.id]?' found':'')+'" data-card="'+m.id+'">'
+   +'<button type="button" class="jump-btn" data-jump="'+m.id+'">'+esc(m.title)+'<small>'+esc(m.cat)+' · Jump to pin</small></button>'
+   +'<label><input type="checkbox" data-found="'+m.id+'"'+(found[m.id]?' checked':'')+'> Found</label></div>';
+ }).join('');
+}
+
+function shareUrl(m){return location.href.split('#')[0].split('?')[0]+'?pin='+m.id;}
+function embedCode(m){return '<iframe src="'+shareUrl(m)+'" width="100%" height="600" style="border:0" loading="lazy" title="The Alters map: '+m.title.replace(/"/g,'')+'"></iframe>';}
+function copyText(txt,btn){function done(){if(btn){var old=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=old;},1600);}}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fallback();});}else fallback();
+ function fallback(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){window.prompt('Copy this:',txt);}document.body.removeChild(t);}}
+function shareHtml(m){return '<div class="sharebox"><input type="text" readonly value="'+esc(shareUrl(m))+'" aria-label="Share link for '+esc(m.title)+'">'
+ +'<button type="button" data-share="'+m.id+'">Copy share link</button>'
+ +'<button type="button" data-embed="'+m.id+'">Copy embed code</button></div>';}
+function byId(id){for(var i=0;i<markers.length;i++)if(String(markers[i].id)===String(id))return markers[i];return null;}
+function pinFor(m,isFound){var slug=String(m.cat).toLowerCase().replace(/[^a-z0-9]+/g,'-');return L.icon({iconUrl:'assets/pins/icon-'+slug+'.png',iconSize:[34,45],iconAnchor:[17,45],popupAnchor:[0,-42],className:'pinkbeacon'+(isFound?' found':'')});}
+function applyFound(id){
+ var isFound=!!found[id];
+ var mk=markerObjs[id];
+ if(mk){
+  var mm=byId(id);if(mm)mk.setIcon(pinFor(mm,isFound));
+  mk.setOpacity(isFound?0.45:1);
+  var el=mk.getElement?mk.getElement():null;
+  if(el){
+   el.classList.add('pinkbeacon');
+   el.classList.toggle('found',isFound);
+   el.style.opacity=isFound?'0.45':'1';
+   el.style.filter=isFound?'grayscale(1) drop-shadow(0 2px 2px rgba(0,0,0,.4))':'drop-shadow(0 0 7px rgba(255,0,85,.95)) drop-shadow(0 3px 3px rgba(0,0,0,.55))';
+  }
+ }
+ document.querySelectorAll('[data-card="'+id+'"]').forEach(function(c){
+  c.classList.toggle('found',isFound);
+  c.style.opacity=isFound?'0.55':'1';
+  c.style.filter=isFound?'grayscale(.7)':'none';
+ });
+ document.querySelectorAll('input[data-found="'+id+'"]').forEach(function(c){c.checked=isFound;});
+}
+function popupHtml(m){return '<div class="pop"><h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+'</em></p><p>'+esc(m.guide)+'</p><label><input type="checkbox" data-found="'+m.id+'"'+(found[m.id]?' checked':'')+'> Found</label>'+shareHtml(m)+'</div>';}
+function render(){
+  if(layer)layer.clearLayers();
+  markerObjs={};
+  markers.forEach(function(m){
+    if(!visible(m))return;
+    var latlng=[H-m.y,m.x];
+    if(layer){var mk=L.marker(latlng,{icon:pinFor(m,found[m.id]),title:m.title,opacity:found[m.id]?0.45:1}).bindPopup(popupHtml(m));mk.addTo(layer);markerObjs[m.id]=mk;}
+  });
+  progress();
+  updateResults();
+}
+function addFilterControl(){
+  var FilterControl=L.Control.extend({options:{position:'topright'},onAdd:function(){
+    var div=L.DomUtil.create('div','leaflet-bar filter-control');
+    var startCollapsed=window.innerWidth<760;
+    if(startCollapsed)div.classList.add('collapsed');
+    div.innerHTML='<button type="button" class="filter-toggle" aria-expanded="'+(!startCollapsed)+'">Filters</button>'
+      +'<div class="filter-panel"><h2>Filters</h2><div id="filters"></div>'
+      +'<h2>Search</h2><input type="search" id="q" placeholder="Search markers" aria-label="Search markers">'
+      +'<div id="results" class="search-results" aria-live="polite"></div>'
+      +'<p><a href="collectibles/">Trophy Collectibles list</a> · <a href="https://warrenwoodhouse.github.io/maps/thealters/lastvariable">Last Variable DLC Map</a></p></div>';
+    var f=div.querySelector('#filters');
+    cats().forEach(function(c){
+      var n=markers.filter(function(m){return m.cat===c;}).length;
+      var l=document.createElement('label');
+      l.innerHTML='<input type="checkbox" checked data-cat="'+esc(c)+'"> '+esc(c)+' ('+n+')';
+      f.appendChild(l);
+    });
+    f.addEventListener('change',function(e){if(e.target.dataset.cat!==undefined){active[e.target.dataset.cat]=e.target.checked;render();}});
+    div.querySelector('#q').addEventListener('input',function(){render();});
+    var toggle=div.querySelector('.filter-toggle');
+    toggle.addEventListener('click',function(){
+      var collapsed=div.classList.toggle('collapsed');
+      toggle.setAttribute('aria-expanded',String(!collapsed));
+    });
+    L.DomEvent.disableClickPropagation(div);
+    L.DomEvent.disableScrollPropagation(div);
+    return div;
+  }});
+  map.addControl(new FilterControl());
+}
+function init(){
+  cats().forEach(function(c){active[c]=true;});
+  document.body.addEventListener('change',function(e){
+    if(e.target.dataset&&e.target.dataset.found!==undefined){found[e.target.dataset.found]=e.target.checked;save();applyFound(e.target.dataset.found);}
+  });
+  document.body.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('[data-share],[data-embed],[data-jump]'):null;
+    if(!btn)return;
+    var ds=btn.dataset||{};
+    if(ds.share!==undefined){var sm=byId(ds.share);if(sm)copyText(shareUrl(sm),btn);return;}
+    if(ds.embed!==undefined){var em=byId(ds.embed);if(em)copyText(embedCode(em),btn);return;}
+    var id=ds.jump;
+    if(id!==undefined&&map&&markerObjs[id]){map.setView(markerObjs[id].getLatLng(),Math.max(map.getZoom(),1));markerObjs[id].openPopup();document.getElementById('mapwrap').scrollIntoView({behavior:'smooth'});}
+  });
+  document.getElementById('resetview').addEventListener('click',function(){if(map)map.fitBounds([[0,0],[H,W]]);});
+  if(typeof L==='undefined'){document.getElementById('status').textContent='Map library failed to load. Trophy Collectibles list still works.';render();return;}
+  var bounds=[[0,0],[H,W]];
+  map=L.map('map',{crs:L.CRS.Simple,minZoom:-2,maxZoom:3,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:90,attributionControl:true,zoomControl:true,maxBounds:[[-200,-200],[H+200,W+200]],maxBoundsViscosity:0.8});
+  L.imageOverlay(window.TBWM_PLAN||'assets/planet-plan.png',bounds,{attribution:'alien planet schematic by Warren Woodhouse'}).addTo(map);
+  pinIcon=null;pinIconFound=null;
+  layer=L.layerGroup().addTo(map);
+  addFilterControl();
+  map.fitBounds(bounds);
+  L.control.scale({imperial:false}).addTo(map);
+  setTimeout(function(){map.invalidateSize();map.fitBounds(bounds);},150);
+  document.getElementById('status').textContent='Leaflet map loaded. Zoom with buttons, wheel, pinch. Drag to pan.';
+  render();
+  var pinParam=new URLSearchParams(location.search).get('pin');
+  if(pinParam!==null&&markerObjs[pinParam]){
+    var target=markerObjs[pinParam];
+    setTimeout(function(){map.setView(target.getLatLng(),1);target.openPopup();document.getElementById('mapwrap').scrollIntoView({behavior:'smooth'});},250);
+  }
+}
+document.addEventListener('DOMContentLoaded',init);
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('serviceworker.js').catch(function(){});}
+</script></body></html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trophy Collectibles - The Alters Interactive Map - Warren Woodhouse</title><meta name="description" content="Trophy Collectibles list for the The Alters interactive map. Tick found items, copy share links, jump back to each pink beacon pin on the map."><link rel="icon" href="../favicon.ico"><link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#000000">
+<style>
+body{margin:0;font-family:Georgia,serif;background:#000000;color:#ffffff}
+header.hero{text-align:center;padding:14px}header.hero img{max-width:min(560px,92vw)}
+header.hero a{color:#ff0055}
+main{max-width:980px;margin:0 auto;padding:14px;box-sizing:border-box}
+input[type=search]{width:100%;padding:10px;border-radius:8px;box-sizing:border-box;margin:8px 0}
+button,.maplink{background:#ff0055;border:0;padding:9px 13px;border-radius:8px;font-weight:bold;cursor:pointer;margin:4px 4px 4px 0;color:#000000;text-decoration:none;display:inline-block;font-family:Georgia,serif;font-size:.95rem}
+.card{background:#160a1e;border:1px solid #ff0055;border-radius:12px;padding:12px;margin:10px 0}
+.card h3{margin:2px 0}.card p{margin:5px 0}
+.card.found{opacity:.55;filter:grayscale(.7)}
+.card.found h3{text-decoration:line-through}
+.sharebox{margin-top:8px}.sharebox input{width:100%;box-sizing:border-box;padding:6px;font-size:.78rem}
+#filters label{display:inline-block;margin:6px 14px 6px 0;cursor:pointer}
+#progress{color:#ff0055;text-align:center}
+</style></head><body>
+    <script src="https://warrenwoodhouse.github.io/games/plugins/header/plugin.js"></script>
+    <site-header data-brand="thealters"></site-header>
+<header class="hero"><img src="../logo.png" alt="The Alters Interactive Map"><p>Game map by <a href="https://warrenwoodhouse.github.io/">Warren Woodhouse</a>. ©2026 Warren Woodhouse.</p><p><a href="../">Back to map</a></p><p id="progress"></p></header>
+<main><h1>Trophy Collectibles</h1><p>Every marker from the map, listed here. Tick found, progress saves on this device. Show on map jumps back to the pink beacon pin.</p>
+<div id="filters"></div>
+<input type="search" id="q" placeholder="Search trophy collectibles" aria-label="Search trophy collectibles">
+<div id="list"></div></main>
+<script>window.TBWM_MARKERS=[{"id": 1, "title": "Mobile Base", "cat": "Base", "x": 800, "y": 620, "guide": "Home base. Command Centre, Workshop, Womb, Captain's Quarters. Build modules, research, sleep before radiation curfew."}, {"id": 2, "title": "Escape Pod", "cat": "Prologue", "x": 620, "y": 760, "guide": "Prologue landing site. Follow flares, find crew capsules, run for base when radiation storm hits."}, {"id": 3, "title": "Shallow Metals Deposit", "cat": "Resources", "x": 700, "y": 700, "guide": "First shallow metals outside base. Mine fully for Workshop metals. Trophy path: The Fundamentals."}, {"id": 4, "title": "Organics Mining Field", "cat": "Resources", "x": 520, "y": 520, "guide": "Blue smoke field. Scan with five pylons, place Mining Outpost on darkest red spot, connect pylons to base."}, {"id": 5, "title": "Rapidium Shallow Deposit", "cat": "Rapidium", "x": 980, "y": 520, "guide": "Glitchy distorted ground signals Rapidium. Drain shallow deposit, return sample to base, unlock Womb."}, {"id": 6, "title": "Rapidium Deep Deposit Act 1", "cat": "Rapidium", "x": 1120, "y": 420, "guide": "Deep Rapidium vein. Mining Outpost plus pylons. Needed for creating Alters plus Rapidium Arks."}, {"id": 7, "title": "Enriched Metals Deposit", "cat": "Resources", "x": 380, "y": 380, "guide": "Enriched Metals field west. Cargo pod sits between Metals plus Enriched Metals fields."}, {"id": 8, "title": "Minerals Field", "cat": "Resources", "x": 760, "y": 300, "guide": "Minerals field north. Tunnel north leads towards Damaged Qubit Chip 1."}, {"id": 9, "title": "Cargo Pod: Calendar, Book, Movie", "cat": "Trophy Collectibles", "x": 560, "y": 820, "guide": "Prologue pod. Calendar, Book, The History of the Universe movie. Gifts count towards Not Just An Object."}, {"id": 10, "title": "Cargo Pod: Multitool", "cat": "Trophy Collectibles", "x": 900, "y": 800, "guide": "Prologue pod. Multitool personal item gift."}, {"id": 11, "title": "Cargo Pod: Trading Card, Rubber Duck", "cat": "Trophy Collectibles", "x": 460, "y": 460, "guide": "Act 1. West of base between mining deposits. Secret Alien movie inside."}, {"id": 12, "title": "Damaged Qubit Chip 1", "cat": "Trophy Collectibles", "x": 800, "y": 220, "guide": "Act 1. Through tunnel north of Minerals field. Upgrades Quantum Computer, more Alters."}, {"id": 13, "title": "Cargo Pod: Marked Cards, Watch", "cat": "Trophy Collectibles", "x": 1020, "y": 640, "guide": "Act 1 pod. Personal item gifts."}, {"id": 14, "title": "Cargo Pod: People Who Always Finish Your Sentences", "cat": "Trophy Collectibles", "x": 940, "y": 260, "guide": "Act 1. North along eastern path from Mineral field, near lava river, anomaly corridor, short climb."}, {"id": 15, "title": "Cargo Pod: Lava Lamp", "cat": "Trophy Collectibles", "x": 1180, "y": 700, "guide": "Act 1 pod. Lava Lamp gift."}, {"id": 16, "title": "Damaged Qubit Chip 2", "cat": "Trophy Collectibles", "x": 300, "y": 620, "guide": "Act 2. White cargo box on small rise near Enriched Metals deposit."}, {"id": 17, "title": "Cargo Pod: Soccer Ball, Body Swap", "cat": "Trophy Collectibles", "x": 1240, "y": 360, "guide": "Act 2 higher level pod near crashed cargo pod. Upgraded Climbing Hook helps."}, {"id": 18, "title": "Cargo Pod: University Hoodie, Lucky Keychain", "cat": "Trophy Collectibles", "x": 660, "y": 180, "guide": "Act 2 pod. Future Ex-Girlfriend movie inside."}, {"id": 19, "title": "Broken Qubit Chip 3", "cat": "Trophy Collectibles", "x": 220, "y": 300, "guide": "Act 2. Northwest of Rapidium deposit, cave under bridge to forest. Anomalies dense, bring Luminator plus batteries. Full Quantum Computer."}, {"id": 20, "title": "Cargo Pod: Class Photo, Night Sky Projector", "cat": "Trophy Collectibles", "x": 340, "y": 180, "guide": "Act 2. Northwest tunnel from Metals deposit."}, {"id": 21, "title": "Cargo Pod: Mind Wipe, TUR Vehicle", "cat": "Trophy Collectibles", "x": 820, "y": 940, "guide": "Act 2. Ruined TUR vehicle, southern gorge. Mind Wipe movie inside."}, {"id": 22, "title": "Cargo Pod: Scout Badge", "cat": "Trophy Collectibles", "x": 1080, "y": 180, "guide": "Act 3. Cave from Rapidium towards Enriched Metals, ledge path south, pod at edge."}, {"id": 23, "title": "Cargo Pod: Self-Made Mug", "cat": "Trophy Collectibles", "x": 480, "y": 900, "guide": "Act 3. Dark canyon southwest of base."}, {"id": 24, "title": "Cargo Pod: Aliens Have Finally Responded", "cat": "Trophy Collectibles", "x": 1320, "y": 560, "guide": "Act 3. Rebels base containers. Movie collectible."}, {"id": 25, "title": "Cargo Pod: Two Movies Cave", "cat": "Trophy Collectibles", "x": 1040, "y": 300, "guide": "Act 3. North of Rapidium deposit, climb ledge, cave holds Ask Me Something Only I Would Know plus Secret Message From Earth."}, {"id": 26, "title": "Cargo Pod: Bong", "cat": "Trophy Collectibles", "x": 600, "y": 1020, "guide": "Act 3 pod. Personal item gift."}, {"id": 27, "title": "Cargo Pod: Band T-Shirt", "cat": "Trophy Collectibles", "x": 1360, "y": 820, "guide": "Act 3 pod. Band T-Shirt gift."}, {"id": 28, "title": "Interal Vein Act 1", "cat": "Anomalies", "x": 1160, "y": 240, "guide": "Glowing green Interal Vein. Planetary Samples for advanced research. Appears as sun closes in."}, {"id": 29, "title": "Interal Vein Act 2", "cat": "Anomalies", "x": 260, "y": 760, "guide": "Planetary Samples source. Purple question mark on in-game map."}, {"id": 30, "title": "Pulsating Anomaly Field", "cat": "Anomalies", "x": 880, "y": 420, "guide": "Anomaly field. Walk into anomalies deliberately with shield until counter reaches twenty for trophy progress."}, {"id": 31, "title": "Prism Anomaly Zone Act 3", "cat": "Anomalies", "x": 1220, "y": 920, "guide": "Act 3 prism anomalies dense. Clear with Luminator before exploring."}, {"id": 32, "title": "Time Dilation Anomaly", "cat": "Anomalies", "x": 720, "y": 860, "guide": "Time dilation anomaly. Sneak around edge, avoid losing hours."}, {"id": 33, "title": "Lava River Crossing", "cat": "Areas", "x": 980, "y": 180, "guide": "Lava river east. Climbing hook routes north."}, {"id": 34, "title": "Forest Bridge", "cat": "Areas", "x": 300, "y": 420, "guide": "Bridge towards forest part, cave beneath holds Broken Qubit Chip 3 route."}, {"id": 35, "title": "Southern Gorge", "cat": "Areas", "x": 760, "y": 980, "guide": "Southern gorge, TUR vehicle wreck, Mind Wipe pod."}, {"id": 36, "title": "Rebels Base", "cat": "Areas", "x": 1280, "y": 620, "guide": "Act 3 rebels base. Movie pod among containers. Reunited storyline area."}, {"id": 37, "title": "Sheep Pen, Molly", "cat": "Trophies", "x": 860, "y": 560, "guide": "Pet Molly sheep during Prologue for Baaa! missable. Sheep leaves base in Act 2."}, {"id": 38, "title": "Rapidium Arks Site", "cat": "Trophies", "x": 920, "y": 700, "guide": "Build all five Rapidium Arks before finale for Ark trophies."}, {"id": 39, "title": "Act 2 Treatment Choice Save Point", "cat": "Trophies", "x": 800, "y": 580, "guide": "Save manually on day of Act 2 treatment choice. Implants gives Corporate Plug, alternative gives Bold Science branch."}, {"id": 40, "title": "Tabula Rasa Creation", "cat": "Trophies", "x": 840, "y": 600, "guide": "Create Tabula Rasa Alter for Awareness. Crew planning matters, six slots from nine named plus Tabula Rasa."}];</script>
+<script>
+var markers=window.TBWM_MARKERS||[],active={};
+var store={get:function(){try{return JSON.parse(localStorage.getItem('thealters-found')||'{}');}catch(e){return {};}},set:function(v){try{localStorage.setItem('thealters-found',JSON.stringify(v));}catch(e){}}};
+var found=store.get();
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function cats(){var c=[];markers.forEach(function(m){if(c.indexOf(m.cat)<0)c.push(m.cat);});return c;}
+function shareUrl(m){return new URL('../?pin='+m.id,location.href).href;}
+function embedCode(m){return '<iframe src="'+shareUrl(m)+'" width="100%" height="600" style="border:0" loading="lazy" title="The Alters map: '+m.title.replace(/"/g,'')+'"></iframe>';}
+function copyText(txt,btn){function done(){if(btn){var old=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=old;},1600);}}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fallback();});}else fallback();
+ function fallback(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){window.prompt('Copy this:',txt);}document.body.removeChild(t);}}
+function byId(id){for(var i=0;i<markers.length;i++)if(String(markers[i].id)===String(id))return markers[i];return null;}
+function progress(){var n=markers.filter(function(m){return found[m.id];}).length;document.getElementById('progress').textContent=n+' of '+markers.length+' found';}
+function visible(m){var q=document.getElementById('q').value.toLowerCase();return active[m.cat]&&(!q||(m.title+' '+m.cat+' '+m.guide).toLowerCase().indexOf(q)>=0);}
+function render(){
+ var list=document.getElementById('list');list.innerHTML='';
+ markers.forEach(function(m){
+  if(!visible(m))return;
+  var d=document.createElement('div');d.className='card'+(found[m.id]?' found':'');d.dataset.card=m.id;
+  d.innerHTML='<h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+'</em></p><p>'+esc(m.guide)+'</p>'
+   +'<label><input type="checkbox" data-found="'+m.id+'"'+(found[m.id]?' checked':'')+'> Found</label> '
+   +'<a class="maplink" href="../?pin='+m.id+'">Show on map</a>'
+   +'<div class="sharebox"><input type="text" readonly value="'+esc(shareUrl(m))+'" aria-label="Share link for '+esc(m.title)+'">'
+   +'<button type="button" data-share="'+m.id+'">Copy share link</button>'
+   +'<button type="button" data-embed="'+m.id+'">Copy embed code</button></div>';
+  list.appendChild(d);
+ });
+ if(!list.children.length)list.innerHTML='<p>No trophy collectibles match.</p>';
+ progress();
+}
+function init(){
+ cats().forEach(function(c){active[c]=true;});
+ var f=document.getElementById('filters');
+ cats().forEach(function(c){
+  var n=markers.filter(function(m){return m.cat===c;}).length;
+  var l=document.createElement('label');
+  l.innerHTML='<input type="checkbox" checked data-cat="'+esc(c)+'"> '+esc(c)+' ('+n+')';
+  f.appendChild(l);
+ });
+ f.addEventListener('change',function(e){if(e.target.dataset.cat!==undefined){active[e.target.dataset.cat]=e.target.checked;render();}});
+ document.getElementById('q').addEventListener('input',render);
+ document.body.addEventListener('change',function(e){
+  if(e.target.dataset&&e.target.dataset.found!==undefined){
+   var id=e.target.dataset.found,isFound=e.target.checked;
+   found[id]=isFound;store.set(found);
+   document.querySelectorAll('[data-card="'+id+'"]').forEach(function(c){c.classList.toggle('found',isFound);});
+   progress();
+  }
+ });
+ document.body.addEventListener('click',function(e){
+  var ds=e.target.dataset||{};
+  if(ds.share!==undefined){var sm=byId(ds.share);if(sm)copyText(shareUrl(sm),e.target);}
+  if(ds.embed!==undefined){var em=byId(ds.embed);if(em)copyText(embedCode(em),e.target);}
+ });
+ render();
+}
+document.addEventListener('DOMContentLoaded',init);
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('../serviceworker.js').catch(function(){});}
+</script></body></html>
