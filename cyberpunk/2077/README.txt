@@ -1,6 +1,16 @@
 Cyberpunk 2077 Interactive Map
 Destination maps/cyberpunk/2077
-Version 2026-12-29
-161 markers, 26 Phantom Liberty.
-Images: cyberpunk/2077/map.png logo.png favicon.png favicon.ico preview.png *.png
+Version 2026-12-29 district links
+175 markers, 29 Phantom Liberty.
+District links show that district only, normal link shows every district in its categories:
+  ?district=badlands  Badlands (28 markers)
+  ?district=citycenter  City Center (18 markers)
+  ?district=dogtown  Dogtown (29 markers)
+  ?district=heywood  Heywood (13 markers)
+  ?district=pacifica  Pacifica (17 markers)
+  ?district=santodomingo  Santo Domingo (13 markers)
+  ?district=watson  Watson (36 markers)
+  ?district=westbrook  Westbrook (21 markers)
+Phantom Liberty: ?dlc=phantomliberty
+Images: cyberpunk/2077/map.png logo.png favicon.png favicon.ico preview.png icon-*.png
 Header logo: plugins/header/logos/logos-cyberpunk2077.png in maps repository.
