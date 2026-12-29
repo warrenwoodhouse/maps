@@ -1,74 +1,74 @@
 # Fallout Season One Vaults Board Locations
 
-![Vault-Tec board with numbered dots](vaults-board-numbered.png)
+![Vault-Tec board with Vault numbers and unknown dots marked ?](vaults-board-numbered.png)
 
-The board in Fallout Season One shows blue dots with no Vault numbers printed beside them. Each dot below is numbered 1 to 116 on the image above, matching the Vaults board markers on the Fallout real life map. Coordinates are estimated from the board position and are approximate rather than exact Vault entrances.
+The board in Fallout Season One shows blue dots with no Vault numbers printed beside them. On the image above, dots with a known or possible Vault number are labelled with that Vault number. Dots whose Vault number is unknown are labelled ?1, ?2, ?3 and so on. The list below keeps a dot index from 1 to 116 for reference, matching the Vaults board markers on the Fallout real life map. Coordinates are estimated from the board position and are approximate rather than exact Vault entrances.
 
 ## Unknown Vault numbers
 
 These dots have no confirmed numbered Vault known at the board position. Their Vault numbers are unknown.
 
-- **1.** Vault-Tec Board Vault 001 — number unknown — approximate coordinates 39.72, -124.35
-- **2.** Vault-Tec Board Vault 002 — number unknown — approximate coordinates 39.30622, -124.26851
-- **3.** Vault-Tec Board Vault 003 — number unknown — approximate coordinates 42.04, -124.21
-- **4.** Vault-Tec Board Vault 004 — number unknown — approximate coordinates 40.04825, -123.65798
-- **6.** Vault-Tec Board Vault 006 — number unknown — approximate coordinates 37.79, -122.52
-- **9.** Vault-Tec Board Vault 009 — number unknown — approximate coordinates 37.90154, -122.10159
-- **10.** Vault-Tec Board Vault 010 — number unknown — approximate coordinates 36.25, -121.9
-- **11.** Vault-Tec Board Vault 011 — number unknown — approximate coordinates 40.29901, -121.29118
-- **16.** Vault-Tec Board Vault 016 — number unknown — approximate coordinates 38.90162, -119.68176
-- **21.** Vault-Tec Board Vault 021 — number unknown — approximate coordinates 31.24436, -116.69523
-- **23.** Vault-Tec Board Vault 023 — number unknown — approximate coordinates 47.3874, -116.30817
-- **30.** Vault-Tec Board Vault 030 — number unknown — approximate coordinates 46.15375, -110.98081
-- **31.** Vault-Tec Board Vault 031 — number unknown — approximate coordinates 32.69624, -109.99991
-- **32.** Vault-Tec Board Vault 032 — number unknown — approximate coordinates 38.84601, -108.70604
-- **33.** Vault-Tec Board Vault 033 — number unknown — approximate coordinates 45.01035, -107.79569
-- **34.** Vault-Tec Board Vault 034 — number unknown — approximate coordinates 35.62799, -106.07246
-- **39.** Vault-Tec Board Vault 039 — number unknown — approximate coordinates 41.51613, -102.45545
-- **40.** Vault-Tec Board Vault 040 — number unknown — approximate coordinates 43.23388, -102.2209
-- **42.** Vault-Tec Board Vault 042 — number unknown — approximate coordinates 45.99474, -99.95359
-- **43.** Vault-Tec Board Vault 043 — number unknown — approximate coordinates 43.88385, -99.326
-- **44.** Vault-Tec Board Vault 044 — number unknown — approximate coordinates 49.09613, -98.49998
-- **45.** Vault-Tec Board Vault 045 — number unknown — approximate coordinates 32.25663, -97.46205
-- **46.** Vault-Tec Board Vault 046 — number unknown — approximate coordinates 34.73004, -96.50845
-- **47.** Vault-Tec Board Vault 047 — number unknown — approximate coordinates 28.80886, -96.50594
-- **48.** Vault-Tec Board Vault 048 — number unknown — approximate coordinates 39.94892, -96.29986
-- **49.** Vault-Tec Board Vault 049 — number unknown — approximate coordinates 42.93361, -95.86872
-- **50.** Vault-Tec Board Vault 050 — number unknown — approximate coordinates 38.76984, -95.79398
-- **51.** Vault-Tec Board Vault 051 — number unknown — approximate coordinates 29.86868, -95.72846
-- **52.** Vault-Tec Board Vault 052 — number unknown — approximate coordinates 32.24367, -95.71459
-- **53.** Vault-Tec Board Vault 053 — number unknown — approximate coordinates 29.85858, -94.83002
-- **54.** Vault-Tec Board Vault 054 — number unknown — approximate coordinates 32.2316, -94.78489
-- **55.** Vault-Tec Board Vault 055 — number unknown — approximate coordinates 35.53107, -94.46973
-- **56.** Vault-Tec Board Vault 056 — number unknown — approximate coordinates 38.4571, -94.4309
-- **57.** Vault-Tec Board Vault 057 — number unknown — approximate coordinates 40.60967, -94.4186
-- **58.** Vault-Tec Board Vault 058 — number unknown — approximate coordinates 35.56159, -93.50463
-- **59.** Vault-Tec Board Vault 059 — number unknown — approximate coordinates 29.88117, -93.29395
-- **60.** Vault-Tec Board Vault 060 — number unknown — approximate coordinates 28.86449, -93.17696
-- **61.** Vault-Tec Board Vault 061 — number unknown — approximate coordinates 38.56745, -92.6159
-- **62.** Vault-Tec Board Vault 062 — number unknown — approximate coordinates 40.91491, -92.4601
-- **63.** Vault-Tec Board Vault 063 — number unknown — approximate coordinates 29.90987, -92.41692
-- **64.** Vault-Tec Board Vault 064 — number unknown — approximate coordinates 43.89354, -91.5881
-- **65.** Vault-Tec Board Vault 065 — number unknown — approximate coordinates 29.33482, -90.84924
-- **66.** Vault-Tec Board Vault 066 — number unknown — approximate coordinates 37.88005, -90.69893
-- **67.** Vault-Tec Board Vault 067 — number unknown — approximate coordinates 45.94362, -90.65928
-- **68.** Vault-Tec Board Vault 068 — number unknown — approximate coordinates 34.36395, -90.57288
-- **69.** Vault-Tec Board Vault 069 — number unknown — approximate coordinates 44.79803, -90.28496
-- **70.** Vault-Tec Board Vault 070 — number unknown — approximate coordinates 29.8895, -88.86763
-- **71.** Vault-Tec Board Vault 071 — number unknown — approximate coordinates 39.2669, -88.29934
-- **72.** Vault-Tec Board Vault 072 — number unknown — approximate coordinates 32.12055, -87.87252
-- **74.** Vault-Tec Board Vault 074 — number unknown — approximate coordinates 29.38718, -87.37281
-- **76.** Vault-Tec Board Vault 076 — number unknown — approximate coordinates 29.34326, -86.52034
-- **79.** Vault-Tec Board Vault 079 — number unknown — approximate coordinates 35.72483, -84.95265
-- **80.** Vault-Tec Board Vault 080 — number unknown — approximate coordinates 32.28377, -83.80339
-- **81.** Vault-Tec Board Vault 081 — number unknown — approximate coordinates 42.34696, -83.32886
-- **84.** Vault-Tec Board Vault 084 — number unknown — approximate coordinates 35.81318, -82.39121
-- **85.** Vault-Tec Board Vault 085 — number unknown — approximate coordinates 33.13203, -81.94891
-- **86.** Vault-Tec Board Vault 086 — number unknown — approximate coordinates 29.42007, -81.84073
-- **88.** Vault-Tec Board Vault 088 — number unknown — approximate coordinates 33.64608, -80.96114
-- **89.** Vault-Tec Board Vault 089 — number unknown — approximate coordinates 27.40076, -80.84181
-- **94.** Vault-Tec Board Vault 094 — number unknown — approximate coordinates 35.28778, -78.70691
-- **100.** Vault-Tec Board Vault 100 — number unknown — approximate coordinates 35.72666, -75.87269
+- **?1.** (dot 1) Vault-Tec Board Vault 001 — number unknown — approximate coordinates 39.72, -124.35
+- **?2.** (dot 2) Vault-Tec Board Vault 002 — number unknown — approximate coordinates 39.30622, -124.26851
+- **?3.** (dot 3) Vault-Tec Board Vault 003 — number unknown — approximate coordinates 42.04, -124.21
+- **?4.** (dot 4) Vault-Tec Board Vault 004 — number unknown — approximate coordinates 40.04825, -123.65798
+- **?5.** (dot 6) Vault-Tec Board Vault 006 — number unknown — approximate coordinates 37.79, -122.52
+- **?6.** (dot 9) Vault-Tec Board Vault 009 — number unknown — approximate coordinates 37.90154, -122.10159
+- **?7.** (dot 10) Vault-Tec Board Vault 010 — number unknown — approximate coordinates 36.25, -121.9
+- **?8.** (dot 11) Vault-Tec Board Vault 011 — number unknown — approximate coordinates 40.29901, -121.29118
+- **?9.** (dot 16) Vault-Tec Board Vault 016 — number unknown — approximate coordinates 38.90162, -119.68176
+- **?10.** (dot 21) Vault-Tec Board Vault 021 — number unknown — approximate coordinates 31.24436, -116.69523
+- **?11.** (dot 23) Vault-Tec Board Vault 023 — number unknown — approximate coordinates 47.3874, -116.30817
+- **?12.** (dot 30) Vault-Tec Board Vault 030 — number unknown — approximate coordinates 46.15375, -110.98081
+- **?13.** (dot 31) Vault-Tec Board Vault 031 — number unknown — approximate coordinates 32.69624, -109.99991
+- **?14.** (dot 32) Vault-Tec Board Vault 032 — number unknown — approximate coordinates 38.84601, -108.70604
+- **?15.** (dot 33) Vault-Tec Board Vault 033 — number unknown — approximate coordinates 45.01035, -107.79569
+- **?16.** (dot 34) Vault-Tec Board Vault 034 — number unknown — approximate coordinates 35.62799, -106.07246
+- **?17.** (dot 39) Vault-Tec Board Vault 039 — number unknown — approximate coordinates 41.51613, -102.45545
+- **?18.** (dot 40) Vault-Tec Board Vault 040 — number unknown — approximate coordinates 43.23388, -102.2209
+- **?19.** (dot 42) Vault-Tec Board Vault 042 — number unknown — approximate coordinates 45.99474, -99.95359
+- **?20.** (dot 43) Vault-Tec Board Vault 043 — number unknown — approximate coordinates 43.88385, -99.326
+- **?21.** (dot 44) Vault-Tec Board Vault 044 — number unknown — approximate coordinates 49.09613, -98.49998
+- **?22.** (dot 45) Vault-Tec Board Vault 045 — number unknown — approximate coordinates 32.25663, -97.46205
+- **?23.** (dot 46) Vault-Tec Board Vault 046 — number unknown — approximate coordinates 34.73004, -96.50845
+- **?24.** (dot 47) Vault-Tec Board Vault 047 — number unknown — approximate coordinates 28.80886, -96.50594
+- **?25.** (dot 48) Vault-Tec Board Vault 048 — number unknown — approximate coordinates 39.94892, -96.29986
+- **?26.** (dot 49) Vault-Tec Board Vault 049 — number unknown — approximate coordinates 42.93361, -95.86872
+- **?27.** (dot 50) Vault-Tec Board Vault 050 — number unknown — approximate coordinates 38.76984, -95.79398
+- **?28.** (dot 51) Vault-Tec Board Vault 051 — number unknown — approximate coordinates 29.86868, -95.72846
+- **?29.** (dot 52) Vault-Tec Board Vault 052 — number unknown — approximate coordinates 32.24367, -95.71459
+- **?30.** (dot 53) Vault-Tec Board Vault 053 — number unknown — approximate coordinates 29.85858, -94.83002
+- **?31.** (dot 54) Vault-Tec Board Vault 054 — number unknown — approximate coordinates 32.2316, -94.78489
+- **?32.** (dot 55) Vault-Tec Board Vault 055 — number unknown — approximate coordinates 35.53107, -94.46973
+- **?33.** (dot 56) Vault-Tec Board Vault 056 — number unknown — approximate coordinates 38.4571, -94.4309
+- **?34.** (dot 57) Vault-Tec Board Vault 057 — number unknown — approximate coordinates 40.60967, -94.4186
+- **?35.** (dot 58) Vault-Tec Board Vault 058 — number unknown — approximate coordinates 35.56159, -93.50463
+- **?36.** (dot 59) Vault-Tec Board Vault 059 — number unknown — approximate coordinates 29.88117, -93.29395
+- **?37.** (dot 60) Vault-Tec Board Vault 060 — number unknown — approximate coordinates 28.86449, -93.17696
+- **?38.** (dot 61) Vault-Tec Board Vault 061 — number unknown — approximate coordinates 38.56745, -92.6159
+- **?39.** (dot 62) Vault-Tec Board Vault 062 — number unknown — approximate coordinates 40.91491, -92.4601
+- **?40.** (dot 63) Vault-Tec Board Vault 063 — number unknown — approximate coordinates 29.90987, -92.41692
+- **?41.** (dot 64) Vault-Tec Board Vault 064 — number unknown — approximate coordinates 43.89354, -91.5881
+- **?42.** (dot 65) Vault-Tec Board Vault 065 — number unknown — approximate coordinates 29.33482, -90.84924
+- **?43.** (dot 66) Vault-Tec Board Vault 066 — number unknown — approximate coordinates 37.88005, -90.69893
+- **?44.** (dot 67) Vault-Tec Board Vault 067 — number unknown — approximate coordinates 45.94362, -90.65928
+- **?45.** (dot 68) Vault-Tec Board Vault 068 — number unknown — approximate coordinates 34.36395, -90.57288
+- **?46.** (dot 69) Vault-Tec Board Vault 069 — number unknown — approximate coordinates 44.79803, -90.28496
+- **?47.** (dot 70) Vault-Tec Board Vault 070 — number unknown — approximate coordinates 29.8895, -88.86763
+- **?48.** (dot 71) Vault-Tec Board Vault 071 — number unknown — approximate coordinates 39.2669, -88.29934
+- **?49.** (dot 72) Vault-Tec Board Vault 072 — number unknown — approximate coordinates 32.12055, -87.87252
+- **?50.** (dot 74) Vault-Tec Board Vault 074 — number unknown — approximate coordinates 29.38718, -87.37281
+- **?51.** (dot 76) Vault-Tec Board Vault 076 — number unknown — approximate coordinates 29.34326, -86.52034
+- **?52.** (dot 79) Vault-Tec Board Vault 079 — number unknown — approximate coordinates 35.72483, -84.95265
+- **?53.** (dot 80) Vault-Tec Board Vault 080 — number unknown — approximate coordinates 32.28377, -83.80339
+- **?54.** (dot 81) Vault-Tec Board Vault 081 — number unknown — approximate coordinates 42.34696, -83.32886
+- **?55.** (dot 84) Vault-Tec Board Vault 084 — number unknown — approximate coordinates 35.81318, -82.39121
+- **?56.** (dot 85) Vault-Tec Board Vault 085 — number unknown — approximate coordinates 33.13203, -81.94891
+- **?57.** (dot 86) Vault-Tec Board Vault 086 — number unknown — approximate coordinates 29.42007, -81.84073
+- **?58.** (dot 88) Vault-Tec Board Vault 088 — number unknown — approximate coordinates 33.64608, -80.96114
+- **?59.** (dot 89) Vault-Tec Board Vault 089 — number unknown — approximate coordinates 27.40076, -80.84181
+- **?60.** (dot 94) Vault-Tec Board Vault 094 — number unknown — approximate coordinates 35.28778, -78.70691
+- **?61.** (dot 100) Vault-Tec Board Vault 100 — number unknown — approximate coordinates 35.72666, -75.87269
 
 ## Possible location matches
 
@@ -130,108 +130,108 @@ These dots sit near known Vault locations. The match is a location match only. T
 - **115.** Vault-Tec Board Vault 115 — possible: Vault 75 (Massachusetts); Vault 114 (Boston); Vault 88 (Massachusetts); Vault 111 (Massachusetts); Vault 81 (Massachusetts) — approximate coordinates 43.41175, -70.04229
 - **116.** Vault-Tec Board Vault 116 — possible: Vault 75 (Massachusetts); Vault 114 (Boston); Vault 88 (Massachusetts); Vault 81 (Massachusetts); Vault 111 (Massachusetts) — approximate coordinates 42.83991, -69.46874
 
-## All numbered dots
+## All dots by list index
 
-- **1.** Vault-Tec Board Vault 001 (number unknown) — 39.72, -124.35
-- **2.** Vault-Tec Board Vault 002 (number unknown) — 39.30622, -124.26851
-- **3.** Vault-Tec Board Vault 003 (number unknown) — 42.04, -124.21
-- **4.** Vault-Tec Board Vault 004 (number unknown) — 40.04825, -123.65798
+- **1.** Vault-Tec Board Vault 001 (?1, number unknown) — 39.72, -124.35
+- **2.** Vault-Tec Board Vault 002 (?2, number unknown) — 39.30622, -124.26851
+- **3.** Vault-Tec Board Vault 003 (?3, number unknown) — 42.04, -124.21
+- **4.** Vault-Tec Board Vault 004 (?4, number unknown) — 40.04825, -123.65798
 - **5.** Vault-Tec Board Vault 005 (number unknown) — 45.49313, -123.40585
-- **6.** Vault-Tec Board Vault 006 (number unknown) — 37.79, -122.52
+- **6.** Vault-Tec Board Vault 006 (?5, number unknown) — 37.79, -122.52
 - **7.** Vault-Tec Board Vault 007 (number unknown) — 47.23474, -122.44523
 - **8.** Vault-Tec Board Vault 008 (number unknown) — 46.39467, -122.4005
-- **9.** Vault-Tec Board Vault 009 (number unknown) — 37.90154, -122.10159
-- **10.** Vault-Tec Board Vault 010 (number unknown) — 36.25, -121.9
-- **11.** Vault-Tec Board Vault 011 (number unknown) — 40.29901, -121.29118
+- **9.** Vault-Tec Board Vault 009 (?6, number unknown) — 37.90154, -122.10159
+- **10.** Vault-Tec Board Vault 010 (?7, number unknown) — 36.25, -121.9
+- **11.** Vault-Tec Board Vault 011 (?8, number unknown) — 40.29901, -121.29118
 - **12.** Vault-Tec Board Vault 012 (number unknown) — 35.26933, -121.0169
 - **13.** Vault-Tec Board Vault 013 (number unknown) — 36.67303, -121.00684
 - **14.** Vault-Tec Board Vault 014 (number unknown) — 48.18194, -120.45532
 - **15.** Vault-Tec Board Vault 015 (number unknown) — 35.6395, -119.97777
-- **16.** Vault-Tec Board Vault 016 (number unknown) — 38.90162, -119.68176
+- **16.** Vault-Tec Board Vault 016 (?9, number unknown) — 38.90162, -119.68176
 - **17.** Vault-Tec Board Vault 017 (number unknown) — 34.90909, -119.66399
 - **18.** Vault-Tec Board Vault 018 (number unknown) — 33.58877, -118.40842
 - **19.** Vault-Tec Board Vault 019 (number unknown) — 36.40552, -117.2285
 - **20.** Vault-Tec Board Vault 020 (number unknown) — 33.68173, -116.92922
-- **21.** Vault-Tec Board Vault 021 (number unknown) — 31.24436, -116.69523
+- **21.** Vault-Tec Board Vault 021 (?10, number unknown) — 31.24436, -116.69523
 - **22.** Vault-Tec Board Vault 022 (number unknown) — 37.38394, -116.60668
-- **23.** Vault-Tec Board Vault 023 (number unknown) — 47.3874, -116.30817
+- **23.** Vault-Tec Board Vault 023 (?11, number unknown) — 47.3874, -116.30817
 - **24.** Vault-Tec Board Vault 024 (number unknown) — 43.64201, -116.17574
 - **25.** Vault-Tec Board Vault 025 (number unknown) — 36.62677, -115.90459
 - **26.** Vault-Tec Board Vault 026 (number unknown) — 35.36743, -115.30423
 - **27.** Vault-Tec Board Vault 027 (number unknown) — 35.7487, -112.55872
 - **28.** Vault-Tec Board Vault 028 (number unknown) — 40.58948, -112.45192
 - **29.** Vault-Tec Board Vault 029 (number unknown) — 43.11425, -112.11297
-- **30.** Vault-Tec Board Vault 030 (number unknown) — 46.15375, -110.98081
-- **31.** Vault-Tec Board Vault 031 (number unknown) — 32.69624, -109.99991
-- **32.** Vault-Tec Board Vault 032 (number unknown) — 38.84601, -108.70604
-- **33.** Vault-Tec Board Vault 033 (number unknown) — 45.01035, -107.79569
-- **34.** Vault-Tec Board Vault 034 (number unknown) — 35.62799, -106.07246
+- **30.** Vault-Tec Board Vault 030 (?12, number unknown) — 46.15375, -110.98081
+- **31.** Vault-Tec Board Vault 031 (?13, number unknown) — 32.69624, -109.99991
+- **32.** Vault-Tec Board Vault 032 (?14, number unknown) — 38.84601, -108.70604
+- **33.** Vault-Tec Board Vault 033 (?15, number unknown) — 45.01035, -107.79569
+- **34.** Vault-Tec Board Vault 034 (?16, number unknown) — 35.62799, -106.07246
 - **35.** Vault-Tec Board Vault 035 (number unknown) — 39.37907, -104.76928
 - **36.** Vault-Tec Board Vault 036 (number unknown) — 41.09469, -104.75231
 - **37.** Vault-Tec Board Vault 037 (number unknown) — 31.94713, -104.26976
 - **38.** Vault-Tec Board Vault 038 (number unknown) — 38.36001, -104.1944
-- **39.** Vault-Tec Board Vault 039 (number unknown) — 41.51613, -102.45545
-- **40.** Vault-Tec Board Vault 040 (number unknown) — 43.23388, -102.2209
+- **39.** Vault-Tec Board Vault 039 (?17, number unknown) — 41.51613, -102.45545
+- **40.** Vault-Tec Board Vault 040 (?18, number unknown) — 43.23388, -102.2209
 - **41.** Vault-Tec Board Vault 041 (number unknown) — 31.65935, -101.09397
-- **42.** Vault-Tec Board Vault 042 (number unknown) — 45.99474, -99.95359
-- **43.** Vault-Tec Board Vault 043 (number unknown) — 43.88385, -99.326
-- **44.** Vault-Tec Board Vault 044 (number unknown) — 49.09613, -98.49998
-- **45.** Vault-Tec Board Vault 045 (number unknown) — 32.25663, -97.46205
-- **46.** Vault-Tec Board Vault 046 (number unknown) — 34.73004, -96.50845
-- **47.** Vault-Tec Board Vault 047 (number unknown) — 28.80886, -96.50594
-- **48.** Vault-Tec Board Vault 048 (number unknown) — 39.94892, -96.29986
-- **49.** Vault-Tec Board Vault 049 (number unknown) — 42.93361, -95.86872
-- **50.** Vault-Tec Board Vault 050 (number unknown) — 38.76984, -95.79398
-- **51.** Vault-Tec Board Vault 051 (number unknown) — 29.86868, -95.72846
-- **52.** Vault-Tec Board Vault 052 (number unknown) — 32.24367, -95.71459
-- **53.** Vault-Tec Board Vault 053 (number unknown) — 29.85858, -94.83002
-- **54.** Vault-Tec Board Vault 054 (number unknown) — 32.2316, -94.78489
-- **55.** Vault-Tec Board Vault 055 (number unknown) — 35.53107, -94.46973
-- **56.** Vault-Tec Board Vault 056 (number unknown) — 38.4571, -94.4309
-- **57.** Vault-Tec Board Vault 057 (number unknown) — 40.60967, -94.4186
-- **58.** Vault-Tec Board Vault 058 (number unknown) — 35.56159, -93.50463
-- **59.** Vault-Tec Board Vault 059 (number unknown) — 29.88117, -93.29395
-- **60.** Vault-Tec Board Vault 060 (number unknown) — 28.86449, -93.17696
-- **61.** Vault-Tec Board Vault 061 (number unknown) — 38.56745, -92.6159
-- **62.** Vault-Tec Board Vault 062 (number unknown) — 40.91491, -92.4601
-- **63.** Vault-Tec Board Vault 063 (number unknown) — 29.90987, -92.41692
-- **64.** Vault-Tec Board Vault 064 (number unknown) — 43.89354, -91.5881
-- **65.** Vault-Tec Board Vault 065 (number unknown) — 29.33482, -90.84924
-- **66.** Vault-Tec Board Vault 066 (number unknown) — 37.88005, -90.69893
-- **67.** Vault-Tec Board Vault 067 (number unknown) — 45.94362, -90.65928
-- **68.** Vault-Tec Board Vault 068 (number unknown) — 34.36395, -90.57288
-- **69.** Vault-Tec Board Vault 069 (number unknown) — 44.79803, -90.28496
-- **70.** Vault-Tec Board Vault 070 (number unknown) — 29.8895, -88.86763
-- **71.** Vault-Tec Board Vault 071 (number unknown) — 39.2669, -88.29934
-- **72.** Vault-Tec Board Vault 072 (number unknown) — 32.12055, -87.87252
+- **42.** Vault-Tec Board Vault 042 (?19, number unknown) — 45.99474, -99.95359
+- **43.** Vault-Tec Board Vault 043 (?20, number unknown) — 43.88385, -99.326
+- **44.** Vault-Tec Board Vault 044 (?21, number unknown) — 49.09613, -98.49998
+- **45.** Vault-Tec Board Vault 045 (?22, number unknown) — 32.25663, -97.46205
+- **46.** Vault-Tec Board Vault 046 (?23, number unknown) — 34.73004, -96.50845
+- **47.** Vault-Tec Board Vault 047 (?24, number unknown) — 28.80886, -96.50594
+- **48.** Vault-Tec Board Vault 048 (?25, number unknown) — 39.94892, -96.29986
+- **49.** Vault-Tec Board Vault 049 (?26, number unknown) — 42.93361, -95.86872
+- **50.** Vault-Tec Board Vault 050 (?27, number unknown) — 38.76984, -95.79398
+- **51.** Vault-Tec Board Vault 051 (?28, number unknown) — 29.86868, -95.72846
+- **52.** Vault-Tec Board Vault 052 (?29, number unknown) — 32.24367, -95.71459
+- **53.** Vault-Tec Board Vault 053 (?30, number unknown) — 29.85858, -94.83002
+- **54.** Vault-Tec Board Vault 054 (?31, number unknown) — 32.2316, -94.78489
+- **55.** Vault-Tec Board Vault 055 (?32, number unknown) — 35.53107, -94.46973
+- **56.** Vault-Tec Board Vault 056 (?33, number unknown) — 38.4571, -94.4309
+- **57.** Vault-Tec Board Vault 057 (?34, number unknown) — 40.60967, -94.4186
+- **58.** Vault-Tec Board Vault 058 (?35, number unknown) — 35.56159, -93.50463
+- **59.** Vault-Tec Board Vault 059 (?36, number unknown) — 29.88117, -93.29395
+- **60.** Vault-Tec Board Vault 060 (?37, number unknown) — 28.86449, -93.17696
+- **61.** Vault-Tec Board Vault 061 (?38, number unknown) — 38.56745, -92.6159
+- **62.** Vault-Tec Board Vault 062 (?39, number unknown) — 40.91491, -92.4601
+- **63.** Vault-Tec Board Vault 063 (?40, number unknown) — 29.90987, -92.41692
+- **64.** Vault-Tec Board Vault 064 (?41, number unknown) — 43.89354, -91.5881
+- **65.** Vault-Tec Board Vault 065 (?42, number unknown) — 29.33482, -90.84924
+- **66.** Vault-Tec Board Vault 066 (?43, number unknown) — 37.88005, -90.69893
+- **67.** Vault-Tec Board Vault 067 (?44, number unknown) — 45.94362, -90.65928
+- **68.** Vault-Tec Board Vault 068 (?45, number unknown) — 34.36395, -90.57288
+- **69.** Vault-Tec Board Vault 069 (?46, number unknown) — 44.79803, -90.28496
+- **70.** Vault-Tec Board Vault 070 (?47, number unknown) — 29.8895, -88.86763
+- **71.** Vault-Tec Board Vault 071 (?48, number unknown) — 39.2669, -88.29934
+- **72.** Vault-Tec Board Vault 072 (?49, number unknown) — 32.12055, -87.87252
 - **73.** Vault-Tec Board Vault 073 (number unknown) — 42.63528, -87.51774
-- **74.** Vault-Tec Board Vault 074 (number unknown) — 29.38718, -87.37281
+- **74.** Vault-Tec Board Vault 074 (?50, number unknown) — 29.38718, -87.37281
 - **75.** Vault-Tec Board Vault 075 (number unknown) — 40.80204, -87.31614
-- **76.** Vault-Tec Board Vault 076 (number unknown) — 29.34326, -86.52034
+- **76.** Vault-Tec Board Vault 076 (?51, number unknown) — 29.34326, -86.52034
 - **77.** Vault-Tec Board Vault 077 (number unknown) — 41.55805, -86.51762
 - **78.** Vault-Tec Board Vault 078 (number unknown) — 40.77727, -85.61961
-- **79.** Vault-Tec Board Vault 079 (number unknown) — 35.72483, -84.95265
-- **80.** Vault-Tec Board Vault 080 (number unknown) — 32.28377, -83.80339
-- **81.** Vault-Tec Board Vault 081 (number unknown) — 42.34696, -83.32886
+- **79.** Vault-Tec Board Vault 079 (?52, number unknown) — 35.72483, -84.95265
+- **80.** Vault-Tec Board Vault 080 (?53, number unknown) — 32.28377, -83.80339
+- **81.** Vault-Tec Board Vault 081 (?54, number unknown) — 42.34696, -83.32886
 - **82.** Vault-Tec Board Vault 082 (number unknown) — 37.72269, -82.97505
 - **83.** Vault-Tec Board Vault 083 (number unknown) — 38.9303, -82.52807
-- **84.** Vault-Tec Board Vault 084 (number unknown) — 35.81318, -82.39121
-- **85.** Vault-Tec Board Vault 085 (number unknown) — 33.13203, -81.94891
-- **86.** Vault-Tec Board Vault 086 (number unknown) — 29.42007, -81.84073
+- **84.** Vault-Tec Board Vault 084 (?55, number unknown) — 35.81318, -82.39121
+- **85.** Vault-Tec Board Vault 085 (?56, number unknown) — 33.13203, -81.94891
+- **86.** Vault-Tec Board Vault 086 (?57, number unknown) — 29.42007, -81.84073
 - **87.** Vault-Tec Board Vault 087 (number unknown) — 39.63572, -81.14605
-- **88.** Vault-Tec Board Vault 088 (number unknown) — 33.64608, -80.96114
-- **89.** Vault-Tec Board Vault 089 (number unknown) — 27.40076, -80.84181
+- **88.** Vault-Tec Board Vault 088 (?58, number unknown) — 33.64608, -80.96114
+- **89.** Vault-Tec Board Vault 089 (?59, number unknown) — 27.40076, -80.84181
 - **90.** Vault-Tec Board Vault 090 (number unknown) — 37.74019, -80.28264
 - **91.** Vault-Tec Board Vault 091 (number unknown) — 39.3141, -79.37598
 - **92.** Vault-Tec Board Vault 092 (number unknown) — 38.63914, -79.00765
 - **93.** Vault-Tec Board Vault 093 (number unknown) — 37.63076, -78.83833
-- **94.** Vault-Tec Board Vault 094 (number unknown) — 35.28778, -78.70691
+- **94.** Vault-Tec Board Vault 094 (?60, number unknown) — 35.28778, -78.70691
 - **95.** Vault-Tec Board Vault 095 (number unknown) — 40.76145, -78.01684
 - **96.** Vault-Tec Board Vault 096 (number unknown) — 39.31784, -77.47967
 - **97.** Vault-Tec Board Vault 097 (number unknown) — 38.56738, -77.47473
 - **98.** Vault-Tec Board Vault 098 (number unknown) — 37.81191, -77.3993
 - **99.** Vault-Tec Board Vault 099 (number unknown) — 38.02, -76.55
-- **100.** Vault-Tec Board Vault 100 (number unknown) — 35.72666, -75.87269
+- **100.** Vault-Tec Board Vault 100 (?61, number unknown) — 35.72666, -75.87269
 - **101.** Vault-Tec Board Vault 101 (number unknown) — 39.69, -75.75
 - **102.** Vault-Tec Board Vault 102 (number unknown) — 39.57021, -75.71101
 - **103.** Vault-Tec Board Vault 103 (number unknown) — 37.40712, -75.66092
