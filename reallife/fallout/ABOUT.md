@@ -41,3 +41,10 @@ The old page used 50 pixel square icons. The icon anchor sat at 22, 94. That anc
 - Marker count passed a local check: 721.
 - No headless browser was available in the build environment. Live rendering still needs a check after upload.
 - KML icon links pointed to a blank Google stock pin. Category icons replace that blank pin.
+
+## Vaults board update
+
+- Added 116 Vaults board markers from the Vault-Tec board image supplied by Warren Woodhouse.
+- Added a Fallout Season One filter. Share link: `?filter=falloutseasonone`.
+- Added a Vaults board filter. Share link: `?filter=vaultsboard`.
+- Board coordinates are estimates from dot positions. Board Vault numbers are unknown unless a possible location match is named in the popup.
