@@ -1608,5 +1608,145 @@
   "y": 485,
   "guide": "Corpo lifepath desk drawer.",
   "dlc": false
+ },
+ {
+  "id": 162,
+  "title": "Out of Bounds: Orbital Air Space Center / NCX runways",
+  "cat": "Easter Egg",
+  "region": "Watson",
+  "x": 150,
+  "y": 430,
+  "guide": "Spaceport west of City Center, normally cutscene or Phantom Liberty ending access.",
+  "dlc": false
+ },
+ {
+  "id": 163,
+  "title": "Out of Bounds: Morro Rock",
+  "cat": "Easter Egg",
+  "region": "City Center",
+  "x": 250,
+  "y": 560,
+  "guide": "Island west of City Center, unreachable in normal play.",
+  "dlc": false
+ },
+ {
+  "id": 164,
+  "title": "Out of Bounds: Arasaka Waterfront docks",
+  "cat": "Easter Egg",
+  "region": "Watson",
+  "x": 360,
+  "y": 220,
+  "guide": "Restricted waterfront, Konpeki Plaza side.",
+  "dlc": false
+ },
+ {
+  "id": 165,
+  "title": "Out of Bounds: North Oak mansions",
+  "cat": "Easter Egg",
+  "region": "Westbrook",
+  "x": 620,
+  "y": 250,
+  "guide": "Gated villas, Kerry house area.",
+  "dlc": false
+ },
+ {
+  "id": 166,
+  "title": "Out of Bounds: Dogtown Cynosure bunker",
+  "cat": "Easter Egg",
+  "region": "Dogtown",
+  "x": 470,
+  "y": 820,
+  "guide": "Phantom Liberty underground facility, Somewhat Damaged.",
+  "dlc": true
+ },
+ {
+  "id": 167,
+  "title": "Out of Bounds: Stadium interior",
+  "cat": "Easter Egg",
+  "region": "Dogtown",
+  "x": 505,
+  "y": 760,
+  "guide": "Dogtown stadium, Firestarter.",
+  "dlc": true
+ },
+ {
+  "id": 168,
+  "title": "Out of Bounds: Black Sapphire casino",
+  "cat": "Easter Egg",
+  "region": "Dogtown",
+  "x": 455,
+  "y": 735,
+  "guide": "Phantom Liberty casino, Spider and the Fly.",
+  "dlc": true
+ },
+ {
+  "id": 169,
+  "title": "Out of Bounds: Biotechnica Flats protein farms",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 380,
+  "y": 960,
+  "guide": "South Badlands farms, edge of map.",
+  "dlc": false
+ },
+ {
+  "id": 170,
+  "title": "Out of Bounds: Laguna Bend sunken town",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 720,
+  "y": 900,
+  "guide": "Flooded town, Pyramid Song dive.",
+  "dlc": false
+ },
+ {
+  "id": 171,
+  "title": "Out of Bounds: Border Checkpoint",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 300,
+  "y": 970,
+  "guide": "Southern border, Nomad lifepath start.",
+  "dlc": false
+ },
+ {
+  "id": 172,
+  "title": "Out of Bounds: Rocky Ridge ghost town",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 780,
+  "y": 430,
+  "guide": "Abandoned Badlands town.",
+  "dlc": false
+ },
+ {
+  "id": 173,
+  "title": "Out of Bounds: Red Peaks",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 880,
+  "y": 350,
+  "guide": "Eastern Badlands peaks, edge of playable area.",
+  "dlc": false
+ },
+ {
+  "id": 174,
+  "title": "Out of Bounds: Grand Imperial Mall interior",
+  "cat": "Easter Egg",
+  "region": "Pacifica",
+  "x": 390,
+  "y": 760,
+  "guide": "Abandoned mall, Transmission.",
+  "dlc": false
+ },
+ {
+  "id": 175,
+  "title": "Out of Bounds: Arasaka Tower top",
+  "cat": "Easter Egg",
+  "region": "City Center",
+  "x": 450,
+  "y": 500,
+  "guide": "Tower summit, ending access.",
+  "dlc": false
  }
 ]
