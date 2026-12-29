@@ -16,3 +16,5 @@ Images: cyberpunk/2077/map.png logo.png favicon.png favicon.ico preview.png icon
 Header logo: plugins/header/logos/logos-cyberpunk2077.png in maps repository.
 
 Expanded 29 Dec 2026: 501 markers, 23 categories including Side Job, Gig, NCPD Scanner Hustle, Ripperdoc, Clothing Shop, Bar, Apartment, Metro Station, Vehicle, Iconic Weapon, Hidden Gem, Landmark. District ?district= and Phantom Liberty ?dlc=phantomliberty filters retained. Positions approximate.
+
+Full coverage expansion 29 Dec 2026: 1033 markers. Hidden Gems expanded to district totals, plus Courier Stash, Loot Stash, Airdrop, Loot Shard, Vending Machine, Minor Collectible, Relic Terminal and Arcade Machine categories from public guides and wiki coverage. Micro-pin placement is approximate by district and sub-area, labelled in every popup; no bulk MapGenie or Piggyback data copied.
