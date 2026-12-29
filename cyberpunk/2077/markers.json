@@ -1,0 +1,1612 @@
+[
+ {
+  "id": 1,
+  "title": "Regina Jones (Fixer)",
+  "cat": "Fixer",
+  "region": "Watson",
+  "x": 470,
+  "y": 180,
+  "guide": "District fixer for Watson. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 2,
+  "title": "Wakako Okada (Fixer)",
+  "cat": "Fixer",
+  "region": "Westbrook",
+  "x": 601,
+  "y": 367,
+  "guide": "District fixer for Westbrook. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 3,
+  "title": "Dino Dinovic (Fixer)",
+  "cat": "Fixer",
+  "region": "City Center",
+  "x": 464,
+  "y": 525,
+  "guide": "District fixer for City Center. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 4,
+  "title": "Sebastian \"Padre\" Ibarra (Fixer)",
+  "cat": "Fixer",
+  "region": "Heywood",
+  "x": 595,
+  "y": 626,
+  "guide": "District fixer for Heywood. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 5,
+  "title": "Muamar \"El Capitan\" Reyes (Fixer)",
+  "cat": "Fixer",
+  "region": "Santo Domingo",
+  "x": 680,
+  "y": 626,
+  "guide": "District fixer for Santo Domingo. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 6,
+  "title": "Mr Hands (Fixer)",
+  "cat": "Fixer",
+  "region": "Pacifica",
+  "x": 418,
+  "y": 813,
+  "guide": "District fixer for Pacifica. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 7,
+  "title": "Mr Hands, Dogtown (Fixer)",
+  "cat": "Fixer",
+  "region": "Dogtown",
+  "x": 498,
+  "y": 770,
+  "guide": "District fixer for Dogtown. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": true
+ },
+ {
+  "id": 8,
+  "title": "Dakota Smith (Fixer)",
+  "cat": "Fixer",
+  "region": "Badlands",
+  "x": 891,
+  "y": 684,
+  "guide": "District fixer for Badlands. Gigs, vehicles, gigs unlock with street cred.",
+  "dlc": false
+ },
+ {
+  "id": 9,
+  "title": "The Rescue, Scav hideout",
+  "cat": "Main Job",
+  "region": "Watson",
+  "x": 438,
+  "y": 157,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 10,
+  "title": "The Pickup, All Foods plant",
+  "cat": "Main Job",
+  "region": "Watson",
+  "x": 454,
+  "y": 157,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 11,
+  "title": "The Heist, Konpeki Plaza",
+  "cat": "Main Job",
+  "region": "Watson",
+  "x": 470,
+  "y": 157,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 12,
+  "title": "Playing for Time, Viktor clinic",
+  "cat": "Main Job",
+  "region": "Watson",
+  "x": 486,
+  "y": 157,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 13,
+  "title": "Automatic Love, Clouds",
+  "cat": "Main Job",
+  "region": "Westbrook",
+  "x": 633,
+  "y": 344,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 14,
+  "title": "The Space in Between, Lizzie's Bar",
+  "cat": "Main Job",
+  "region": "Watson",
+  "x": 438,
+  "y": 180,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 15,
+  "title": "Down on the Street, Japantown",
+  "cat": "Main Job",
+  "region": "Westbrook",
+  "x": 585,
+  "y": 367,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 16,
+  "title": "Gimme Danger, Arasaka warehouse",
+  "cat": "Main Job",
+  "region": "Watson",
+  "x": 470,
+  "y": 180,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 17,
+  "title": "Play It Safe, Arasaka parade",
+  "cat": "Main Job",
+  "region": "Westbrook",
+  "x": 617,
+  "y": 367,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 18,
+  "title": "Search and Destroy, Arasaka Tower",
+  "cat": "Main Job",
+  "region": "City Center",
+  "x": 496,
+  "y": 525,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 19,
+  "title": "Nocturne OP55N1, Embers",
+  "cat": "Main Job",
+  "region": "Westbrook",
+  "x": 569,
+  "y": 390,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 20,
+  "title": "Ghost Town, Badlands",
+  "cat": "Main Job",
+  "region": "Badlands",
+  "x": 875,
+  "y": 707,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 21,
+  "title": "Life During Wartime, Badlands",
+  "cat": "Main Job",
+  "region": "Badlands",
+  "x": 891,
+  "y": 707,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 22,
+  "title": "Transmission, Grand Imperial Mall",
+  "cat": "Main Job",
+  "region": "Pacifica",
+  "x": 434,
+  "y": 836,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 23,
+  "title": "M'ap Tann Pelen, Batty's Hotel",
+  "cat": "Main Job",
+  "region": "Pacifica",
+  "x": 450,
+  "y": 836,
+  "guide": "Main story job location.",
+  "dlc": false
+ },
+ {
+  "id": 24,
+  "title": "Dog Eat Dog, Dogtown gate",
+  "cat": "Main Job",
+  "region": "Dogtown",
+  "x": 466,
+  "y": 816,
+  "guide": "Main story job location.",
+  "dlc": true
+ },
+ {
+  "id": 25,
+  "title": "Spider and the Fly, Black Sapphire",
+  "cat": "Main Job",
+  "region": "Dogtown",
+  "x": 482,
+  "y": 816,
+  "guide": "Main story job location.",
+  "dlc": true
+ },
+ {
+  "id": 26,
+  "title": "Firestarter, stadium",
+  "cat": "Main Job",
+  "region": "Dogtown",
+  "x": 498,
+  "y": 816,
+  "guide": "Main story job location.",
+  "dlc": true
+ },
+ {
+  "id": 27,
+  "title": "The Killing Moon, NCX spaceport",
+  "cat": "Main Job",
+  "region": "Dogtown",
+  "x": 514,
+  "y": 816,
+  "guide": "Main story job location.",
+  "dlc": true
+ },
+ {
+  "id": 28,
+  "title": "Somewhat Damaged, Cynosure",
+  "cat": "Main Job",
+  "region": "Dogtown",
+  "x": 530,
+  "y": 816,
+  "guide": "Main story job location.",
+  "dlc": true
+ },
+ {
+  "id": 29,
+  "title": "Tarot: The Fool, Megabuilding H10",
+  "cat": "Tarot Card",
+  "region": "Watson",
+  "x": 430,
+  "y": 137,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 30,
+  "title": "Tarot: The Magician, Lizzie's Bar",
+  "cat": "Tarot Card",
+  "region": "Watson",
+  "x": 472,
+  "y": 170,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 31,
+  "title": "Tarot: The High Priestess, Kabuki",
+  "cat": "Tarot Card",
+  "region": "Watson",
+  "x": 434,
+  "y": 203,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 32,
+  "title": "Tarot: The Empress, Afterlife",
+  "cat": "Tarot Card",
+  "region": "Watson",
+  "x": 476,
+  "y": 150,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 33,
+  "title": "Tarot: The Emperor, Konpeki Plaza",
+  "cat": "Tarot Card",
+  "region": "Watson",
+  "x": 439,
+  "y": 183,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 34,
+  "title": "Tarot: The Hierophant, Northside",
+  "cat": "Tarot Card",
+  "region": "Watson",
+  "x": 481,
+  "y": 216,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 35,
+  "title": "Tarot: The Lovers, Japantown",
+  "cat": "Tarot Card",
+  "region": "Westbrook",
+  "x": 574,
+  "y": 350,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 36,
+  "title": "Tarot: The Chariot, Charter Hill",
+  "cat": "Tarot Card",
+  "region": "Westbrook",
+  "x": 617,
+  "y": 383,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 37,
+  "title": "Tarot: Strength, City Center",
+  "cat": "Tarot Card",
+  "region": "City Center",
+  "x": 442,
+  "y": 488,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 38,
+  "title": "Tarot: The Hermit, Heywood",
+  "cat": "Tarot Card",
+  "region": "Heywood",
+  "x": 616,
+  "y": 622,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 39,
+  "title": "Tarot: Wheel of Fortune, Pacifica",
+  "cat": "Tarot Card",
+  "region": "Pacifica",
+  "x": 401,
+  "y": 842,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 40,
+  "title": "Tarot: Justice, Santo Domingo",
+  "cat": "Tarot Card",
+  "region": "Santo Domingo",
+  "x": 706,
+  "y": 602,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 41,
+  "title": "Tarot: The Hanged Man, Badlands",
+  "cat": "Tarot Card",
+  "region": "Badlands",
+  "x": 879,
+  "y": 692,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 42,
+  "title": "Tarot: Death, North Oak",
+  "cat": "Tarot Card",
+  "region": "Westbrook",
+  "x": 630,
+  "y": 409,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 43,
+  "title": "Tarot: Temperance, Rancho Coronado",
+  "cat": "Tarot Card",
+  "region": "Santo Domingo",
+  "x": 673,
+  "y": 615,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 44,
+  "title": "Tarot: The Devil, Arasaka Tower",
+  "cat": "Tarot Card",
+  "region": "City Center",
+  "x": 498,
+  "y": 547,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 45,
+  "title": "Tarot: The Tower, Dogtown stadium",
+  "cat": "Tarot Card",
+  "region": "Dogtown",
+  "x": 495,
+  "y": 739,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": true
+ },
+ {
+  "id": 46,
+  "title": "Tarot: The Star, Badlands camp",
+  "cat": "Tarot Card",
+  "region": "Badlands",
+  "x": 930,
+  "y": 685,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 47,
+  "title": "Tarot: The Moon, Coastview",
+  "cat": "Tarot Card",
+  "region": "Pacifica",
+  "x": 419,
+  "y": 848,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 48,
+  "title": "Tarot: The Sun, Corpo Plaza",
+  "cat": "Tarot Card",
+  "region": "City Center",
+  "x": 427,
+  "y": 507,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 49,
+  "title": "Tarot: Judgement, Heywood",
+  "cat": "Tarot Card",
+  "region": "Heywood",
+  "x": 601,
+  "y": 641,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 50,
+  "title": "Tarot: The World, City Center",
+  "cat": "Tarot Card",
+  "region": "City Center",
+  "x": 432,
+  "y": 487,
+  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+  "dlc": false
+ },
+ {
+  "id": 51,
+  "title": "Cyberpsycho: Bloody Ritual, Northside",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Watson",
+  "x": 424,
+  "y": 129,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 52,
+  "title": "Cyberpsycho: Demons of War, Badlands",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Badlands",
+  "x": 893,
+  "y": 675,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 53,
+  "title": "Cyberpsycho: House on a Hill, North Oak",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Westbrook",
+  "x": 557,
+  "y": 400,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 54,
+  "title": "Cyberpsycho: Letter to Mother, Kabuki",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Watson",
+  "x": 473,
+  "y": 154,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 55,
+  "title": "Cyberpsycho: Lex Talionis, Santo Domingo",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Santo Domingo",
+  "x": 639,
+  "y": 642,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 56,
+  "title": "Cyberpsycho: Lt Mower, Watson",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Watson",
+  "x": 475,
+  "y": 137,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 57,
+  "title": "Cyberpsycho: On Deaf Ears, Badlands",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Badlands",
+  "x": 853,
+  "y": 682,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 58,
+  "title": "Cyberpsycho: Phantom of Night City, Downtown",
+  "cat": "Cyberpsycho Sighting",
+  "region": "City Center",
+  "x": 472,
+  "y": 566,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 59,
+  "title": "Cyberpsycho: Psychofan, Heywood",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Heywood",
+  "x": 559,
+  "y": 607,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 60,
+  "title": "Cyberpsycho: Second Chances, Santo Domingo",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Santo Domingo",
+  "x": 691,
+  "y": 649,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 61,
+  "title": "Cyberpsycho: Severed, Pacifica",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Pacifica",
+  "x": 384,
+  "y": 777,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 62,
+  "title": "Cyberpsycho: Six Feet Under, Badlands",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Badlands",
+  "x": 904,
+  "y": 690,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 63,
+  "title": "Cyberpsycho: Smoke on the Water, Pacifica",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Pacifica",
+  "x": 386,
+  "y": 861,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 64,
+  "title": "Cyberpsycho: The Beast in Me, Badlands",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Badlands",
+  "x": 906,
+  "y": 672,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 65,
+  "title": "Cyberpsycho: Too Little Too Late, Watson",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Watson",
+  "x": 440,
+  "y": 210,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 66,
+  "title": "Cyberpsycho: Where the Bodies Hit the Floor, Japantown",
+  "cat": "Cyberpsycho Sighting",
+  "region": "Westbrook",
+  "x": 618,
+  "y": 338,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 67,
+  "title": "Cyberpsycho: Woman of La Mancha, City Center",
+  "cat": "Cyberpsycho Sighting",
+  "region": "City Center",
+  "x": 437,
+  "y": 538,
+  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+  "dlc": false
+ },
+ {
+  "id": 68,
+  "title": "Megabuilding H10 Dataterm",
+  "cat": "Fast Travel",
+  "region": "Watson",
+  "x": 418,
+  "y": 122,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 69,
+  "title": "Lizzie's Bar Dataterm",
+  "cat": "Fast Travel",
+  "region": "Watson",
+  "x": 454,
+  "y": 147,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 70,
+  "title": "Kabuki Market Dataterm",
+  "cat": "Fast Travel",
+  "region": "Watson",
+  "x": 489,
+  "y": 171,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 71,
+  "title": "Northside Dataterm",
+  "cat": "Fast Travel",
+  "region": "Watson",
+  "x": 422,
+  "y": 196,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 72,
+  "title": "Arasaka Waterfront Dataterm",
+  "cat": "Fast Travel",
+  "region": "Watson",
+  "x": 457,
+  "y": 220,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 73,
+  "title": "Japantown Dataterm",
+  "cat": "Fast Travel",
+  "region": "Westbrook",
+  "x": 624,
+  "y": 317,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 74,
+  "title": "Charter Hill Dataterm",
+  "cat": "Fast Travel",
+  "region": "Westbrook",
+  "x": 556,
+  "y": 341,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 75,
+  "title": "North Oak Dataterm",
+  "cat": "Fast Travel",
+  "region": "Westbrook",
+  "x": 592,
+  "y": 366,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 76,
+  "title": "Corpo Plaza Dataterm",
+  "cat": "Fast Travel",
+  "region": "City Center",
+  "x": 490,
+  "y": 548,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 77,
+  "title": "Downtown Dataterm",
+  "cat": "Fast Travel",
+  "region": "City Center",
+  "x": 423,
+  "y": 573,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 78,
+  "title": "Arasaka Tower Dataterm",
+  "cat": "Fast Travel",
+  "region": "City Center",
+  "x": 458,
+  "y": 482,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 79,
+  "title": "The Glen Dataterm",
+  "cat": "Fast Travel",
+  "region": "Heywood",
+  "x": 625,
+  "y": 607,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 80,
+  "title": "Wellsprings Dataterm",
+  "cat": "Fast Travel",
+  "region": "Heywood",
+  "x": 557,
+  "y": 632,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 81,
+  "title": "Vista del Rey Dataterm",
+  "cat": "Fast Travel",
+  "region": "Heywood",
+  "x": 593,
+  "y": 656,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 82,
+  "title": "Arroyo Dataterm",
+  "cat": "Fast Travel",
+  "region": "Santo Domingo",
+  "x": 714,
+  "y": 681,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 83,
+  "title": "Rancho Coronado Dataterm",
+  "cat": "Fast Travel",
+  "region": "Santo Domingo",
+  "x": 646,
+  "y": 590,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 84,
+  "title": "Coastview Dataterm",
+  "cat": "Fast Travel",
+  "region": "Pacifica",
+  "x": 419,
+  "y": 802,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 85,
+  "title": "West Wind Estate Dataterm",
+  "cat": "Fast Travel",
+  "region": "Pacifica",
+  "x": 455,
+  "y": 826,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 86,
+  "title": "Grand Imperial Mall Dataterm",
+  "cat": "Fast Travel",
+  "region": "Pacifica",
+  "x": 388,
+  "y": 851,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 87,
+  "title": "Dogtown Gate Dataterm",
+  "cat": "Fast Travel",
+  "region": "Dogtown",
+  "x": 503,
+  "y": 717,
+  "guide": "Fast travel Dataterm.",
+  "dlc": true
+ },
+ {
+  "id": 88,
+  "title": "Stadium Dataterm",
+  "cat": "Fast Travel",
+  "region": "Dogtown",
+  "x": 538,
+  "y": 741,
+  "guide": "Fast travel Dataterm.",
+  "dlc": true
+ },
+ {
+  "id": 89,
+  "title": "Black Sapphire Dataterm",
+  "cat": "Fast Travel",
+  "region": "Dogtown",
+  "x": 471,
+  "y": 766,
+  "guide": "Fast travel Dataterm.",
+  "dlc": true
+ },
+ {
+  "id": 90,
+  "title": "Heavy Hearts Dataterm",
+  "cat": "Fast Travel",
+  "region": "Dogtown",
+  "x": 506,
+  "y": 790,
+  "guide": "Fast travel Dataterm.",
+  "dlc": true
+ },
+ {
+  "id": 91,
+  "title": "Rocky Ridge Dataterm",
+  "cat": "Fast Travel",
+  "region": "Badlands",
+  "x": 935,
+  "y": 728,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 92,
+  "title": "Sunset Motel Dataterm",
+  "cat": "Fast Travel",
+  "region": "Badlands",
+  "x": 867,
+  "y": 638,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 93,
+  "title": "Aldecaldos Camp Dataterm",
+  "cat": "Fast Travel",
+  "region": "Badlands",
+  "x": 903,
+  "y": 662,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 94,
+  "title": "Biotechnica Flats Dataterm",
+  "cat": "Fast Travel",
+  "region": "Badlands",
+  "x": 938,
+  "y": 687,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 95,
+  "title": "Border Checkpoint Dataterm",
+  "cat": "Fast Travel",
+  "region": "Badlands",
+  "x": 871,
+  "y": 711,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 96,
+  "title": "Laguna Bend Dataterm",
+  "cat": "Fast Travel",
+  "region": "Badlands",
+  "x": 906,
+  "y": 736,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 97,
+  "title": "NCX Spaceport Dataterm",
+  "cat": "Fast Travel",
+  "region": "Watson",
+  "x": 520,
+  "y": 141,
+  "guide": "Fast travel Dataterm.",
+  "dlc": false
+ },
+ {
+  "id": 98,
+  "title": "Tom's Diner",
+  "cat": "Food",
+  "region": "Watson",
+  "x": 424,
+  "y": 129,
+  "guide": "Food location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 99,
+  "title": "Kabuki food stalls",
+  "cat": "Food",
+  "region": "Watson",
+  "x": 473,
+  "y": 157,
+  "guide": "Food location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 100,
+  "title": "Japantown restaurants",
+  "cat": "Food",
+  "region": "Westbrook",
+  "x": 562,
+  "y": 371,
+  "guide": "Food location in Westbrook.",
+  "dlc": false
+ },
+ {
+  "id": 101,
+  "title": "Corpo Plaza cafes",
+  "cat": "Food",
+  "region": "City Center",
+  "x": 474,
+  "y": 557,
+  "guide": "Food location in City Center.",
+  "dlc": false
+ },
+ {
+  "id": 102,
+  "title": "El Coyote Cojo",
+  "cat": "Food",
+  "region": "Heywood",
+  "x": 563,
+  "y": 584,
+  "guide": "Food location in Heywood.",
+  "dlc": false
+ },
+ {
+  "id": 103,
+  "title": "Rancho Coronado diner",
+  "cat": "Food",
+  "region": "Santo Domingo",
+  "x": 698,
+  "y": 612,
+  "guide": "Food location in Santo Domingo.",
+  "dlc": false
+ },
+ {
+  "id": 104,
+  "title": "Pacifica food vendors",
+  "cat": "Food",
+  "region": "Pacifica",
+  "x": 393,
+  "y": 826,
+  "guide": "Food location in Pacifica.",
+  "dlc": false
+ },
+ {
+  "id": 105,
+  "title": "Dogtown market food",
+  "cat": "Food",
+  "region": "Dogtown",
+  "x": 522,
+  "y": 811,
+  "guide": "Food location in Dogtown.",
+  "dlc": true
+ },
+ {
+  "id": 106,
+  "title": "Sunset Motel diner",
+  "cat": "Food",
+  "region": "Badlands",
+  "x": 873,
+  "y": 651,
+  "guide": "Food location in Badlands.",
+  "dlc": false
+ },
+ {
+  "id": 107,
+  "title": "Afterlife bar",
+  "cat": "Food",
+  "region": "Watson",
+  "x": 500,
+  "y": 174,
+  "guide": "Food location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 108,
+  "title": "2nd Amendment, Megabuilding H10",
+  "cat": "Weapon Shop",
+  "region": "Watson",
+  "x": 424,
+  "y": 129,
+  "guide": "Weapon Shop location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 109,
+  "title": "Kabuki weapon shop",
+  "cat": "Weapon Shop",
+  "region": "Watson",
+  "x": 473,
+  "y": 157,
+  "guide": "Weapon Shop location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 110,
+  "title": "Japantown gun shop",
+  "cat": "Weapon Shop",
+  "region": "Westbrook",
+  "x": 562,
+  "y": 371,
+  "guide": "Weapon Shop location in Westbrook.",
+  "dlc": false
+ },
+ {
+  "id": 111,
+  "title": "Downtown weapon vendor",
+  "cat": "Weapon Shop",
+  "region": "City Center",
+  "x": 474,
+  "y": 557,
+  "guide": "Weapon Shop location in City Center.",
+  "dlc": false
+ },
+ {
+  "id": 112,
+  "title": "Heywood gun shop",
+  "cat": "Weapon Shop",
+  "region": "Heywood",
+  "x": 563,
+  "y": 584,
+  "guide": "Weapon Shop location in Heywood.",
+  "dlc": false
+ },
+ {
+  "id": 113,
+  "title": "Arroyo weapon shop",
+  "cat": "Weapon Shop",
+  "region": "Santo Domingo",
+  "x": 698,
+  "y": 612,
+  "guide": "Weapon Shop location in Santo Domingo.",
+  "dlc": false
+ },
+ {
+  "id": 114,
+  "title": "Pacifica weapon vendor",
+  "cat": "Weapon Shop",
+  "region": "Pacifica",
+  "x": 393,
+  "y": 826,
+  "guide": "Weapon Shop location in Pacifica.",
+  "dlc": false
+ },
+ {
+  "id": 115,
+  "title": "Dogtown weapon shop",
+  "cat": "Weapon Shop",
+  "region": "Dogtown",
+  "x": 522,
+  "y": 811,
+  "guide": "Weapon Shop location in Dogtown.",
+  "dlc": true
+ },
+ {
+  "id": 116,
+  "title": "Badlands arms dealer",
+  "cat": "Weapon Shop",
+  "region": "Badlands",
+  "x": 873,
+  "y": 651,
+  "guide": "Weapon Shop location in Badlands.",
+  "dlc": false
+ },
+ {
+  "id": 117,
+  "title": "Jig-Jig Street joytoys",
+  "cat": "Joytoy",
+  "region": "Westbrook",
+  "x": 555,
+  "y": 317,
+  "guide": "Joytoy location in Westbrook.",
+  "dlc": false
+ },
+ {
+  "id": 118,
+  "title": "Kabuki joytoys",
+  "cat": "Joytoy",
+  "region": "Watson",
+  "x": 473,
+  "y": 157,
+  "guide": "Joytoy location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 119,
+  "title": "Heywood joytoys",
+  "cat": "Joytoy",
+  "region": "Heywood",
+  "x": 556,
+  "y": 631,
+  "guide": "Joytoy location in Heywood.",
+  "dlc": false
+ },
+ {
+  "id": 120,
+  "title": "Dogtown joytoys",
+  "cat": "Joytoy",
+  "region": "Dogtown",
+  "x": 508,
+  "y": 802,
+  "guide": "Joytoy location in Dogtown.",
+  "dlc": true
+ },
+ {
+  "id": 121,
+  "title": "Northside warehouse",
+  "cat": "Undiscovered",
+  "region": "Watson",
+  "x": 424,
+  "y": 129,
+  "guide": "Undiscovered location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 122,
+  "title": "Kabuki alley cache",
+  "cat": "Undiscovered",
+  "region": "Watson",
+  "x": 473,
+  "y": 157,
+  "guide": "Undiscovered location in Watson.",
+  "dlc": false
+ },
+ {
+  "id": 123,
+  "title": "North Oak viewpoint",
+  "cat": "Undiscovered",
+  "region": "Westbrook",
+  "x": 562,
+  "y": 371,
+  "guide": "Undiscovered location in Westbrook.",
+  "dlc": false
+ },
+ {
+  "id": 124,
+  "title": "Charter Hill cache",
+  "cat": "Undiscovered",
+  "region": "Westbrook",
+  "x": 611,
+  "y": 399,
+  "guide": "Undiscovered location in Westbrook.",
+  "dlc": false
+ },
+ {
+  "id": 125,
+  "title": "Downtown rooftop",
+  "cat": "Undiscovered",
+  "region": "City Center",
+  "x": 432,
+  "y": 484,
+  "guide": "Undiscovered location in City Center.",
+  "dlc": false
+ },
+ {
+  "id": 126,
+  "title": "Corpo Plaza cache",
+  "cat": "Undiscovered",
+  "region": "City Center",
+  "x": 481,
+  "y": 511,
+  "guide": "Undiscovered location in City Center.",
+  "dlc": false
+ },
+ {
+  "id": 127,
+  "title": "Vista del Rey cache",
+  "cat": "Undiscovered",
+  "region": "Heywood",
+  "x": 570,
+  "y": 639,
+  "guide": "Undiscovered location in Heywood.",
+  "dlc": false
+ },
+ {
+  "id": 128,
+  "title": "Arroyo junkyard",
+  "cat": "Undiscovered",
+  "region": "Santo Domingo",
+  "x": 704,
+  "y": 667,
+  "guide": "Undiscovered location in Santo Domingo.",
+  "dlc": false
+ },
+ {
+  "id": 129,
+  "title": "Rancho Coronado cache",
+  "cat": "Undiscovered",
+  "region": "Santo Domingo",
+  "x": 662,
+  "y": 593,
+  "guide": "Undiscovered location in Santo Domingo.",
+  "dlc": false
+ },
+ {
+  "id": 130,
+  "title": "Coastview ruins",
+  "cat": "Undiscovered",
+  "region": "Pacifica",
+  "x": 449,
+  "y": 808,
+  "guide": "Undiscovered location in Pacifica.",
+  "dlc": false
+ },
+ {
+  "id": 131,
+  "title": "West Wind Estate cache",
+  "cat": "Undiscovered",
+  "region": "Pacifica",
+  "x": 407,
+  "y": 835,
+  "guide": "Undiscovered location in Pacifica.",
+  "dlc": false
+ },
+ {
+  "id": 132,
+  "title": "Dogtown airdrop site",
+  "cat": "Undiscovered",
+  "region": "Dogtown",
+  "x": 536,
+  "y": 819,
+  "guide": "Undiscovered location in Dogtown.",
+  "dlc": true
+ },
+ {
+  "id": 133,
+  "title": "Dogtown cache",
+  "cat": "Undiscovered",
+  "region": "Dogtown",
+  "x": 494,
+  "y": 746,
+  "guide": "Undiscovered location in Dogtown.",
+  "dlc": true
+ },
+ {
+  "id": 134,
+  "title": "Rocky Ridge cache",
+  "cat": "Undiscovered",
+  "region": "Badlands",
+  "x": 936,
+  "y": 687,
+  "guide": "Undiscovered location in Badlands.",
+  "dlc": false
+ },
+ {
+  "id": 135,
+  "title": "Laguna Bend cache",
+  "cat": "Undiscovered",
+  "region": "Badlands",
+  "x": 894,
+  "y": 714,
+  "guide": "Undiscovered location in Badlands.",
+  "dlc": false
+ },
+ {
+  "id": 136,
+  "title": "Red Peaks viewpoint",
+  "cat": "Undiscovered",
+  "region": "Badlands",
+  "x": 851,
+  "y": 641,
+  "guide": "Undiscovered location in Badlands.",
+  "dlc": false
+ },
+ {
+  "id": 137,
+  "title": "Airdrop, Dogtown stadium",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 458,
+  "y": 727,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 138,
+  "title": "Airdrop, Terra Cognita",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 500,
+  "y": 760,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 139,
+  "title": "Airdrop, Longshore Stacks",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 463,
+  "y": 793,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 140,
+  "title": "Airdrop, Dogtown gate",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 505,
+  "y": 740,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 141,
+  "title": "Vehicle contract, Dogtown",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 467,
+  "y": 773,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 142,
+  "title": "Relic terminal, Dogtown",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 509,
+  "y": 806,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 143,
+  "title": "Cynosure cache",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 472,
+  "y": 753,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 144,
+  "title": "Black Sapphire cache",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 514,
+  "y": 786,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 145,
+  "title": "Heavy Hearts cache",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 476,
+  "y": 733,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 146,
+  "title": "Hansen cache, stadium",
+  "cat": "Agent Saboteur",
+  "region": "Dogtown",
+  "x": 519,
+  "y": 766,
+  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+  "dlc": true
+ },
+ {
+  "id": 147,
+  "title": "Hideo Kojima, Konpeki Plaza bar",
+  "cat": "Easter Egg",
+  "region": "Watson",
+  "x": 430,
+  "y": 137,
+  "guide": "Death Stranding creator cameo during The Heist.",
+  "dlc": false
+ },
+ {
+  "id": 148,
+  "title": "Death Stranding BB pod, NCPD lab",
+  "cat": "Easter Egg",
+  "region": "Heywood",
+  "x": 588,
+  "y": 602,
+  "guide": "BB pod in River job The Hunt.",
+  "dlc": false
+ },
+ {
+  "id": 149,
+  "title": "Portal GLaDOS Delamain cab, Coastview",
+  "cat": "Easter Egg",
+  "region": "Pacifica",
+  "x": 445,
+  "y": 808,
+  "guide": "Epistrophy Coastview cab, cake jokes.",
+  "dlc": false
+ },
+ {
+  "id": 150,
+  "title": "Blade Runner Batty's Hotel",
+  "cat": "Easter Egg",
+  "region": "Pacifica",
+  "x": 398,
+  "y": 826,
+  "guide": "Roy Batty hotel, origami sign.",
+  "dlc": false
+ },
+ {
+  "id": 151,
+  "title": "Blade Runner dove, Advocet Hotel roof",
+  "cat": "Easter Egg",
+  "region": "Heywood",
+  "x": 608,
+  "y": 658,
+  "guide": "Tears in rain rooftop tableau, Vista del Rey.",
+  "dlc": false
+ },
+ {
+  "id": 152,
+  "title": "Fallout Bunker 101, Badlands",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 857,
+  "y": 648,
+  "guide": "Vault 101 role-players near Border Checkpoint.",
+  "dlc": false
+ },
+ {
+  "id": 153,
+  "title": "GTA Grove Street, Rancho Coronado",
+  "cat": "Easter Egg",
+  "region": "Santo Domingo",
+  "x": 679,
+  "y": 609,
+  "guide": "Grove Street cul-de-sac.",
+  "dlc": false
+ },
+ {
+  "id": 154,
+  "title": "GTA train mission bodies, Badlands",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 923,
+  "y": 685,
+  "guide": "All you had to do was follow the damn train.",
+  "dlc": false
+ },
+ {
+  "id": 155,
+  "title": "Demolition Man three seashells, V apartment",
+  "cat": "Easter Egg",
+  "region": "Watson",
+  "x": 455,
+  "y": 200,
+  "guide": "Three seashells by toilet.",
+  "dlc": false
+ },
+ {
+  "id": 156,
+  "title": "Pondsmith Street, Japantown",
+  "cat": "Easter Egg",
+  "region": "Westbrook",
+  "x": 619,
+  "y": 406,
+  "guide": "Mike Pondsmith creator street.",
+  "dlc": false
+ },
+ {
+  "id": 157,
+  "title": "The Office, Afterlife",
+  "cat": "Easter Egg",
+  "region": "Watson",
+  "x": 441,
+  "y": 151,
+  "guide": "Dennis, Haruyoshi office homage.",
+  "dlc": false
+ },
+ {
+  "id": 158,
+  "title": "Akira Kusanagi bike, Japantown",
+  "cat": "Easter Egg",
+  "region": "Westbrook",
+  "x": 605,
+  "y": 357,
+  "guide": "Kaneda bike, Wakako vendor.",
+  "dlc": false
+ },
+ {
+  "id": 159,
+  "title": "Batmobile container, Badlands tunnel",
+  "cat": "Easter Egg",
+  "region": "Badlands",
+  "x": 929,
+  "y": 692,
+  "guide": "Hidden vehicle north of Sunset Motel.",
+  "dlc": false
+ },
+ {
+  "id": 160,
+  "title": "Mad Max War Rig, Santo Domingo",
+  "cat": "Easter Egg",
+  "region": "Santo Domingo",
+  "x": 671,
+  "y": 654,
+  "guide": "War Rig, Technica area.",
+  "dlc": false
+ },
+ {
+  "id": 161,
+  "title": "Witcher magazine, Arasaka office",
+  "cat": "Easter Egg",
+  "region": "City Center",
+  "x": 488,
+  "y": 485,
+  "guide": "Corpo lifepath desk drawer.",
+  "dlc": false
+ }
+]
