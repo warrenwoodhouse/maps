@@ -1,5 +1,11 @@
 <!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cyberpunk 2077 Interactive Map - Maps - Warren Woodhouse</title><meta name="description" content="Cyberpunk 2077 Night City interactive map, Phantom Liberty Dogtown, tarot cards, cyberpsychos, Easter Eggs, filters, search, offline.">
+<link rel="preload" as="image" href="map.webp" type="image/webp">
+<!-- PiNgStR page loader plugin: warrenwoodhouse/pingstr -->
+<!-- author: Warren Woodhouse -->
+<!-- notes: Speeds up the loading process of a website -->
+<!-- warrenwoodhouse.blogspot.com/pingstr -->
+<script type="text/javascript">(function() { (function(){function c(a){this.t={};this.tick=function(a,c,b){var d=void 0!=b?b:(new Date).getTime();this.t[a]=[d,c];if(void 0==b)try{window.console.timeStamp("CSI/"+a)}catch(e){}};this.tick("start",null,a)}var a;window.performance&&(a=window.performance.timing);var h=a?new c(a.responseStart):new c;window.jstiming={Timer:c,load:h};if(a){var b=a.navigationStart,e=a.responseStart;0<b&&e>=b&&(window.jstiming.srt=e-b)}if(a){var d=window.jstiming.load;0<b&&e>=b&&(d.tick("_wtsrt",void 0,b),d.tick("wtsrt_","_wtsrt",e),d.tick("tbsd_","wtsrt_"))}try{a=null,window.chrome&&window.chrome.csi&&(a=Math.floor(window.chrome.csi().pageT),d&&0<b&&(d.tick("_tbnd",void 0,window.chrome.csi().startE),d.tick("tbnd_","_tbnd",b))),null==a&&window.gtbExternal&&(a=window.gtbExternal.pageT()),null==a&&window.external&&(a=window.external.pageT,d&&0<b&&(d.tick("_tbnd",void 0,window.external.startE),d.tick("tbnd_","_tbnd",b))),a&&(window.jstiming.pt=a)}catch(k){}})();window.tickAboveFold=function(c){var a=0;if(c.offsetParent){do a+=c.offsetTop;while(c=c.offsetParent)}c=a;750>=c&&window.jstiming.load.tick("aft")};var f=!1;function g(){f||(f=!0,window.jstiming.load.tick("firstScrollTime"))}window.addEventListener?window.addEventListener("scroll",g,!1):window.attachEvent("onscroll",g);})();</script>
 <link rel="icon" href="favicon.ico"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#fcee0a">
 <link rel="stylesheet" href="assets/leaflet.css"><style>
 *{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#fff;font-family:system-ui,sans-serif}
@@ -38,7 +44,7 @@ var activeCats=params.get('filters')?params.get('filters').split(',').filter(Boo
 function syncUrl(){var p=new URLSearchParams(location.search);p.delete('region');p.delete('pin');p.delete('marker');if(regionFilter)p.set('district',districtSlug(regionFilter));else p.delete('district');if(dlcOnly)p.set('dlc','phantomliberty');else p.delete('dlc');var q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:'')+location.hash)}
 var cats=[...new Set(markers.map(m=>m.cat))].sort();if(!activeCats)activeCats=cats.slice();
 var H=954,W=1000,map=L.map('map',{crs:L.CRS.Simple,minZoom:-2,maxZoom:3,zoomSnap:.25});
-var bounds=[[0,0],[H,W]];L.imageOverlay('map.png',bounds).addTo(map);map.fitBounds(bounds);map.setMaxBounds(bounds);
+var bounds=[[0,0],[H,W]];L.imageOverlay('map.webp',bounds).addTo(map);map.fitBounds(bounds);map.setMaxBounds(bounds);
 map.attributionControl.setPrefix('Map by Warren Woodhouse');
 function latlng(m){return [H-m.y/1000*H,m.x]}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}

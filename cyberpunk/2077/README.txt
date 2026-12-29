@@ -12,10 +12,11 @@ District links show that district only, normal link shows every district in its 
   ?district=watson  Watson (36 markers)
   ?district=westbrook  Westbrook (21 markers)
 Phantom Liberty: ?dlc=phantomliberty
-Images: cyberpunk/2077/map.png logo.png favicon.png favicon.ico preview.png icon-*.png
+Images: cyberpunk/2077/map.webp logo.png favicon.png favicon.ico preview.png icon-*.png
 Header logo: plugins/header/logos/logos-cyberpunk2077.png in maps repository.
 
 Expanded 29 Dec 2026: 501 markers, 23 categories including Side Job, Gig, NCPD Scanner Hustle, Ripperdoc, Clothing Shop, Bar, Apartment, Metro Station, Vehicle, Iconic Weapon, Hidden Gem, Landmark. District ?district= and Phantom Liberty ?dlc=phantomliberty filters retained. Positions approximate.
 
 Full coverage expansion 29 Dec 2026: 1033 markers. Hidden Gems expanded to district totals, plus Courier Stash, Loot Stash, Airdrop, Loot Shard, Vending Machine, Minor Collectible, Relic Terminal and Arcade Machine categories from public guides and wiki coverage. Micro-pin placement is approximate by district and sub-area, labelled in every popup; no bulk MapGenie or Piggyback data copied.
 Marker share links use ?marker=category-number (e.g. ?marker=mainjob-1). Old ?pin=<number> links still work.
+Map image is HQ WebP (map.webp, quality 95) replacing the 15 MB map.png for faster loading. PiNgStR page loader plugin (warrenwoodhouse/pingstr) included in the page head with a map.webp preload.
