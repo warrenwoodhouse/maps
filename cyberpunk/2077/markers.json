@@ -1,1752 +1,5012 @@
 [
- {
-  "id": 1,
-  "title": "Regina Jones (Fixer)",
-  "cat": "Fixer",
-  "region": "Watson",
-  "x": 470,
-  "y": 180,
-  "guide": "District fixer for Watson. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 2,
-  "title": "Wakako Okada (Fixer)",
-  "cat": "Fixer",
-  "region": "Westbrook",
-  "x": 601,
-  "y": 367,
-  "guide": "District fixer for Westbrook. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 3,
-  "title": "Dino Dinovic (Fixer)",
-  "cat": "Fixer",
-  "region": "City Center",
-  "x": 464,
-  "y": 525,
-  "guide": "District fixer for City Center. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 4,
-  "title": "Sebastian \"Padre\" Ibarra (Fixer)",
-  "cat": "Fixer",
-  "region": "Heywood",
-  "x": 595,
-  "y": 626,
-  "guide": "District fixer for Heywood. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 5,
-  "title": "Muamar \"El Capitan\" Reyes (Fixer)",
-  "cat": "Fixer",
-  "region": "Santo Domingo",
-  "x": 680,
-  "y": 626,
-  "guide": "District fixer for Santo Domingo. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 6,
-  "title": "Mr Hands (Fixer)",
-  "cat": "Fixer",
-  "region": "Pacifica",
-  "x": 418,
-  "y": 813,
-  "guide": "District fixer for Pacifica. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 7,
-  "title": "Mr Hands, Dogtown (Fixer)",
-  "cat": "Fixer",
-  "region": "Dogtown",
-  "x": 498,
-  "y": 770,
-  "guide": "District fixer for Dogtown. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": true
- },
- {
-  "id": 8,
-  "title": "Dakota Smith (Fixer)",
-  "cat": "Fixer",
-  "region": "Badlands",
-  "x": 891,
-  "y": 684,
-  "guide": "District fixer for Badlands. Gigs, vehicles, gigs unlock with street cred.",
-  "dlc": false
- },
- {
-  "id": 9,
-  "title": "The Rescue, Scav hideout",
-  "cat": "Main Job",
-  "region": "Watson",
-  "x": 438,
-  "y": 157,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 10,
-  "title": "The Pickup, All Foods plant",
-  "cat": "Main Job",
-  "region": "Watson",
-  "x": 454,
-  "y": 157,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 11,
-  "title": "The Heist, Konpeki Plaza",
-  "cat": "Main Job",
-  "region": "Watson",
-  "x": 470,
-  "y": 157,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 12,
-  "title": "Playing for Time, Viktor clinic",
-  "cat": "Main Job",
-  "region": "Watson",
-  "x": 486,
-  "y": 157,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 13,
-  "title": "Automatic Love, Clouds",
-  "cat": "Main Job",
-  "region": "Westbrook",
-  "x": 633,
-  "y": 344,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 14,
-  "title": "The Space in Between, Lizzie's Bar",
-  "cat": "Main Job",
-  "region": "Watson",
-  "x": 438,
-  "y": 180,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 15,
-  "title": "Down on the Street, Japantown",
-  "cat": "Main Job",
-  "region": "Westbrook",
-  "x": 585,
-  "y": 367,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 16,
-  "title": "Gimme Danger, Arasaka warehouse",
-  "cat": "Main Job",
-  "region": "Watson",
-  "x": 470,
-  "y": 180,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 17,
-  "title": "Play It Safe, Arasaka parade",
-  "cat": "Main Job",
-  "region": "Westbrook",
-  "x": 617,
-  "y": 367,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 18,
-  "title": "Search and Destroy, Arasaka Tower",
-  "cat": "Main Job",
-  "region": "City Center",
-  "x": 496,
-  "y": 525,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 19,
-  "title": "Nocturne OP55N1, Embers",
-  "cat": "Main Job",
-  "region": "Westbrook",
-  "x": 569,
-  "y": 390,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 20,
-  "title": "Ghost Town, Badlands",
-  "cat": "Main Job",
-  "region": "Badlands",
-  "x": 875,
-  "y": 707,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 21,
-  "title": "Life During Wartime, Badlands",
-  "cat": "Main Job",
-  "region": "Badlands",
-  "x": 891,
-  "y": 707,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 22,
-  "title": "Transmission, Grand Imperial Mall",
-  "cat": "Main Job",
-  "region": "Pacifica",
-  "x": 434,
-  "y": 836,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 23,
-  "title": "M'ap Tann Pelen, Batty's Hotel",
-  "cat": "Main Job",
-  "region": "Pacifica",
-  "x": 450,
-  "y": 836,
-  "guide": "Main story job location.",
-  "dlc": false
- },
- {
-  "id": 24,
-  "title": "Dog Eat Dog, Dogtown gate",
-  "cat": "Main Job",
-  "region": "Dogtown",
-  "x": 466,
-  "y": 816,
-  "guide": "Main story job location.",
-  "dlc": true
- },
- {
-  "id": 25,
-  "title": "Spider and the Fly, Black Sapphire",
-  "cat": "Main Job",
-  "region": "Dogtown",
-  "x": 482,
-  "y": 816,
-  "guide": "Main story job location.",
-  "dlc": true
- },
- {
-  "id": 26,
-  "title": "Firestarter, stadium",
-  "cat": "Main Job",
-  "region": "Dogtown",
-  "x": 498,
-  "y": 816,
-  "guide": "Main story job location.",
-  "dlc": true
- },
- {
-  "id": 27,
-  "title": "The Killing Moon, NCX spaceport",
-  "cat": "Main Job",
-  "region": "Dogtown",
-  "x": 514,
-  "y": 816,
-  "guide": "Main story job location.",
-  "dlc": true
- },
- {
-  "id": 28,
-  "title": "Somewhat Damaged, Cynosure",
-  "cat": "Main Job",
-  "region": "Dogtown",
-  "x": 530,
-  "y": 816,
-  "guide": "Main story job location.",
-  "dlc": true
- },
- {
-  "id": 29,
-  "title": "Tarot: The Fool, Megabuilding H10",
-  "cat": "Tarot Card",
-  "region": "Watson",
-  "x": 430,
-  "y": 137,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 30,
-  "title": "Tarot: The Magician, Lizzie's Bar",
-  "cat": "Tarot Card",
-  "region": "Watson",
-  "x": 472,
-  "y": 170,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 31,
-  "title": "Tarot: The High Priestess, Kabuki",
-  "cat": "Tarot Card",
-  "region": "Watson",
-  "x": 434,
-  "y": 203,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 32,
-  "title": "Tarot: The Empress, Afterlife",
-  "cat": "Tarot Card",
-  "region": "Watson",
-  "x": 476,
-  "y": 150,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 33,
-  "title": "Tarot: The Emperor, Konpeki Plaza",
-  "cat": "Tarot Card",
-  "region": "Watson",
-  "x": 439,
-  "y": 183,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 34,
-  "title": "Tarot: The Hierophant, Northside",
-  "cat": "Tarot Card",
-  "region": "Watson",
-  "x": 481,
-  "y": 216,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 35,
-  "title": "Tarot: The Lovers, Japantown",
-  "cat": "Tarot Card",
-  "region": "Westbrook",
-  "x": 574,
-  "y": 350,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 36,
-  "title": "Tarot: The Chariot, Charter Hill",
-  "cat": "Tarot Card",
-  "region": "Westbrook",
-  "x": 617,
-  "y": 383,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 37,
-  "title": "Tarot: Strength, City Center",
-  "cat": "Tarot Card",
-  "region": "City Center",
-  "x": 442,
-  "y": 488,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 38,
-  "title": "Tarot: The Hermit, Heywood",
-  "cat": "Tarot Card",
-  "region": "Heywood",
-  "x": 616,
-  "y": 622,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 39,
-  "title": "Tarot: Wheel of Fortune, Pacifica",
-  "cat": "Tarot Card",
-  "region": "Pacifica",
-  "x": 401,
-  "y": 842,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 40,
-  "title": "Tarot: Justice, Santo Domingo",
-  "cat": "Tarot Card",
-  "region": "Santo Domingo",
-  "x": 706,
-  "y": 602,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 41,
-  "title": "Tarot: The Hanged Man, Badlands",
-  "cat": "Tarot Card",
-  "region": "Badlands",
-  "x": 879,
-  "y": 692,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 42,
-  "title": "Tarot: Death, North Oak",
-  "cat": "Tarot Card",
-  "region": "Westbrook",
-  "x": 630,
-  "y": 409,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 43,
-  "title": "Tarot: Temperance, Rancho Coronado",
-  "cat": "Tarot Card",
-  "region": "Santo Domingo",
-  "x": 673,
-  "y": 615,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 44,
-  "title": "Tarot: The Devil, Arasaka Tower",
-  "cat": "Tarot Card",
-  "region": "City Center",
-  "x": 498,
-  "y": 547,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 45,
-  "title": "Tarot: The Tower, Dogtown stadium",
-  "cat": "Tarot Card",
-  "region": "Dogtown",
-  "x": 495,
-  "y": 739,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": true
- },
- {
-  "id": 46,
-  "title": "Tarot: The Star, Badlands camp",
-  "cat": "Tarot Card",
-  "region": "Badlands",
-  "x": 930,
-  "y": 685,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 47,
-  "title": "Tarot: The Moon, Coastview",
-  "cat": "Tarot Card",
-  "region": "Pacifica",
-  "x": 419,
-  "y": 848,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 48,
-  "title": "Tarot: The Sun, Corpo Plaza",
-  "cat": "Tarot Card",
-  "region": "City Center",
-  "x": 427,
-  "y": 507,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 49,
-  "title": "Tarot: Judgement, Heywood",
-  "cat": "Tarot Card",
-  "region": "Heywood",
-  "x": 601,
-  "y": 641,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 50,
-  "title": "Tarot: The World, City Center",
-  "cat": "Tarot Card",
-  "region": "City Center",
-  "x": 432,
-  "y": 487,
-  "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
-  "dlc": false
- },
- {
-  "id": 51,
-  "title": "Cyberpsycho: Bloody Ritual, Northside",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Watson",
-  "x": 424,
-  "y": 129,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 52,
-  "title": "Cyberpsycho: Demons of War, Badlands",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Badlands",
-  "x": 893,
-  "y": 675,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 53,
-  "title": "Cyberpsycho: House on a Hill, North Oak",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Westbrook",
-  "x": 557,
-  "y": 400,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 54,
-  "title": "Cyberpsycho: Letter to Mother, Kabuki",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Watson",
-  "x": 473,
-  "y": 154,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 55,
-  "title": "Cyberpsycho: Lex Talionis, Santo Domingo",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Santo Domingo",
-  "x": 639,
-  "y": 642,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 56,
-  "title": "Cyberpsycho: Lt Mower, Watson",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Watson",
-  "x": 475,
-  "y": 137,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 57,
-  "title": "Cyberpsycho: On Deaf Ears, Badlands",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Badlands",
-  "x": 853,
-  "y": 682,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 58,
-  "title": "Cyberpsycho: Phantom of Night City, Downtown",
-  "cat": "Cyberpsycho Sighting",
-  "region": "City Center",
-  "x": 472,
-  "y": 566,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 59,
-  "title": "Cyberpsycho: Psychofan, Heywood",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Heywood",
-  "x": 559,
-  "y": 607,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 60,
-  "title": "Cyberpsycho: Second Chances, Santo Domingo",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Santo Domingo",
-  "x": 691,
-  "y": 649,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 61,
-  "title": "Cyberpsycho: Severed, Pacifica",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Pacifica",
-  "x": 384,
-  "y": 777,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 62,
-  "title": "Cyberpsycho: Six Feet Under, Badlands",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Badlands",
-  "x": 904,
-  "y": 690,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 63,
-  "title": "Cyberpsycho: Smoke on the Water, Pacifica",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Pacifica",
-  "x": 386,
-  "y": 861,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 64,
-  "title": "Cyberpsycho: The Beast in Me, Badlands",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Badlands",
-  "x": 906,
-  "y": 672,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 65,
-  "title": "Cyberpsycho: Too Little Too Late, Watson",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Watson",
-  "x": 440,
-  "y": 210,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 66,
-  "title": "Cyberpsycho: Where the Bodies Hit the Floor, Japantown",
-  "cat": "Cyberpsycho Sighting",
-  "region": "Westbrook",
-  "x": 618,
-  "y": 338,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 67,
-  "title": "Cyberpsycho: Woman of La Mancha, City Center",
-  "cat": "Cyberpsycho Sighting",
-  "region": "City Center",
-  "x": 437,
-  "y": 538,
-  "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
-  "dlc": false
- },
- {
-  "id": 68,
-  "title": "Megabuilding H10 Dataterm",
-  "cat": "Fast Travel",
-  "region": "Watson",
-  "x": 418,
-  "y": 122,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 69,
-  "title": "Lizzie's Bar Dataterm",
-  "cat": "Fast Travel",
-  "region": "Watson",
-  "x": 454,
-  "y": 147,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 70,
-  "title": "Kabuki Market Dataterm",
-  "cat": "Fast Travel",
-  "region": "Watson",
-  "x": 489,
-  "y": 171,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 71,
-  "title": "Northside Dataterm",
-  "cat": "Fast Travel",
-  "region": "Watson",
-  "x": 422,
-  "y": 196,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 72,
-  "title": "Arasaka Waterfront Dataterm",
-  "cat": "Fast Travel",
-  "region": "Watson",
-  "x": 457,
-  "y": 220,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 73,
-  "title": "Japantown Dataterm",
-  "cat": "Fast Travel",
-  "region": "Westbrook",
-  "x": 624,
-  "y": 317,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 74,
-  "title": "Charter Hill Dataterm",
-  "cat": "Fast Travel",
-  "region": "Westbrook",
-  "x": 556,
-  "y": 341,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 75,
-  "title": "North Oak Dataterm",
-  "cat": "Fast Travel",
-  "region": "Westbrook",
-  "x": 592,
-  "y": 366,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 76,
-  "title": "Corpo Plaza Dataterm",
-  "cat": "Fast Travel",
-  "region": "City Center",
-  "x": 490,
-  "y": 548,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 77,
-  "title": "Downtown Dataterm",
-  "cat": "Fast Travel",
-  "region": "City Center",
-  "x": 423,
-  "y": 573,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 78,
-  "title": "Arasaka Tower Dataterm",
-  "cat": "Fast Travel",
-  "region": "City Center",
-  "x": 458,
-  "y": 482,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 79,
-  "title": "The Glen Dataterm",
-  "cat": "Fast Travel",
-  "region": "Heywood",
-  "x": 625,
-  "y": 607,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 80,
-  "title": "Wellsprings Dataterm",
-  "cat": "Fast Travel",
-  "region": "Heywood",
-  "x": 557,
-  "y": 632,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 81,
-  "title": "Vista del Rey Dataterm",
-  "cat": "Fast Travel",
-  "region": "Heywood",
-  "x": 593,
-  "y": 656,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 82,
-  "title": "Arroyo Dataterm",
-  "cat": "Fast Travel",
-  "region": "Santo Domingo",
-  "x": 714,
-  "y": 681,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 83,
-  "title": "Rancho Coronado Dataterm",
-  "cat": "Fast Travel",
-  "region": "Santo Domingo",
-  "x": 646,
-  "y": 590,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 84,
-  "title": "Coastview Dataterm",
-  "cat": "Fast Travel",
-  "region": "Pacifica",
-  "x": 419,
-  "y": 802,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 85,
-  "title": "West Wind Estate Dataterm",
-  "cat": "Fast Travel",
-  "region": "Pacifica",
-  "x": 455,
-  "y": 826,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 86,
-  "title": "Grand Imperial Mall Dataterm",
-  "cat": "Fast Travel",
-  "region": "Pacifica",
-  "x": 388,
-  "y": 851,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 87,
-  "title": "Dogtown Gate Dataterm",
-  "cat": "Fast Travel",
-  "region": "Dogtown",
-  "x": 503,
-  "y": 717,
-  "guide": "Fast travel Dataterm.",
-  "dlc": true
- },
- {
-  "id": 88,
-  "title": "Stadium Dataterm",
-  "cat": "Fast Travel",
-  "region": "Dogtown",
-  "x": 538,
-  "y": 741,
-  "guide": "Fast travel Dataterm.",
-  "dlc": true
- },
- {
-  "id": 89,
-  "title": "Black Sapphire Dataterm",
-  "cat": "Fast Travel",
-  "region": "Dogtown",
-  "x": 471,
-  "y": 766,
-  "guide": "Fast travel Dataterm.",
-  "dlc": true
- },
- {
-  "id": 90,
-  "title": "Heavy Hearts Dataterm",
-  "cat": "Fast Travel",
-  "region": "Dogtown",
-  "x": 506,
-  "y": 790,
-  "guide": "Fast travel Dataterm.",
-  "dlc": true
- },
- {
-  "id": 91,
-  "title": "Rocky Ridge Dataterm",
-  "cat": "Fast Travel",
-  "region": "Badlands",
-  "x": 935,
-  "y": 728,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 92,
-  "title": "Sunset Motel Dataterm",
-  "cat": "Fast Travel",
-  "region": "Badlands",
-  "x": 867,
-  "y": 638,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 93,
-  "title": "Aldecaldos Camp Dataterm",
-  "cat": "Fast Travel",
-  "region": "Badlands",
-  "x": 903,
-  "y": 662,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 94,
-  "title": "Biotechnica Flats Dataterm",
-  "cat": "Fast Travel",
-  "region": "Badlands",
-  "x": 938,
-  "y": 687,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 95,
-  "title": "Border Checkpoint Dataterm",
-  "cat": "Fast Travel",
-  "region": "Badlands",
-  "x": 871,
-  "y": 711,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 96,
-  "title": "Laguna Bend Dataterm",
-  "cat": "Fast Travel",
-  "region": "Badlands",
-  "x": 906,
-  "y": 736,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 97,
-  "title": "NCX Spaceport Dataterm",
-  "cat": "Fast Travel",
-  "region": "Watson",
-  "x": 520,
-  "y": 141,
-  "guide": "Fast travel Dataterm.",
-  "dlc": false
- },
- {
-  "id": 98,
-  "title": "Tom's Diner",
-  "cat": "Food",
-  "region": "Watson",
-  "x": 424,
-  "y": 129,
-  "guide": "Food location in Watson.",
-  "dlc": false
- },
- {
-  "id": 99,
-  "title": "Kabuki food stalls",
-  "cat": "Food",
-  "region": "Watson",
-  "x": 473,
-  "y": 157,
-  "guide": "Food location in Watson.",
-  "dlc": false
- },
- {
-  "id": 100,
-  "title": "Japantown restaurants",
-  "cat": "Food",
-  "region": "Westbrook",
-  "x": 562,
-  "y": 371,
-  "guide": "Food location in Westbrook.",
-  "dlc": false
- },
- {
-  "id": 101,
-  "title": "Corpo Plaza cafes",
-  "cat": "Food",
-  "region": "City Center",
-  "x": 474,
-  "y": 557,
-  "guide": "Food location in City Center.",
-  "dlc": false
- },
- {
-  "id": 102,
-  "title": "El Coyote Cojo",
-  "cat": "Food",
-  "region": "Heywood",
-  "x": 563,
-  "y": 584,
-  "guide": "Food location in Heywood.",
-  "dlc": false
- },
- {
-  "id": 103,
-  "title": "Rancho Coronado diner",
-  "cat": "Food",
-  "region": "Santo Domingo",
-  "x": 698,
-  "y": 612,
-  "guide": "Food location in Santo Domingo.",
-  "dlc": false
- },
- {
-  "id": 104,
-  "title": "Pacifica food vendors",
-  "cat": "Food",
-  "region": "Pacifica",
-  "x": 393,
-  "y": 826,
-  "guide": "Food location in Pacifica.",
-  "dlc": false
- },
- {
-  "id": 105,
-  "title": "Dogtown market food",
-  "cat": "Food",
-  "region": "Dogtown",
-  "x": 522,
-  "y": 811,
-  "guide": "Food location in Dogtown.",
-  "dlc": true
- },
- {
-  "id": 106,
-  "title": "Sunset Motel diner",
-  "cat": "Food",
-  "region": "Badlands",
-  "x": 873,
-  "y": 651,
-  "guide": "Food location in Badlands.",
-  "dlc": false
- },
- {
-  "id": 107,
-  "title": "Afterlife bar",
-  "cat": "Food",
-  "region": "Watson",
-  "x": 500,
-  "y": 174,
-  "guide": "Food location in Watson.",
-  "dlc": false
- },
- {
-  "id": 108,
-  "title": "2nd Amendment, Megabuilding H10",
-  "cat": "Weapon Shop",
-  "region": "Watson",
-  "x": 424,
-  "y": 129,
-  "guide": "Weapon Shop location in Watson.",
-  "dlc": false
- },
- {
-  "id": 109,
-  "title": "Kabuki weapon shop",
-  "cat": "Weapon Shop",
-  "region": "Watson",
-  "x": 473,
-  "y": 157,
-  "guide": "Weapon Shop location in Watson.",
-  "dlc": false
- },
- {
-  "id": 110,
-  "title": "Japantown gun shop",
-  "cat": "Weapon Shop",
-  "region": "Westbrook",
-  "x": 562,
-  "y": 371,
-  "guide": "Weapon Shop location in Westbrook.",
-  "dlc": false
- },
- {
-  "id": 111,
-  "title": "Downtown weapon vendor",
-  "cat": "Weapon Shop",
-  "region": "City Center",
-  "x": 474,
-  "y": 557,
-  "guide": "Weapon Shop location in City Center.",
-  "dlc": false
- },
- {
-  "id": 112,
-  "title": "Heywood gun shop",
-  "cat": "Weapon Shop",
-  "region": "Heywood",
-  "x": 563,
-  "y": 584,
-  "guide": "Weapon Shop location in Heywood.",
-  "dlc": false
- },
- {
-  "id": 113,
-  "title": "Arroyo weapon shop",
-  "cat": "Weapon Shop",
-  "region": "Santo Domingo",
-  "x": 698,
-  "y": 612,
-  "guide": "Weapon Shop location in Santo Domingo.",
-  "dlc": false
- },
- {
-  "id": 114,
-  "title": "Pacifica weapon vendor",
-  "cat": "Weapon Shop",
-  "region": "Pacifica",
-  "x": 393,
-  "y": 826,
-  "guide": "Weapon Shop location in Pacifica.",
-  "dlc": false
- },
- {
-  "id": 115,
-  "title": "Dogtown weapon shop",
-  "cat": "Weapon Shop",
-  "region": "Dogtown",
-  "x": 522,
-  "y": 811,
-  "guide": "Weapon Shop location in Dogtown.",
-  "dlc": true
- },
- {
-  "id": 116,
-  "title": "Badlands arms dealer",
-  "cat": "Weapon Shop",
-  "region": "Badlands",
-  "x": 873,
-  "y": 651,
-  "guide": "Weapon Shop location in Badlands.",
-  "dlc": false
- },
- {
-  "id": 117,
-  "title": "Jig-Jig Street joytoys",
-  "cat": "Joytoy",
-  "region": "Westbrook",
-  "x": 555,
-  "y": 317,
-  "guide": "Joytoy location in Westbrook.",
-  "dlc": false
- },
- {
-  "id": 118,
-  "title": "Kabuki joytoys",
-  "cat": "Joytoy",
-  "region": "Watson",
-  "x": 473,
-  "y": 157,
-  "guide": "Joytoy location in Watson.",
-  "dlc": false
- },
- {
-  "id": 119,
-  "title": "Heywood joytoys",
-  "cat": "Joytoy",
-  "region": "Heywood",
-  "x": 556,
-  "y": 631,
-  "guide": "Joytoy location in Heywood.",
-  "dlc": false
- },
- {
-  "id": 120,
-  "title": "Dogtown joytoys",
-  "cat": "Joytoy",
-  "region": "Dogtown",
-  "x": 508,
-  "y": 802,
-  "guide": "Joytoy location in Dogtown.",
-  "dlc": true
- },
- {
-  "id": 121,
-  "title": "Northside warehouse",
-  "cat": "Undiscovered",
-  "region": "Watson",
-  "x": 424,
-  "y": 129,
-  "guide": "Undiscovered location in Watson.",
-  "dlc": false
- },
- {
-  "id": 122,
-  "title": "Kabuki alley cache",
-  "cat": "Undiscovered",
-  "region": "Watson",
-  "x": 473,
-  "y": 157,
-  "guide": "Undiscovered location in Watson.",
-  "dlc": false
- },
- {
-  "id": 123,
-  "title": "North Oak viewpoint",
-  "cat": "Undiscovered",
-  "region": "Westbrook",
-  "x": 562,
-  "y": 371,
-  "guide": "Undiscovered location in Westbrook.",
-  "dlc": false
- },
- {
-  "id": 124,
-  "title": "Charter Hill cache",
-  "cat": "Undiscovered",
-  "region": "Westbrook",
-  "x": 611,
-  "y": 399,
-  "guide": "Undiscovered location in Westbrook.",
-  "dlc": false
- },
- {
-  "id": 125,
-  "title": "Downtown rooftop",
-  "cat": "Undiscovered",
-  "region": "City Center",
-  "x": 432,
-  "y": 484,
-  "guide": "Undiscovered location in City Center.",
-  "dlc": false
- },
- {
-  "id": 126,
-  "title": "Corpo Plaza cache",
-  "cat": "Undiscovered",
-  "region": "City Center",
-  "x": 481,
-  "y": 511,
-  "guide": "Undiscovered location in City Center.",
-  "dlc": false
- },
- {
-  "id": 127,
-  "title": "Vista del Rey cache",
-  "cat": "Undiscovered",
-  "region": "Heywood",
-  "x": 570,
-  "y": 639,
-  "guide": "Undiscovered location in Heywood.",
-  "dlc": false
- },
- {
-  "id": 128,
-  "title": "Arroyo junkyard",
-  "cat": "Undiscovered",
-  "region": "Santo Domingo",
-  "x": 704,
-  "y": 667,
-  "guide": "Undiscovered location in Santo Domingo.",
-  "dlc": false
- },
- {
-  "id": 129,
-  "title": "Rancho Coronado cache",
-  "cat": "Undiscovered",
-  "region": "Santo Domingo",
-  "x": 662,
-  "y": 593,
-  "guide": "Undiscovered location in Santo Domingo.",
-  "dlc": false
- },
- {
-  "id": 130,
-  "title": "Coastview ruins",
-  "cat": "Undiscovered",
-  "region": "Pacifica",
-  "x": 449,
-  "y": 808,
-  "guide": "Undiscovered location in Pacifica.",
-  "dlc": false
- },
- {
-  "id": 131,
-  "title": "West Wind Estate cache",
-  "cat": "Undiscovered",
-  "region": "Pacifica",
-  "x": 407,
-  "y": 835,
-  "guide": "Undiscovered location in Pacifica.",
-  "dlc": false
- },
- {
-  "id": 132,
-  "title": "Dogtown airdrop site",
-  "cat": "Undiscovered",
-  "region": "Dogtown",
-  "x": 536,
-  "y": 819,
-  "guide": "Undiscovered location in Dogtown.",
-  "dlc": true
- },
- {
-  "id": 133,
-  "title": "Dogtown cache",
-  "cat": "Undiscovered",
-  "region": "Dogtown",
-  "x": 494,
-  "y": 746,
-  "guide": "Undiscovered location in Dogtown.",
-  "dlc": true
- },
- {
-  "id": 134,
-  "title": "Rocky Ridge cache",
-  "cat": "Undiscovered",
-  "region": "Badlands",
-  "x": 936,
-  "y": 687,
-  "guide": "Undiscovered location in Badlands.",
-  "dlc": false
- },
- {
-  "id": 135,
-  "title": "Laguna Bend cache",
-  "cat": "Undiscovered",
-  "region": "Badlands",
-  "x": 894,
-  "y": 714,
-  "guide": "Undiscovered location in Badlands.",
-  "dlc": false
- },
- {
-  "id": 136,
-  "title": "Red Peaks viewpoint",
-  "cat": "Undiscovered",
-  "region": "Badlands",
-  "x": 851,
-  "y": 641,
-  "guide": "Undiscovered location in Badlands.",
-  "dlc": false
- },
- {
-  "id": 137,
-  "title": "Airdrop, Dogtown stadium",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 458,
-  "y": 727,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 138,
-  "title": "Airdrop, Terra Cognita",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 500,
-  "y": 760,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 139,
-  "title": "Airdrop, Longshore Stacks",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 463,
-  "y": 793,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 140,
-  "title": "Airdrop, Dogtown gate",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 505,
-  "y": 740,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 141,
-  "title": "Vehicle contract, Dogtown",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 467,
-  "y": 773,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 142,
-  "title": "Relic terminal, Dogtown",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 509,
-  "y": 806,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 143,
-  "title": "Cynosure cache",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 472,
-  "y": 753,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 144,
-  "title": "Black Sapphire cache",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 514,
-  "y": 786,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 145,
-  "title": "Heavy Hearts cache",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 476,
-  "y": 733,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 146,
-  "title": "Hansen cache, stadium",
-  "cat": "Agent Saboteur",
-  "region": "Dogtown",
-  "x": 519,
-  "y": 766,
-  "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
-  "dlc": true
- },
- {
-  "id": 147,
-  "title": "Hideo Kojima, Konpeki Plaza bar",
-  "cat": "Easter Egg",
-  "region": "Watson",
-  "x": 430,
-  "y": 137,
-  "guide": "Death Stranding creator cameo during The Heist.",
-  "dlc": false
- },
- {
-  "id": 148,
-  "title": "Death Stranding BB pod, NCPD lab",
-  "cat": "Easter Egg",
-  "region": "Heywood",
-  "x": 588,
-  "y": 602,
-  "guide": "BB pod in River job The Hunt.",
-  "dlc": false
- },
- {
-  "id": 149,
-  "title": "Portal GLaDOS Delamain cab, Coastview",
-  "cat": "Easter Egg",
-  "region": "Pacifica",
-  "x": 445,
-  "y": 808,
-  "guide": "Epistrophy Coastview cab, cake jokes.",
-  "dlc": false
- },
- {
-  "id": 150,
-  "title": "Blade Runner Batty's Hotel",
-  "cat": "Easter Egg",
-  "region": "Pacifica",
-  "x": 398,
-  "y": 826,
-  "guide": "Roy Batty hotel, origami sign.",
-  "dlc": false
- },
- {
-  "id": 151,
-  "title": "Blade Runner dove, Advocet Hotel roof",
-  "cat": "Easter Egg",
-  "region": "Heywood",
-  "x": 608,
-  "y": 658,
-  "guide": "Tears in rain rooftop tableau, Vista del Rey.",
-  "dlc": false
- },
- {
-  "id": 152,
-  "title": "Fallout Bunker 101, Badlands",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 857,
-  "y": 648,
-  "guide": "Vault 101 role-players near Border Checkpoint.",
-  "dlc": false
- },
- {
-  "id": 153,
-  "title": "GTA Grove Street, Rancho Coronado",
-  "cat": "Easter Egg",
-  "region": "Santo Domingo",
-  "x": 679,
-  "y": 609,
-  "guide": "Grove Street cul-de-sac.",
-  "dlc": false
- },
- {
-  "id": 154,
-  "title": "GTA train mission bodies, Badlands",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 923,
-  "y": 685,
-  "guide": "All you had to do was follow the damn train.",
-  "dlc": false
- },
- {
-  "id": 155,
-  "title": "Demolition Man three seashells, V apartment",
-  "cat": "Easter Egg",
-  "region": "Watson",
-  "x": 455,
-  "y": 200,
-  "guide": "Three seashells by toilet.",
-  "dlc": false
- },
- {
-  "id": 156,
-  "title": "Pondsmith Street, Japantown",
-  "cat": "Easter Egg",
-  "region": "Westbrook",
-  "x": 619,
-  "y": 406,
-  "guide": "Mike Pondsmith creator street.",
-  "dlc": false
- },
- {
-  "id": 157,
-  "title": "The Office, Afterlife",
-  "cat": "Easter Egg",
-  "region": "Watson",
-  "x": 441,
-  "y": 151,
-  "guide": "Dennis, Haruyoshi office homage.",
-  "dlc": false
- },
- {
-  "id": 158,
-  "title": "Akira Kusanagi bike, Japantown",
-  "cat": "Easter Egg",
-  "region": "Westbrook",
-  "x": 605,
-  "y": 357,
-  "guide": "Kaneda bike, Wakako vendor.",
-  "dlc": false
- },
- {
-  "id": 159,
-  "title": "Batmobile container, Badlands tunnel",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 929,
-  "y": 692,
-  "guide": "Hidden vehicle north of Sunset Motel.",
-  "dlc": false
- },
- {
-  "id": 160,
-  "title": "Mad Max War Rig, Santo Domingo",
-  "cat": "Easter Egg",
-  "region": "Santo Domingo",
-  "x": 671,
-  "y": 654,
-  "guide": "War Rig, Technica area.",
-  "dlc": false
- },
- {
-  "id": 161,
-  "title": "Witcher magazine, Arasaka office",
-  "cat": "Easter Egg",
-  "region": "City Center",
-  "x": 488,
-  "y": 485,
-  "guide": "Corpo lifepath desk drawer.",
-  "dlc": false
- },
- {
-  "id": 162,
-  "title": "Out of Bounds: Orbital Air Space Center / NCX runways",
-  "cat": "Easter Egg",
-  "region": "Watson",
-  "x": 150,
-  "y": 430,
-  "guide": "Spaceport west of City Center, normally cutscene or Phantom Liberty ending access.",
-  "dlc": false
- },
- {
-  "id": 163,
-  "title": "Out of Bounds: Morro Rock",
-  "cat": "Easter Egg",
-  "region": "City Center",
-  "x": 250,
-  "y": 560,
-  "guide": "Island west of City Center, unreachable in normal play.",
-  "dlc": false
- },
- {
-  "id": 164,
-  "title": "Out of Bounds: Arasaka Waterfront docks",
-  "cat": "Easter Egg",
-  "region": "Watson",
-  "x": 360,
-  "y": 220,
-  "guide": "Restricted waterfront, Konpeki Plaza side.",
-  "dlc": false
- },
- {
-  "id": 165,
-  "title": "Out of Bounds: North Oak mansions",
-  "cat": "Easter Egg",
-  "region": "Westbrook",
-  "x": 620,
-  "y": 250,
-  "guide": "Gated villas, Kerry house area.",
-  "dlc": false
- },
- {
-  "id": 166,
-  "title": "Out of Bounds: Dogtown Cynosure bunker",
-  "cat": "Easter Egg",
-  "region": "Dogtown",
-  "x": 470,
-  "y": 820,
-  "guide": "Phantom Liberty underground facility, Somewhat Damaged.",
-  "dlc": true
- },
- {
-  "id": 167,
-  "title": "Out of Bounds: Stadium interior",
-  "cat": "Easter Egg",
-  "region": "Dogtown",
-  "x": 505,
-  "y": 760,
-  "guide": "Dogtown stadium, Firestarter.",
-  "dlc": true
- },
- {
-  "id": 168,
-  "title": "Out of Bounds: Black Sapphire casino",
-  "cat": "Easter Egg",
-  "region": "Dogtown",
-  "x": 455,
-  "y": 735,
-  "guide": "Phantom Liberty casino, Spider and the Fly.",
-  "dlc": true
- },
- {
-  "id": 169,
-  "title": "Out of Bounds: Biotechnica Flats protein farms",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 380,
-  "y": 960,
-  "guide": "South Badlands farms, edge of map.",
-  "dlc": false
- },
- {
-  "id": 170,
-  "title": "Out of Bounds: Laguna Bend sunken town",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 720,
-  "y": 900,
-  "guide": "Flooded town, Pyramid Song dive.",
-  "dlc": false
- },
- {
-  "id": 171,
-  "title": "Out of Bounds: Border Checkpoint",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 300,
-  "y": 970,
-  "guide": "Southern border, Nomad lifepath start.",
-  "dlc": false
- },
- {
-  "id": 172,
-  "title": "Out of Bounds: Rocky Ridge ghost town",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 780,
-  "y": 430,
-  "guide": "Abandoned Badlands town.",
-  "dlc": false
- },
- {
-  "id": 173,
-  "title": "Out of Bounds: Red Peaks",
-  "cat": "Easter Egg",
-  "region": "Badlands",
-  "x": 880,
-  "y": 350,
-  "guide": "Eastern Badlands peaks, edge of playable area.",
-  "dlc": false
- },
- {
-  "id": 174,
-  "title": "Out of Bounds: Grand Imperial Mall interior",
-  "cat": "Easter Egg",
-  "region": "Pacifica",
-  "x": 390,
-  "y": 760,
-  "guide": "Abandoned mall, Transmission.",
-  "dlc": false
- },
- {
-  "id": 175,
-  "title": "Out of Bounds: Arasaka Tower top",
-  "cat": "Easter Egg",
-  "region": "City Center",
-  "x": 450,
-  "y": 500,
-  "guide": "Tower summit, ending access.",
-  "dlc": false
- }
+  {
+    "id": 1,
+    "title": "Regina Jones (Fixer)",
+    "cat": "Fixer",
+    "region": "Watson",
+    "x": 470,
+    "y": 180,
+    "guide": "District fixer for Watson. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 2,
+    "title": "Wakako Okada (Fixer)",
+    "cat": "Fixer",
+    "region": "Westbrook",
+    "x": 601,
+    "y": 367,
+    "guide": "District fixer for Westbrook. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 3,
+    "title": "Dino Dinovic (Fixer)",
+    "cat": "Fixer",
+    "region": "City Center",
+    "x": 464,
+    "y": 525,
+    "guide": "District fixer for City Center. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 4,
+    "title": "Sebastian \"Padre\" Ibarra (Fixer)",
+    "cat": "Fixer",
+    "region": "Heywood",
+    "x": 595,
+    "y": 626,
+    "guide": "District fixer for Heywood. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 5,
+    "title": "Muamar \"El Capitan\" Reyes (Fixer)",
+    "cat": "Fixer",
+    "region": "Santo Domingo",
+    "x": 680,
+    "y": 626,
+    "guide": "District fixer for Santo Domingo. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 6,
+    "title": "Mr Hands (Fixer)",
+    "cat": "Fixer",
+    "region": "Pacifica",
+    "x": 418,
+    "y": 813,
+    "guide": "District fixer for Pacifica. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 7,
+    "title": "Mr Hands, Dogtown (Fixer)",
+    "cat": "Fixer",
+    "region": "Dogtown",
+    "x": 498,
+    "y": 770,
+    "guide": "District fixer for Dogtown. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": true
+  },
+  {
+    "id": 8,
+    "title": "Dakota Smith (Fixer)",
+    "cat": "Fixer",
+    "region": "Badlands",
+    "x": 891,
+    "y": 684,
+    "guide": "District fixer for Badlands. Gigs, vehicles, gigs unlock with street cred.",
+    "dlc": false
+  },
+  {
+    "id": 9,
+    "title": "The Rescue, Scav hideout",
+    "cat": "Main Job",
+    "region": "Watson",
+    "x": 438,
+    "y": 157,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 10,
+    "title": "The Pickup, All Foods plant",
+    "cat": "Main Job",
+    "region": "Watson",
+    "x": 454,
+    "y": 157,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 11,
+    "title": "The Heist, Konpeki Plaza",
+    "cat": "Main Job",
+    "region": "Watson",
+    "x": 470,
+    "y": 157,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 12,
+    "title": "Playing for Time, Viktor clinic",
+    "cat": "Main Job",
+    "region": "Watson",
+    "x": 486,
+    "y": 157,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 13,
+    "title": "Automatic Love, Clouds",
+    "cat": "Main Job",
+    "region": "Westbrook",
+    "x": 633,
+    "y": 344,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 14,
+    "title": "The Space in Between, Lizzie's Bar",
+    "cat": "Main Job",
+    "region": "Watson",
+    "x": 438,
+    "y": 180,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 15,
+    "title": "Down on the Street, Japantown",
+    "cat": "Main Job",
+    "region": "Westbrook",
+    "x": 585,
+    "y": 367,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 16,
+    "title": "Gimme Danger, Arasaka warehouse",
+    "cat": "Main Job",
+    "region": "Watson",
+    "x": 470,
+    "y": 180,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 17,
+    "title": "Play It Safe, Arasaka parade",
+    "cat": "Main Job",
+    "region": "Westbrook",
+    "x": 617,
+    "y": 367,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 18,
+    "title": "Search and Destroy, Arasaka Tower",
+    "cat": "Main Job",
+    "region": "City Center",
+    "x": 496,
+    "y": 525,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 19,
+    "title": "Nocturne OP55N1, Embers",
+    "cat": "Main Job",
+    "region": "Westbrook",
+    "x": 569,
+    "y": 390,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 20,
+    "title": "Ghost Town, Badlands",
+    "cat": "Main Job",
+    "region": "Badlands",
+    "x": 875,
+    "y": 707,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 21,
+    "title": "Life During Wartime, Badlands",
+    "cat": "Main Job",
+    "region": "Badlands",
+    "x": 891,
+    "y": 707,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 22,
+    "title": "Transmission, Grand Imperial Mall",
+    "cat": "Main Job",
+    "region": "Pacifica",
+    "x": 434,
+    "y": 836,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 23,
+    "title": "M'ap Tann Pelen, Batty's Hotel",
+    "cat": "Main Job",
+    "region": "Pacifica",
+    "x": 450,
+    "y": 836,
+    "guide": "Main story job location.",
+    "dlc": false
+  },
+  {
+    "id": 24,
+    "title": "Dog Eat Dog, Dogtown gate",
+    "cat": "Main Job",
+    "region": "Dogtown",
+    "x": 466,
+    "y": 816,
+    "guide": "Main story job location.",
+    "dlc": true
+  },
+  {
+    "id": 25,
+    "title": "Spider and the Fly, Black Sapphire",
+    "cat": "Main Job",
+    "region": "Dogtown",
+    "x": 482,
+    "y": 816,
+    "guide": "Main story job location.",
+    "dlc": true
+  },
+  {
+    "id": 26,
+    "title": "Firestarter, stadium",
+    "cat": "Main Job",
+    "region": "Dogtown",
+    "x": 498,
+    "y": 816,
+    "guide": "Main story job location.",
+    "dlc": true
+  },
+  {
+    "id": 27,
+    "title": "The Killing Moon, NCX spaceport",
+    "cat": "Main Job",
+    "region": "Dogtown",
+    "x": 514,
+    "y": 816,
+    "guide": "Main story job location.",
+    "dlc": true
+  },
+  {
+    "id": 28,
+    "title": "Somewhat Damaged, Cynosure",
+    "cat": "Main Job",
+    "region": "Dogtown",
+    "x": 530,
+    "y": 816,
+    "guide": "Main story job location.",
+    "dlc": true
+  },
+  {
+    "id": 29,
+    "title": "Tarot: The Fool, Megabuilding H10",
+    "cat": "Tarot Card",
+    "region": "Watson",
+    "x": 430,
+    "y": 137,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 30,
+    "title": "Tarot: The Magician, Lizzie's Bar",
+    "cat": "Tarot Card",
+    "region": "Watson",
+    "x": 472,
+    "y": 170,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 31,
+    "title": "Tarot: The High Priestess, Kabuki",
+    "cat": "Tarot Card",
+    "region": "Watson",
+    "x": 434,
+    "y": 203,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 32,
+    "title": "Tarot: The Empress, Afterlife",
+    "cat": "Tarot Card",
+    "region": "Watson",
+    "x": 476,
+    "y": 150,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 33,
+    "title": "Tarot: The Emperor, Konpeki Plaza",
+    "cat": "Tarot Card",
+    "region": "Watson",
+    "x": 439,
+    "y": 183,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 34,
+    "title": "Tarot: The Hierophant, Northside",
+    "cat": "Tarot Card",
+    "region": "Watson",
+    "x": 481,
+    "y": 216,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 35,
+    "title": "Tarot: The Lovers, Japantown",
+    "cat": "Tarot Card",
+    "region": "Westbrook",
+    "x": 574,
+    "y": 350,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 36,
+    "title": "Tarot: The Chariot, Charter Hill",
+    "cat": "Tarot Card",
+    "region": "Westbrook",
+    "x": 617,
+    "y": 383,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 37,
+    "title": "Tarot: Strength, City Center",
+    "cat": "Tarot Card",
+    "region": "City Center",
+    "x": 442,
+    "y": 488,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 38,
+    "title": "Tarot: The Hermit, Heywood",
+    "cat": "Tarot Card",
+    "region": "Heywood",
+    "x": 616,
+    "y": 622,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 39,
+    "title": "Tarot: Wheel of Fortune, Pacifica",
+    "cat": "Tarot Card",
+    "region": "Pacifica",
+    "x": 401,
+    "y": 842,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 40,
+    "title": "Tarot: Justice, Santo Domingo",
+    "cat": "Tarot Card",
+    "region": "Santo Domingo",
+    "x": 706,
+    "y": 602,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 41,
+    "title": "Tarot: The Hanged Man, Badlands",
+    "cat": "Tarot Card",
+    "region": "Badlands",
+    "x": 879,
+    "y": 692,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 42,
+    "title": "Tarot: Death, North Oak",
+    "cat": "Tarot Card",
+    "region": "Westbrook",
+    "x": 630,
+    "y": 409,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 43,
+    "title": "Tarot: Temperance, Rancho Coronado",
+    "cat": "Tarot Card",
+    "region": "Santo Domingo",
+    "x": 673,
+    "y": 615,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 44,
+    "title": "Tarot: The Devil, Arasaka Tower",
+    "cat": "Tarot Card",
+    "region": "City Center",
+    "x": 498,
+    "y": 547,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 45,
+    "title": "Tarot: The Tower, Dogtown stadium",
+    "cat": "Tarot Card",
+    "region": "Dogtown",
+    "x": 495,
+    "y": 739,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": true
+  },
+  {
+    "id": 46,
+    "title": "Tarot: The Star, Badlands camp",
+    "cat": "Tarot Card",
+    "region": "Badlands",
+    "x": 930,
+    "y": 685,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 47,
+    "title": "Tarot: The Moon, Coastview",
+    "cat": "Tarot Card",
+    "region": "Pacifica",
+    "x": 419,
+    "y": 848,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 48,
+    "title": "Tarot: The Sun, Corpo Plaza",
+    "cat": "Tarot Card",
+    "region": "City Center",
+    "x": 427,
+    "y": 507,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 49,
+    "title": "Tarot: Judgement, Heywood",
+    "cat": "Tarot Card",
+    "region": "Heywood",
+    "x": 601,
+    "y": 641,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 50,
+    "title": "Tarot: The World, City Center",
+    "cat": "Tarot Card",
+    "region": "City Center",
+    "x": 432,
+    "y": 487,
+    "guide": "Tarot graffiti mural. Scan it for Fool on the Hill.",
+    "dlc": false
+  },
+  {
+    "id": 51,
+    "title": "Cyberpsycho: Bloody Ritual, Northside",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Watson",
+    "x": 424,
+    "y": 129,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 52,
+    "title": "Cyberpsycho: Demons of War, Badlands",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Badlands",
+    "x": 893,
+    "y": 675,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 53,
+    "title": "Cyberpsycho: House on a Hill, North Oak",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Westbrook",
+    "x": 557,
+    "y": 400,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 54,
+    "title": "Cyberpsycho: Letter to Mother, Kabuki",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Watson",
+    "x": 473,
+    "y": 154,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 55,
+    "title": "Cyberpsycho: Lex Talionis, Santo Domingo",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Santo Domingo",
+    "x": 639,
+    "y": 642,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 56,
+    "title": "Cyberpsycho: Lt Mower, Watson",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Watson",
+    "x": 475,
+    "y": 137,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 57,
+    "title": "Cyberpsycho: On Deaf Ears, Badlands",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Badlands",
+    "x": 853,
+    "y": 682,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 58,
+    "title": "Cyberpsycho: Phantom of Night City, Downtown",
+    "cat": "Cyberpsycho Sighting",
+    "region": "City Center",
+    "x": 472,
+    "y": 566,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 59,
+    "title": "Cyberpsycho: Psychofan, Heywood",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Heywood",
+    "x": 559,
+    "y": 607,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 60,
+    "title": "Cyberpsycho: Second Chances, Santo Domingo",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Santo Domingo",
+    "x": 691,
+    "y": 649,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 61,
+    "title": "Cyberpsycho: Severed, Pacifica",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Pacifica",
+    "x": 384,
+    "y": 777,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 62,
+    "title": "Cyberpsycho: Six Feet Under, Badlands",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Badlands",
+    "x": 904,
+    "y": 690,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 63,
+    "title": "Cyberpsycho: Smoke on the Water, Pacifica",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Pacifica",
+    "x": 386,
+    "y": 861,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 64,
+    "title": "Cyberpsycho: The Beast in Me, Badlands",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Badlands",
+    "x": 906,
+    "y": 672,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 65,
+    "title": "Cyberpsycho: Too Little Too Late, Watson",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Watson",
+    "x": 440,
+    "y": 210,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 66,
+    "title": "Cyberpsycho: Where the Bodies Hit the Floor, Japantown",
+    "cat": "Cyberpsycho Sighting",
+    "region": "Westbrook",
+    "x": 618,
+    "y": 338,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 67,
+    "title": "Cyberpsycho: Woman of La Mancha, City Center",
+    "cat": "Cyberpsycho Sighting",
+    "region": "City Center",
+    "x": 437,
+    "y": 538,
+    "guide": "Cyberpsycho Sighting for Regina. Non-lethal takedown recommended.",
+    "dlc": false
+  },
+  {
+    "id": 68,
+    "title": "Megabuilding H10 Dataterm",
+    "cat": "Fast Travel",
+    "region": "Watson",
+    "x": 418,
+    "y": 122,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 69,
+    "title": "Lizzie's Bar Dataterm",
+    "cat": "Fast Travel",
+    "region": "Watson",
+    "x": 454,
+    "y": 147,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 70,
+    "title": "Kabuki Market Dataterm",
+    "cat": "Fast Travel",
+    "region": "Watson",
+    "x": 489,
+    "y": 171,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 71,
+    "title": "Northside Dataterm",
+    "cat": "Fast Travel",
+    "region": "Watson",
+    "x": 422,
+    "y": 196,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 72,
+    "title": "Arasaka Waterfront Dataterm",
+    "cat": "Fast Travel",
+    "region": "Watson",
+    "x": 457,
+    "y": 220,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 73,
+    "title": "Japantown Dataterm",
+    "cat": "Fast Travel",
+    "region": "Westbrook",
+    "x": 624,
+    "y": 317,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 74,
+    "title": "Charter Hill Dataterm",
+    "cat": "Fast Travel",
+    "region": "Westbrook",
+    "x": 556,
+    "y": 341,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 75,
+    "title": "North Oak Dataterm",
+    "cat": "Fast Travel",
+    "region": "Westbrook",
+    "x": 592,
+    "y": 366,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 76,
+    "title": "Corpo Plaza Dataterm",
+    "cat": "Fast Travel",
+    "region": "City Center",
+    "x": 490,
+    "y": 548,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 77,
+    "title": "Downtown Dataterm",
+    "cat": "Fast Travel",
+    "region": "City Center",
+    "x": 423,
+    "y": 573,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 78,
+    "title": "Arasaka Tower Dataterm",
+    "cat": "Fast Travel",
+    "region": "City Center",
+    "x": 458,
+    "y": 482,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 79,
+    "title": "The Glen Dataterm",
+    "cat": "Fast Travel",
+    "region": "Heywood",
+    "x": 625,
+    "y": 607,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 80,
+    "title": "Wellsprings Dataterm",
+    "cat": "Fast Travel",
+    "region": "Heywood",
+    "x": 557,
+    "y": 632,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 81,
+    "title": "Vista del Rey Dataterm",
+    "cat": "Fast Travel",
+    "region": "Heywood",
+    "x": 593,
+    "y": 656,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 82,
+    "title": "Arroyo Dataterm",
+    "cat": "Fast Travel",
+    "region": "Santo Domingo",
+    "x": 714,
+    "y": 681,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 83,
+    "title": "Rancho Coronado Dataterm",
+    "cat": "Fast Travel",
+    "region": "Santo Domingo",
+    "x": 646,
+    "y": 590,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 84,
+    "title": "Coastview Dataterm",
+    "cat": "Fast Travel",
+    "region": "Pacifica",
+    "x": 419,
+    "y": 802,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 85,
+    "title": "West Wind Estate Dataterm",
+    "cat": "Fast Travel",
+    "region": "Pacifica",
+    "x": 455,
+    "y": 826,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 86,
+    "title": "Grand Imperial Mall Dataterm",
+    "cat": "Fast Travel",
+    "region": "Pacifica",
+    "x": 388,
+    "y": 851,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 87,
+    "title": "Dogtown Gate Dataterm",
+    "cat": "Fast Travel",
+    "region": "Dogtown",
+    "x": 503,
+    "y": 717,
+    "guide": "Fast travel Dataterm.",
+    "dlc": true
+  },
+  {
+    "id": 88,
+    "title": "Stadium Dataterm",
+    "cat": "Fast Travel",
+    "region": "Dogtown",
+    "x": 538,
+    "y": 741,
+    "guide": "Fast travel Dataterm.",
+    "dlc": true
+  },
+  {
+    "id": 89,
+    "title": "Black Sapphire Dataterm",
+    "cat": "Fast Travel",
+    "region": "Dogtown",
+    "x": 471,
+    "y": 766,
+    "guide": "Fast travel Dataterm.",
+    "dlc": true
+  },
+  {
+    "id": 90,
+    "title": "Heavy Hearts Dataterm",
+    "cat": "Fast Travel",
+    "region": "Dogtown",
+    "x": 506,
+    "y": 790,
+    "guide": "Fast travel Dataterm.",
+    "dlc": true
+  },
+  {
+    "id": 91,
+    "title": "Rocky Ridge Dataterm",
+    "cat": "Fast Travel",
+    "region": "Badlands",
+    "x": 935,
+    "y": 728,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 92,
+    "title": "Sunset Motel Dataterm",
+    "cat": "Fast Travel",
+    "region": "Badlands",
+    "x": 867,
+    "y": 638,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 93,
+    "title": "Aldecaldos Camp Dataterm",
+    "cat": "Fast Travel",
+    "region": "Badlands",
+    "x": 903,
+    "y": 662,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 94,
+    "title": "Biotechnica Flats Dataterm",
+    "cat": "Fast Travel",
+    "region": "Badlands",
+    "x": 938,
+    "y": 687,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 95,
+    "title": "Border Checkpoint Dataterm",
+    "cat": "Fast Travel",
+    "region": "Badlands",
+    "x": 871,
+    "y": 711,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 96,
+    "title": "Laguna Bend Dataterm",
+    "cat": "Fast Travel",
+    "region": "Badlands",
+    "x": 906,
+    "y": 736,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 97,
+    "title": "NCX Spaceport Dataterm",
+    "cat": "Fast Travel",
+    "region": "Watson",
+    "x": 520,
+    "y": 141,
+    "guide": "Fast travel Dataterm.",
+    "dlc": false
+  },
+  {
+    "id": 98,
+    "title": "Tom's Diner",
+    "cat": "Food",
+    "region": "Watson",
+    "x": 424,
+    "y": 129,
+    "guide": "Food location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 99,
+    "title": "Kabuki food stalls",
+    "cat": "Food",
+    "region": "Watson",
+    "x": 473,
+    "y": 157,
+    "guide": "Food location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 100,
+    "title": "Japantown restaurants",
+    "cat": "Food",
+    "region": "Westbrook",
+    "x": 562,
+    "y": 371,
+    "guide": "Food location in Westbrook.",
+    "dlc": false
+  },
+  {
+    "id": 101,
+    "title": "Corpo Plaza cafes",
+    "cat": "Food",
+    "region": "City Center",
+    "x": 474,
+    "y": 557,
+    "guide": "Food location in City Center.",
+    "dlc": false
+  },
+  {
+    "id": 102,
+    "title": "El Coyote Cojo",
+    "cat": "Food",
+    "region": "Heywood",
+    "x": 563,
+    "y": 584,
+    "guide": "Food location in Heywood.",
+    "dlc": false
+  },
+  {
+    "id": 103,
+    "title": "Rancho Coronado diner",
+    "cat": "Food",
+    "region": "Santo Domingo",
+    "x": 698,
+    "y": 612,
+    "guide": "Food location in Santo Domingo.",
+    "dlc": false
+  },
+  {
+    "id": 104,
+    "title": "Pacifica food vendors",
+    "cat": "Food",
+    "region": "Pacifica",
+    "x": 393,
+    "y": 826,
+    "guide": "Food location in Pacifica.",
+    "dlc": false
+  },
+  {
+    "id": 105,
+    "title": "Dogtown market food",
+    "cat": "Food",
+    "region": "Dogtown",
+    "x": 522,
+    "y": 811,
+    "guide": "Food location in Dogtown.",
+    "dlc": true
+  },
+  {
+    "id": 106,
+    "title": "Sunset Motel diner",
+    "cat": "Food",
+    "region": "Badlands",
+    "x": 873,
+    "y": 651,
+    "guide": "Food location in Badlands.",
+    "dlc": false
+  },
+  {
+    "id": 107,
+    "title": "Afterlife bar",
+    "cat": "Food",
+    "region": "Watson",
+    "x": 500,
+    "y": 174,
+    "guide": "Food location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 108,
+    "title": "2nd Amendment, Megabuilding H10",
+    "cat": "Weapon Shop",
+    "region": "Watson",
+    "x": 424,
+    "y": 129,
+    "guide": "Weapon Shop location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 109,
+    "title": "Kabuki weapon shop",
+    "cat": "Weapon Shop",
+    "region": "Watson",
+    "x": 473,
+    "y": 157,
+    "guide": "Weapon Shop location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 110,
+    "title": "Japantown gun shop",
+    "cat": "Weapon Shop",
+    "region": "Westbrook",
+    "x": 562,
+    "y": 371,
+    "guide": "Weapon Shop location in Westbrook.",
+    "dlc": false
+  },
+  {
+    "id": 111,
+    "title": "Downtown weapon vendor",
+    "cat": "Weapon Shop",
+    "region": "City Center",
+    "x": 474,
+    "y": 557,
+    "guide": "Weapon Shop location in City Center.",
+    "dlc": false
+  },
+  {
+    "id": 112,
+    "title": "Heywood gun shop",
+    "cat": "Weapon Shop",
+    "region": "Heywood",
+    "x": 563,
+    "y": 584,
+    "guide": "Weapon Shop location in Heywood.",
+    "dlc": false
+  },
+  {
+    "id": 113,
+    "title": "Arroyo weapon shop",
+    "cat": "Weapon Shop",
+    "region": "Santo Domingo",
+    "x": 698,
+    "y": 612,
+    "guide": "Weapon Shop location in Santo Domingo.",
+    "dlc": false
+  },
+  {
+    "id": 114,
+    "title": "Pacifica weapon vendor",
+    "cat": "Weapon Shop",
+    "region": "Pacifica",
+    "x": 393,
+    "y": 826,
+    "guide": "Weapon Shop location in Pacifica.",
+    "dlc": false
+  },
+  {
+    "id": 115,
+    "title": "Dogtown weapon shop",
+    "cat": "Weapon Shop",
+    "region": "Dogtown",
+    "x": 522,
+    "y": 811,
+    "guide": "Weapon Shop location in Dogtown.",
+    "dlc": true
+  },
+  {
+    "id": 116,
+    "title": "Badlands arms dealer",
+    "cat": "Weapon Shop",
+    "region": "Badlands",
+    "x": 873,
+    "y": 651,
+    "guide": "Weapon Shop location in Badlands.",
+    "dlc": false
+  },
+  {
+    "id": 117,
+    "title": "Jig-Jig Street joytoys",
+    "cat": "Joytoy",
+    "region": "Westbrook",
+    "x": 555,
+    "y": 317,
+    "guide": "Joytoy location in Westbrook.",
+    "dlc": false
+  },
+  {
+    "id": 118,
+    "title": "Kabuki joytoys",
+    "cat": "Joytoy",
+    "region": "Watson",
+    "x": 473,
+    "y": 157,
+    "guide": "Joytoy location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 119,
+    "title": "Heywood joytoys",
+    "cat": "Joytoy",
+    "region": "Heywood",
+    "x": 556,
+    "y": 631,
+    "guide": "Joytoy location in Heywood.",
+    "dlc": false
+  },
+  {
+    "id": 120,
+    "title": "Dogtown joytoys",
+    "cat": "Joytoy",
+    "region": "Dogtown",
+    "x": 508,
+    "y": 802,
+    "guide": "Joytoy location in Dogtown.",
+    "dlc": true
+  },
+  {
+    "id": 121,
+    "title": "Northside warehouse",
+    "cat": "Undiscovered",
+    "region": "Watson",
+    "x": 424,
+    "y": 129,
+    "guide": "Undiscovered location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 122,
+    "title": "Kabuki alley cache",
+    "cat": "Undiscovered",
+    "region": "Watson",
+    "x": 473,
+    "y": 157,
+    "guide": "Undiscovered location in Watson.",
+    "dlc": false
+  },
+  {
+    "id": 123,
+    "title": "North Oak viewpoint",
+    "cat": "Undiscovered",
+    "region": "Westbrook",
+    "x": 562,
+    "y": 371,
+    "guide": "Undiscovered location in Westbrook.",
+    "dlc": false
+  },
+  {
+    "id": 124,
+    "title": "Charter Hill cache",
+    "cat": "Undiscovered",
+    "region": "Westbrook",
+    "x": 611,
+    "y": 399,
+    "guide": "Undiscovered location in Westbrook.",
+    "dlc": false
+  },
+  {
+    "id": 125,
+    "title": "Downtown rooftop",
+    "cat": "Undiscovered",
+    "region": "City Center",
+    "x": 432,
+    "y": 484,
+    "guide": "Undiscovered location in City Center.",
+    "dlc": false
+  },
+  {
+    "id": 126,
+    "title": "Corpo Plaza cache",
+    "cat": "Undiscovered",
+    "region": "City Center",
+    "x": 481,
+    "y": 511,
+    "guide": "Undiscovered location in City Center.",
+    "dlc": false
+  },
+  {
+    "id": 127,
+    "title": "Vista del Rey cache",
+    "cat": "Undiscovered",
+    "region": "Heywood",
+    "x": 570,
+    "y": 639,
+    "guide": "Undiscovered location in Heywood.",
+    "dlc": false
+  },
+  {
+    "id": 128,
+    "title": "Arroyo junkyard",
+    "cat": "Undiscovered",
+    "region": "Santo Domingo",
+    "x": 704,
+    "y": 667,
+    "guide": "Undiscovered location in Santo Domingo.",
+    "dlc": false
+  },
+  {
+    "id": 129,
+    "title": "Rancho Coronado cache",
+    "cat": "Undiscovered",
+    "region": "Santo Domingo",
+    "x": 662,
+    "y": 593,
+    "guide": "Undiscovered location in Santo Domingo.",
+    "dlc": false
+  },
+  {
+    "id": 130,
+    "title": "Coastview ruins",
+    "cat": "Undiscovered",
+    "region": "Pacifica",
+    "x": 449,
+    "y": 808,
+    "guide": "Undiscovered location in Pacifica.",
+    "dlc": false
+  },
+  {
+    "id": 131,
+    "title": "West Wind Estate cache",
+    "cat": "Undiscovered",
+    "region": "Pacifica",
+    "x": 407,
+    "y": 835,
+    "guide": "Undiscovered location in Pacifica.",
+    "dlc": false
+  },
+  {
+    "id": 132,
+    "title": "Dogtown airdrop site",
+    "cat": "Undiscovered",
+    "region": "Dogtown",
+    "x": 536,
+    "y": 819,
+    "guide": "Undiscovered location in Dogtown.",
+    "dlc": true
+  },
+  {
+    "id": 133,
+    "title": "Dogtown cache",
+    "cat": "Undiscovered",
+    "region": "Dogtown",
+    "x": 494,
+    "y": 746,
+    "guide": "Undiscovered location in Dogtown.",
+    "dlc": true
+  },
+  {
+    "id": 134,
+    "title": "Rocky Ridge cache",
+    "cat": "Undiscovered",
+    "region": "Badlands",
+    "x": 936,
+    "y": 687,
+    "guide": "Undiscovered location in Badlands.",
+    "dlc": false
+  },
+  {
+    "id": 135,
+    "title": "Laguna Bend cache",
+    "cat": "Undiscovered",
+    "region": "Badlands",
+    "x": 894,
+    "y": 714,
+    "guide": "Undiscovered location in Badlands.",
+    "dlc": false
+  },
+  {
+    "id": 136,
+    "title": "Red Peaks viewpoint",
+    "cat": "Undiscovered",
+    "region": "Badlands",
+    "x": 851,
+    "y": 641,
+    "guide": "Undiscovered location in Badlands.",
+    "dlc": false
+  },
+  {
+    "id": 137,
+    "title": "Airdrop, Dogtown stadium",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 458,
+    "y": 727,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 138,
+    "title": "Airdrop, Terra Cognita",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 500,
+    "y": 760,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 139,
+    "title": "Airdrop, Longshore Stacks",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 463,
+    "y": 793,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 140,
+    "title": "Airdrop, Dogtown gate",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 505,
+    "y": 740,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 141,
+    "title": "Vehicle contract, Dogtown",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 467,
+    "y": 773,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 142,
+    "title": "Relic terminal, Dogtown",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 509,
+    "y": 806,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 143,
+    "title": "Cynosure cache",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 472,
+    "y": 753,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 144,
+    "title": "Black Sapphire cache",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 514,
+    "y": 786,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 145,
+    "title": "Heavy Hearts cache",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 476,
+    "y": 733,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 146,
+    "title": "Hansen cache, stadium",
+    "cat": "Agent Saboteur",
+    "region": "Dogtown",
+    "x": 519,
+    "y": 766,
+    "guide": "Phantom Liberty Agent Saboteur activity. Airdrops, vehicle contracts, Relic points.",
+    "dlc": true
+  },
+  {
+    "id": 147,
+    "title": "Hideo Kojima, Konpeki Plaza bar",
+    "cat": "Easter Egg",
+    "region": "Watson",
+    "x": 430,
+    "y": 137,
+    "guide": "Death Stranding creator cameo during The Heist.",
+    "dlc": false
+  },
+  {
+    "id": 148,
+    "title": "Death Stranding BB pod, NCPD lab",
+    "cat": "Easter Egg",
+    "region": "Heywood",
+    "x": 588,
+    "y": 602,
+    "guide": "BB pod in River job The Hunt.",
+    "dlc": false
+  },
+  {
+    "id": 149,
+    "title": "Portal GLaDOS Delamain cab, Coastview",
+    "cat": "Easter Egg",
+    "region": "Pacifica",
+    "x": 445,
+    "y": 808,
+    "guide": "Epistrophy Coastview cab, cake jokes.",
+    "dlc": false
+  },
+  {
+    "id": 150,
+    "title": "Blade Runner Batty's Hotel",
+    "cat": "Easter Egg",
+    "region": "Pacifica",
+    "x": 398,
+    "y": 826,
+    "guide": "Roy Batty hotel, origami sign.",
+    "dlc": false
+  },
+  {
+    "id": 151,
+    "title": "Blade Runner dove, Advocet Hotel roof",
+    "cat": "Easter Egg",
+    "region": "Heywood",
+    "x": 608,
+    "y": 658,
+    "guide": "Tears in rain rooftop tableau, Vista del Rey.",
+    "dlc": false
+  },
+  {
+    "id": 152,
+    "title": "Fallout Bunker 101, Badlands",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 857,
+    "y": 648,
+    "guide": "Vault 101 role-players near Border Checkpoint.",
+    "dlc": false
+  },
+  {
+    "id": 153,
+    "title": "GTA Grove Street, Rancho Coronado",
+    "cat": "Easter Egg",
+    "region": "Santo Domingo",
+    "x": 679,
+    "y": 609,
+    "guide": "Grove Street cul-de-sac.",
+    "dlc": false
+  },
+  {
+    "id": 154,
+    "title": "GTA train mission bodies, Badlands",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 923,
+    "y": 685,
+    "guide": "All you had to do was follow the damn train.",
+    "dlc": false
+  },
+  {
+    "id": 155,
+    "title": "Demolition Man three seashells, V apartment",
+    "cat": "Easter Egg",
+    "region": "Watson",
+    "x": 455,
+    "y": 200,
+    "guide": "Three seashells by toilet.",
+    "dlc": false
+  },
+  {
+    "id": 156,
+    "title": "Pondsmith Street, Japantown",
+    "cat": "Easter Egg",
+    "region": "Westbrook",
+    "x": 619,
+    "y": 406,
+    "guide": "Mike Pondsmith creator street.",
+    "dlc": false
+  },
+  {
+    "id": 157,
+    "title": "The Office, Afterlife",
+    "cat": "Easter Egg",
+    "region": "Watson",
+    "x": 441,
+    "y": 151,
+    "guide": "Dennis, Haruyoshi office homage.",
+    "dlc": false
+  },
+  {
+    "id": 158,
+    "title": "Akira Kusanagi bike, Japantown",
+    "cat": "Easter Egg",
+    "region": "Westbrook",
+    "x": 605,
+    "y": 357,
+    "guide": "Kaneda bike, Wakako vendor.",
+    "dlc": false
+  },
+  {
+    "id": 159,
+    "title": "Batmobile container, Badlands tunnel",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 929,
+    "y": 692,
+    "guide": "Hidden vehicle north of Sunset Motel.",
+    "dlc": false
+  },
+  {
+    "id": 160,
+    "title": "Mad Max War Rig, Santo Domingo",
+    "cat": "Easter Egg",
+    "region": "Santo Domingo",
+    "x": 671,
+    "y": 654,
+    "guide": "War Rig, Technica area.",
+    "dlc": false
+  },
+  {
+    "id": 161,
+    "title": "Witcher magazine, Arasaka office",
+    "cat": "Easter Egg",
+    "region": "City Center",
+    "x": 488,
+    "y": 485,
+    "guide": "Corpo lifepath desk drawer.",
+    "dlc": false
+  },
+  {
+    "id": 162,
+    "title": "Out of Bounds: Orbital Air Space Center / NCX runways",
+    "cat": "Easter Egg",
+    "region": "Watson",
+    "x": 150,
+    "y": 430,
+    "guide": "Spaceport west of City Center, normally cutscene or Phantom Liberty ending access.",
+    "dlc": false
+  },
+  {
+    "id": 163,
+    "title": "Out of Bounds: Morro Rock",
+    "cat": "Easter Egg",
+    "region": "City Center",
+    "x": 250,
+    "y": 560,
+    "guide": "Island west of City Center, unreachable in normal play.",
+    "dlc": false
+  },
+  {
+    "id": 164,
+    "title": "Out of Bounds: Arasaka Waterfront docks",
+    "cat": "Easter Egg",
+    "region": "Watson",
+    "x": 360,
+    "y": 220,
+    "guide": "Restricted waterfront, Konpeki Plaza side.",
+    "dlc": false
+  },
+  {
+    "id": 165,
+    "title": "Out of Bounds: North Oak mansions",
+    "cat": "Easter Egg",
+    "region": "Westbrook",
+    "x": 620,
+    "y": 250,
+    "guide": "Gated villas, Kerry house area.",
+    "dlc": false
+  },
+  {
+    "id": 166,
+    "title": "Out of Bounds: Dogtown Cynosure bunker",
+    "cat": "Easter Egg",
+    "region": "Dogtown",
+    "x": 470,
+    "y": 820,
+    "guide": "Phantom Liberty underground facility, Somewhat Damaged.",
+    "dlc": true
+  },
+  {
+    "id": 167,
+    "title": "Out of Bounds: Stadium interior",
+    "cat": "Easter Egg",
+    "region": "Dogtown",
+    "x": 505,
+    "y": 760,
+    "guide": "Dogtown stadium, Firestarter.",
+    "dlc": true
+  },
+  {
+    "id": 168,
+    "title": "Out of Bounds: Black Sapphire casino",
+    "cat": "Easter Egg",
+    "region": "Dogtown",
+    "x": 455,
+    "y": 735,
+    "guide": "Phantom Liberty casino, Spider and the Fly.",
+    "dlc": true
+  },
+  {
+    "id": 169,
+    "title": "Out of Bounds: Biotechnica Flats protein farms",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 380,
+    "y": 960,
+    "guide": "South Badlands farms, edge of map.",
+    "dlc": false
+  },
+  {
+    "id": 170,
+    "title": "Out of Bounds: Laguna Bend sunken town",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 720,
+    "y": 900,
+    "guide": "Flooded town, Pyramid Song dive.",
+    "dlc": false
+  },
+  {
+    "id": 171,
+    "title": "Out of Bounds: Border Checkpoint",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 300,
+    "y": 970,
+    "guide": "Southern border, Nomad lifepath start.",
+    "dlc": false
+  },
+  {
+    "id": 172,
+    "title": "Out of Bounds: Rocky Ridge ghost town",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 780,
+    "y": 430,
+    "guide": "Abandoned Badlands town.",
+    "dlc": false
+  },
+  {
+    "id": 173,
+    "title": "Out of Bounds: Red Peaks",
+    "cat": "Easter Egg",
+    "region": "Badlands",
+    "x": 880,
+    "y": 350,
+    "guide": "Eastern Badlands peaks, edge of playable area.",
+    "dlc": false
+  },
+  {
+    "id": 174,
+    "title": "Out of Bounds: Grand Imperial Mall interior",
+    "cat": "Easter Egg",
+    "region": "Pacifica",
+    "x": 390,
+    "y": 760,
+    "guide": "Abandoned mall, Transmission.",
+    "dlc": false
+  },
+  {
+    "id": 175,
+    "title": "Out of Bounds: Arasaka Tower top",
+    "cat": "Easter Egg",
+    "region": "City Center",
+    "x": 450,
+    "y": 500,
+    "guide": "Tower summit, ending access.",
+    "dlc": false
+  },
+  {
+    "id": 176,
+    "title": "Viktor Vektor (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Watson",
+    "x": 488,
+    "y": 162,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 177,
+    "title": "Cassius Ryder (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Watson",
+    "x": 417,
+    "y": 229,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 178,
+    "title": "Charles Bucks (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Watson",
+    "x": 400,
+    "y": 161,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 179,
+    "title": "Robert Rainwater (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Watson",
+    "x": 409,
+    "y": 176,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 180,
+    "title": "Chiyo Omoto (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Westbrook",
+    "x": 631,
+    "y": 392,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 181,
+    "title": "Nina Kraviz (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Westbrook",
+    "x": 552,
+    "y": 415,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 182,
+    "title": "Darius Clarke (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "City Center",
+    "x": 482,
+    "y": 572,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 183,
+    "title": "Fingers (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Westbrook",
+    "x": 609,
+    "y": 378,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 184,
+    "title": "Doc Ryder (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Heywood",
+    "x": 562,
+    "y": 675,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 185,
+    "title": "Octavio (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Heywood",
+    "x": 563,
+    "y": 661,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 186,
+    "title": "Gloria (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Santo Domingo",
+    "x": 620,
+    "y": 662,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 187,
+    "title": "Kraviz Clinic (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Westbrook",
+    "x": 651,
+    "y": 397,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 188,
+    "title": "Rony Lafleur (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Pacifica",
+    "x": 415,
+    "y": 794,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 189,
+    "title": "Anthony (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Dogtown",
+    "x": 537,
+    "y": 753,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 190,
+    "title": "Alena Xenakis (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Dogtown",
+    "x": 523,
+    "y": 762,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 191,
+    "title": "Boris Ribakov (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Badlands",
+    "x": 863,
+    "y": 644,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 192,
+    "title": "Hutch (Ripperdoc)",
+    "cat": "Ripperdoc",
+    "region": "Badlands",
+    "x": 838,
+    "y": 614,
+    "guide": "Ripperdoc clinic for cyberware. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 193,
+    "title": "Jinguji",
+    "cat": "Clothing Shop",
+    "region": "Watson",
+    "x": 442,
+    "y": 211,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 194,
+    "title": "Stylishly",
+    "cat": "Clothing Shop",
+    "region": "Westbrook",
+    "x": 530,
+    "y": 383,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 195,
+    "title": "Avante",
+    "cat": "Clothing Shop",
+    "region": "City Center",
+    "x": 495,
+    "y": 567,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 196,
+    "title": "Manufactory",
+    "cat": "Clothing Shop",
+    "region": "Heywood",
+    "x": 594,
+    "y": 678,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 197,
+    "title": "Tsunami Defense Systems",
+    "cat": "Clothing Shop",
+    "region": "Santo Domingo",
+    "x": 736,
+    "y": 672,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 198,
+    "title": "Wear What You Want",
+    "cat": "Clothing Shop",
+    "region": "Pacifica",
+    "x": 378,
+    "y": 772,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 199,
+    "title": "Clothing Shop Kabuki",
+    "cat": "Clothing Shop",
+    "region": "Dogtown",
+    "x": 521,
+    "y": 759,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 200,
+    "title": "Clothing Shop Japantown",
+    "cat": "Clothing Shop",
+    "region": "Badlands",
+    "x": 853,
+    "y": 627,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 201,
+    "title": "Clothing Shop Charter Hill",
+    "cat": "Clothing Shop",
+    "region": "Watson",
+    "x": 437,
+    "y": 216,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 202,
+    "title": "Clothing Shop Downtown",
+    "cat": "Clothing Shop",
+    "region": "Westbrook",
+    "x": 561,
+    "y": 374,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 203,
+    "title": "Clothing Shop Glen",
+    "cat": "Clothing Shop",
+    "region": "City Center",
+    "x": 458,
+    "y": 515,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 204,
+    "title": "Clothing Shop Wellsprings",
+    "cat": "Clothing Shop",
+    "region": "Heywood",
+    "x": 613,
+    "y": 645,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 205,
+    "title": "Clothing Shop Arroyo",
+    "cat": "Clothing Shop",
+    "region": "Santo Domingo",
+    "x": 652,
+    "y": 595,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 206,
+    "title": "Clothing Shop Rancho",
+    "cat": "Clothing Shop",
+    "region": "Pacifica",
+    "x": 356,
+    "y": 815,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 207,
+    "title": "Clothing Shop Coastview",
+    "cat": "Clothing Shop",
+    "region": "Dogtown",
+    "x": 492,
+    "y": 733,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 208,
+    "title": "Clothing Shop Dogtown",
+    "cat": "Clothing Shop",
+    "region": "Badlands",
+    "x": 820,
+    "y": 686,
+    "guide": "Clothing vendor. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 209,
+    "title": "Afterlife",
+    "cat": "Bar",
+    "region": "Watson",
+    "x": 486,
+    "y": 224,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 210,
+    "title": "Lizzie's Bar",
+    "cat": "Bar",
+    "region": "Westbrook",
+    "x": 568,
+    "y": 339,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 211,
+    "title": "Coyote Cojo",
+    "cat": "Bar",
+    "region": "City Center",
+    "x": 469,
+    "y": 475,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 212,
+    "title": "El Coyote Cojo",
+    "cat": "Bar",
+    "region": "Heywood",
+    "x": 613,
+    "y": 619,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 213,
+    "title": "Totentanz",
+    "cat": "Bar",
+    "region": "Santo Domingo",
+    "x": 704,
+    "y": 621,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 214,
+    "title": "Empathy",
+    "cat": "Bar",
+    "region": "Pacifica",
+    "x": 451,
+    "y": 846,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 215,
+    "title": "The Red Dirt",
+    "cat": "Bar",
+    "region": "Dogtown",
+    "x": 517,
+    "y": 765,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 216,
+    "title": "Dicky Twister",
+    "cat": "Bar",
+    "region": "Badlands",
+    "x": 861,
+    "y": 636,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 217,
+    "title": "Clouds Bar",
+    "cat": "Bar",
+    "region": "Watson",
+    "x": 421,
+    "y": 216,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 218,
+    "title": "Konpeki Plaza Bar",
+    "cat": "Bar",
+    "region": "Westbrook",
+    "x": 594,
+    "y": 413,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 219,
+    "title": "Hometown Deli",
+    "cat": "Bar",
+    "region": "City Center",
+    "x": 410,
+    "y": 527,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 220,
+    "title": "Moth Bar",
+    "cat": "Bar",
+    "region": "Heywood",
+    "x": 597,
+    "y": 587,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 221,
+    "title": "Heavy Hearts",
+    "cat": "Bar",
+    "region": "Santo Domingo",
+    "x": 663,
+    "y": 585,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 222,
+    "title": "Black Sapphire Bar",
+    "cat": "Bar",
+    "region": "Pacifica",
+    "x": 356,
+    "y": 870,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 223,
+    "title": "Turbo",
+    "cat": "Bar",
+    "region": "Dogtown",
+    "x": 482,
+    "y": 799,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 224,
+    "title": "Buck-A-Slice",
+    "cat": "Bar",
+    "region": "Badlands",
+    "x": 812,
+    "y": 605,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 225,
+    "title": "Kabuki Roundabout Bar",
+    "cat": "Bar",
+    "region": "Watson",
+    "x": 514,
+    "y": 223,
+    "guide": "Bar and social location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 226,
+    "title": "Megabuilding H10 Apartment",
+    "cat": "Apartment",
+    "region": "Watson",
+    "x": 528,
+    "y": 176,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 227,
+    "title": "Northside Apartment",
+    "cat": "Apartment",
+    "region": "Watson",
+    "x": 452,
+    "y": 137,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 228,
+    "title": "Japantown Apartment",
+    "cat": "Apartment",
+    "region": "Westbrook",
+    "x": 545,
+    "y": 380,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 229,
+    "title": "Corpo Plaza Apartment",
+    "cat": "Apartment",
+    "region": "City Center",
+    "x": 431,
+    "y": 498,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 230,
+    "title": "Glen Apartment",
+    "cat": "Apartment",
+    "region": "Heywood",
+    "x": 590,
+    "y": 631,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 231,
+    "title": "Wellsprings Apartment",
+    "cat": "Apartment",
+    "region": "Heywood",
+    "x": 628,
+    "y": 684,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 232,
+    "title": "Rancho Coronado Apartment",
+    "cat": "Apartment",
+    "region": "Santo Domingo",
+    "x": 636,
+    "y": 679,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 233,
+    "title": "Arroyo Apartment",
+    "cat": "Apartment",
+    "region": "Santo Domingo",
+    "x": 650,
+    "y": 593,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 234,
+    "title": "Coastview Apartment",
+    "cat": "Apartment",
+    "region": "Pacifica",
+    "x": 455,
+    "y": 852,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 235,
+    "title": "Dogtown Apartment",
+    "cat": "Apartment",
+    "region": "Dogtown",
+    "x": 550,
+    "y": 722,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 236,
+    "title": "Aldecaldos Camp",
+    "cat": "Apartment",
+    "region": "Badlands",
+    "x": 856,
+    "y": 662,
+    "guide": "Player apartment or hideout. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 237,
+    "title": "NCART Metro: Megabuilding H10",
+    "cat": "Metro Station",
+    "region": "Watson",
+    "x": 403,
+    "y": 227,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 238,
+    "title": "NCART Metro: Lizzie's Bar",
+    "cat": "Metro Station",
+    "region": "Westbrook",
+    "x": 622,
+    "y": 361,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 239,
+    "title": "NCART Metro: Kabuki",
+    "cat": "Metro Station",
+    "region": "City Center",
+    "x": 485,
+    "y": 536,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 240,
+    "title": "NCART Metro: Little China",
+    "cat": "Metro Station",
+    "region": "Heywood",
+    "x": 534,
+    "y": 597,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 241,
+    "title": "NCART Metro: Northside",
+    "cat": "Metro Station",
+    "region": "Santo Domingo",
+    "x": 728,
+    "y": 672,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 242,
+    "title": "NCART Metro: Arasaka Waterfront",
+    "cat": "Metro Station",
+    "region": "Pacifica",
+    "x": 382,
+    "y": 769,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 243,
+    "title": "NCART Metro: Japantown",
+    "cat": "Metro Station",
+    "region": "Dogtown",
+    "x": 453,
+    "y": 814,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 244,
+    "title": "NCART Metro: Charter Hill",
+    "cat": "Metro Station",
+    "region": "Badlands",
+    "x": 919,
+    "y": 691,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 245,
+    "title": "NCART Metro: North Oak",
+    "cat": "Metro Station",
+    "region": "Watson",
+    "x": 539,
+    "y": 177,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 246,
+    "title": "NCART Metro: Corpo Plaza",
+    "cat": "Metro Station",
+    "region": "Westbrook",
+    "x": 534,
+    "y": 369,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 247,
+    "title": "NCART Metro: Downtown",
+    "cat": "Metro Station",
+    "region": "City Center",
+    "x": 417,
+    "y": 487,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 248,
+    "title": "NCART Metro: Glen",
+    "cat": "Metro Station",
+    "region": "Heywood",
+    "x": 640,
+    "y": 636,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 249,
+    "title": "NCART Metro: Wellsprings",
+    "cat": "Metro Station",
+    "region": "Santo Domingo",
+    "x": 683,
+    "y": 586,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 250,
+    "title": "NCART Metro: Arroyo",
+    "cat": "Metro Station",
+    "region": "Pacifica",
+    "x": 403,
+    "y": 790,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 251,
+    "title": "NCART Metro: Rancho Coronado",
+    "cat": "Metro Station",
+    "region": "Dogtown",
+    "x": 464,
+    "y": 785,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 252,
+    "title": "NCART Metro: Coastview",
+    "cat": "Metro Station",
+    "region": "Badlands",
+    "x": 866,
+    "y": 607,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 253,
+    "title": "NCART Metro: West Wind Estate",
+    "cat": "Metro Station",
+    "region": "Watson",
+    "x": 459,
+    "y": 208,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 254,
+    "title": "NCART Metro: Dogtown Gate",
+    "cat": "Metro Station",
+    "region": "Westbrook",
+    "x": 550,
+    "y": 378,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 255,
+    "title": "NCART Metro: Badlands Border",
+    "cat": "Metro Station",
+    "region": "City Center",
+    "x": 526,
+    "y": 512,
+    "guide": "NCART metro station. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 256,
+    "title": "Side Job: The Gift",
+    "cat": "Side Job",
+    "region": "Watson",
+    "x": 450,
+    "y": 207,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 257,
+    "title": "Side Job: Losing My Religion",
+    "cat": "Side Job",
+    "region": "Westbrook",
+    "x": 623,
+    "y": 364,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 258,
+    "title": "Side Job: Coin Operated Boy",
+    "cat": "Side Job",
+    "region": "City Center",
+    "x": 504,
+    "y": 485,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 259,
+    "title": "Side Job: Burning Desire",
+    "cat": "Side Job",
+    "region": "Heywood",
+    "x": 639,
+    "y": 619,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 260,
+    "title": "Side Job: Shark in the Water",
+    "cat": "Side Job",
+    "region": "Santo Domingo",
+    "x": 633,
+    "y": 601,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 261,
+    "title": "Side Job: Kold Mirage",
+    "cat": "Side Job",
+    "region": "Pacifica",
+    "x": 395,
+    "y": 859,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 262,
+    "title": "Side Job: The Highwayman",
+    "cat": "Side Job",
+    "region": "Dogtown",
+    "x": 500,
+    "y": 824,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 263,
+    "title": "Side Job: Epistrophy",
+    "cat": "Side Job",
+    "region": "Badlands",
+    "x": 884,
+    "y": 700,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 264,
+    "title": "Side Job: Bullets",
+    "cat": "Side Job",
+    "region": "Watson",
+    "x": 492,
+    "y": 227,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 265,
+    "title": "Side Job: Happy Together",
+    "cat": "Side Job",
+    "region": "Westbrook",
+    "x": 570,
+    "y": 394,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 266,
+    "title": "Side Job: Violence",
+    "cat": "Side Job",
+    "region": "City Center",
+    "x": 485,
+    "y": 569,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 267,
+    "title": "Side Job: Dream On",
+    "cat": "Side Job",
+    "region": "Heywood",
+    "x": 617,
+    "y": 592,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 268,
+    "title": "Side Job: The Hunt",
+    "cat": "Side Job",
+    "region": "Santo Domingo",
+    "x": 618,
+    "y": 631,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 269,
+    "title": "Side Job: Sinnerman",
+    "cat": "Side Job",
+    "region": "Pacifica",
+    "x": 452,
+    "y": 798,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 270,
+    "title": "Side Job: They Won't Go When I Go",
+    "cat": "Side Job",
+    "region": "Dogtown",
+    "x": 507,
+    "y": 805,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 271,
+    "title": "Side Job: Rebel! Rebel!",
+    "cat": "Side Job",
+    "region": "Badlands",
+    "x": 881,
+    "y": 664,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 272,
+    "title": "Side Job: I Don't Wanna Hear It",
+    "cat": "Side Job",
+    "region": "Watson",
+    "x": 466,
+    "y": 126,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 273,
+    "title": "Side Job: Off the Leash",
+    "cat": "Side Job",
+    "region": "Westbrook",
+    "x": 627,
+    "y": 385,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 274,
+    "title": "Side Job: Following the River",
+    "cat": "Side Job",
+    "region": "City Center",
+    "x": 403,
+    "y": 546,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 275,
+    "title": "Side Job: Both Sides Now",
+    "cat": "Side Job",
+    "region": "Heywood",
+    "x": 612,
+    "y": 630,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 276,
+    "title": "Side Job: Ex-Factor",
+    "cat": "Side Job",
+    "region": "Santo Domingo",
+    "x": 743,
+    "y": 634,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 277,
+    "title": "Side Job: Talkin' Bout a Revolution",
+    "cat": "Side Job",
+    "region": "Pacifica",
+    "x": 389,
+    "y": 810,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 278,
+    "title": "Side Job: With a Little Help from My Friends",
+    "cat": "Side Job",
+    "region": "Dogtown",
+    "x": 551,
+    "y": 808,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 279,
+    "title": "Side Job: Queen of the Highway",
+    "cat": "Side Job",
+    "region": "Badlands",
+    "x": 794,
+    "y": 692,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 280,
+    "title": "Side Job: Killing in the Name",
+    "cat": "Side Job",
+    "region": "Watson",
+    "x": 460,
+    "y": 156,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 281,
+    "title": "Side Job: Chippin' In",
+    "cat": "Side Job",
+    "region": "Westbrook",
+    "x": 605,
+    "y": 385,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 282,
+    "title": "Side Job: Blistering Love",
+    "cat": "Side Job",
+    "region": "City Center",
+    "x": 464,
+    "y": 495,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 283,
+    "title": "Side Job: Holdin' On",
+    "cat": "Side Job",
+    "region": "Heywood",
+    "x": 543,
+    "y": 676,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 284,
+    "title": "Side Job: Second Conflict",
+    "cat": "Side Job",
+    "region": "Santo Domingo",
+    "x": 616,
+    "y": 678,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 285,
+    "title": "Side Job: A Like Supreme",
+    "cat": "Side Job",
+    "region": "Pacifica",
+    "x": 467,
+    "y": 850,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 286,
+    "title": "Side Job: Pyramid Song",
+    "cat": "Side Job",
+    "region": "Dogtown",
+    "x": 482,
+    "y": 803,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 287,
+    "title": "Side Job: Venus in Furs",
+    "cat": "Side Job",
+    "region": "Badlands",
+    "x": 922,
+    "y": 664,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 288,
+    "title": "Side Job: Nocturne",
+    "cat": "Side Job",
+    "region": "Watson",
+    "x": 515,
+    "y": 132,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 289,
+    "title": "Side Job: The Ballad of Buck Ravers",
+    "cat": "Side Job",
+    "region": "Westbrook",
+    "x": 545,
+    "y": 403,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 290,
+    "title": "Side Job: The Beast in Me",
+    "cat": "Side Job",
+    "region": "City Center",
+    "x": 402,
+    "y": 537,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 291,
+    "title": "Side Job: Beat on the Brat",
+    "cat": "Side Job",
+    "region": "Heywood",
+    "x": 638,
+    "y": 631,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 292,
+    "title": "Side Job: Psycho Killer",
+    "cat": "Side Job",
+    "region": "Santo Domingo",
+    "x": 684,
+    "y": 678,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 293,
+    "title": "Side Job: Riders on the Storm",
+    "cat": "Side Job",
+    "region": "Pacifica",
+    "x": 362,
+    "y": 863,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 294,
+    "title": "Side Job: Lightning Breaks",
+    "cat": "Side Job",
+    "region": "Dogtown",
+    "x": 464,
+    "y": 809,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 295,
+    "title": "Side Job: Life During Wartime",
+    "cat": "Side Job",
+    "region": "Badlands",
+    "x": 824,
+    "y": 674,
+    "guide": "Side job location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 296,
+    "title": "Gig: Hippocratic Oath",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 515,
+    "y": 169,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 297,
+    "title": "Gig: Many Ways to Skin a Cat",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 578,
+    "y": 382,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 298,
+    "title": "Gig: Monster Hunt",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 456,
+    "y": 532,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 299,
+    "title": "Gig: Playing for Keeps",
+    "cat": "Gig",
+    "region": "Heywood",
+    "x": 544,
+    "y": 654,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 300,
+    "title": "Gig: Rite of Passage",
+    "cat": "Gig",
+    "region": "Santo Domingo",
+    "x": 685,
+    "y": 604,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 301,
+    "title": "Gig: Bloodsport",
+    "cat": "Gig",
+    "region": "Pacifica",
+    "x": 474,
+    "y": 776,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 302,
+    "title": "Gig: Backs Against the Wall",
+    "cat": "Gig",
+    "region": "Dogtown",
+    "x": 514,
+    "y": 743,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 303,
+    "title": "Gig: Welcome to America, Comrade",
+    "cat": "Gig",
+    "region": "Badlands",
+    "x": 822,
+    "y": 700,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 304,
+    "title": "Gig: Scrolls Before Swine",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 470,
+    "y": 172,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 305,
+    "title": "Gig: A Shrine Defiled",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 557,
+    "y": 360,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 306,
+    "title": "Gig: Olive Branch",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 482,
+    "y": 496,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 307,
+    "title": "Gig: Fixer, Merc, Soldier, Spy",
+    "cat": "Gig",
+    "region": "Heywood",
+    "x": 572,
+    "y": 637,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 308,
+    "title": "Gig: The Union Strikes Back",
+    "cat": "Gig",
+    "region": "Santo Domingo",
+    "x": 669,
+    "y": 680,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 309,
+    "title": "Gig: Until Death Do Us Part",
+    "cat": "Gig",
+    "region": "Pacifica",
+    "x": 412,
+    "y": 821,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 310,
+    "title": "Gig: Flight of the Cheetah",
+    "cat": "Gig",
+    "region": "Dogtown",
+    "x": 561,
+    "y": 813,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 311,
+    "title": "Gig: Shark in the Water",
+    "cat": "Gig",
+    "region": "Badlands",
+    "x": 841,
+    "y": 701,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 312,
+    "title": "Gig: The Man Who Killed Jason Foreman",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 437,
+    "y": 230,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 313,
+    "title": "Gig: Life's Work",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 550,
+    "y": 375,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 314,
+    "title": "Gig: An Inconvenient Killer",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 456,
+    "y": 564,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 315,
+    "title": "Gig: The Heisenberg Principle",
+    "cat": "Gig",
+    "region": "Heywood",
+    "x": 623,
+    "y": 578,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 316,
+    "title": "Gig: Guinea Pigs",
+    "cat": "Gig",
+    "region": "Santo Domingo",
+    "x": 671,
+    "y": 617,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 317,
+    "title": "Gig: We Have Your Wife",
+    "cat": "Gig",
+    "region": "Pacifica",
+    "x": 456,
+    "y": 862,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 318,
+    "title": "Gig: Breaking News",
+    "cat": "Gig",
+    "region": "Dogtown",
+    "x": 481,
+    "y": 823,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 319,
+    "title": "Gig: Wakako's Favorite",
+    "cat": "Gig",
+    "region": "Badlands",
+    "x": 923,
+    "y": 625,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 320,
+    "title": "Gig: Dirty Biz",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 538,
+    "y": 160,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 321,
+    "title": "Gig: Tyger and Vulture",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 637,
+    "y": 367,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 322,
+    "title": "Gig: A Lack of Empathy",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 458,
+    "y": 478,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 323,
+    "title": "Gig: Family Matters",
+    "cat": "Gig",
+    "region": "Heywood",
+    "x": 533,
+    "y": 652,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 324,
+    "title": "Gig: Getting Warmer",
+    "cat": "Gig",
+    "region": "Santo Domingo",
+    "x": 698,
+    "y": 642,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 325,
+    "title": "Gig: No Fixers",
+    "cat": "Gig",
+    "region": "Pacifica",
+    "x": 410,
+    "y": 767,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 326,
+    "title": "Gig: The Frolics of Councilwoman Cole",
+    "cat": "Gig",
+    "region": "Dogtown",
+    "x": 529,
+    "y": 781,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 327,
+    "title": "Gig: The Lord Giveth and Taketh Away",
+    "cat": "Gig",
+    "region": "Badlands",
+    "x": 792,
+    "y": 700,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 328,
+    "title": "Gig: The Big Pete's Got Big Problems",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 491,
+    "y": 212,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 329,
+    "title": "Gig: The Price of Mercy",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 656,
+    "y": 416,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 330,
+    "title": "Gig: The Professional",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 421,
+    "y": 509,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 331,
+    "title": "Gig: The Gun",
+    "cat": "Gig",
+    "region": "Heywood",
+    "x": 615,
+    "y": 670,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 332,
+    "title": "Gig: The Heist",
+    "cat": "Gig",
+    "region": "Santo Domingo",
+    "x": 700,
+    "y": 676,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 333,
+    "title": "Gig: The Rescue",
+    "cat": "Gig",
+    "region": "Pacifica",
+    "x": 445,
+    "y": 872,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 334,
+    "title": "Gig: Dogtown Saints",
+    "cat": "Gig",
+    "region": "Dogtown",
+    "x": 496,
+    "y": 777,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 335,
+    "title": "Gig: Treating Symptoms",
+    "cat": "Gig",
+    "region": "Badlands",
+    "x": 804,
+    "y": 603,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 336,
+    "title": "Gig: Prototype in the Scraper",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 464,
+    "y": 170,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 337,
+    "title": "Gig: Run This Town",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 598,
+    "y": 343,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 338,
+    "title": "Gig: Heaviest of Hearts",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 436,
+    "y": 525,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 339,
+    "title": "Gig: Spy in the Jungle",
+    "cat": "Gig",
+    "region": "Heywood",
+    "x": 542,
+    "y": 636,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 340,
+    "title": "Gig: Waiting for Dodger",
+    "cat": "Gig",
+    "region": "Santo Domingo",
+    "x": 732,
+    "y": 685,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 341,
+    "title": "Gig: No Easy Way Out",
+    "cat": "Gig",
+    "region": "Pacifica",
+    "x": 423,
+    "y": 781,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 342,
+    "title": "Gig: Balls to the Wall",
+    "cat": "Gig",
+    "region": "Dogtown",
+    "x": 488,
+    "y": 788,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 343,
+    "title": "Gig: Addicted to Chaos",
+    "cat": "Gig",
+    "region": "Badlands",
+    "x": 830,
+    "y": 654,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 344,
+    "title": "Gig: Dazed and Confused",
+    "cat": "Gig",
+    "region": "Watson",
+    "x": 407,
+    "y": 205,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 345,
+    "title": "Gig: Goodbye, Night City",
+    "cat": "Gig",
+    "region": "Westbrook",
+    "x": 634,
+    "y": 324,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 346,
+    "title": "Gig: The Man Who Shot Jason Foreman",
+    "cat": "Gig",
+    "region": "City Center",
+    "x": 401,
+    "y": 544,
+    "guide": "Fixer gig location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 347,
+    "title": "NCPD Scanner Hustle 1",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 628,
+    "y": 390,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 348,
+    "title": "NCPD Scanner Hustle 2",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 482,
+    "y": 487,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 349,
+    "title": "NCPD Scanner Hustle 3",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Heywood",
+    "x": 589,
+    "y": 662,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 350,
+    "title": "NCPD Scanner Hustle 4",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Santo Domingo",
+    "x": 631,
+    "y": 607,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 351,
+    "title": "NCPD Scanner Hustle 5",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Pacifica",
+    "x": 462,
+    "y": 800,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 352,
+    "title": "NCPD Scanner Hustle 6",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Dogtown",
+    "x": 519,
+    "y": 809,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 353,
+    "title": "NCPD Scanner Hustle 7",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Badlands",
+    "x": 847,
+    "y": 637,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 354,
+    "title": "NCPD Scanner Hustle 8",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Watson",
+    "x": 402,
+    "y": 158,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 355,
+    "title": "NCPD Scanner Hustle 9",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 564,
+    "y": 376,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 356,
+    "title": "NCPD Scanner Hustle 10",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 507,
+    "y": 498,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 357,
+    "title": "NCPD Scanner Hustle 11",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Heywood",
+    "x": 556,
+    "y": 626,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 358,
+    "title": "NCPD Scanner Hustle 12",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Santo Domingo",
+    "x": 648,
+    "y": 613,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 359,
+    "title": "NCPD Scanner Hustle 13",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Pacifica",
+    "x": 470,
+    "y": 797,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 360,
+    "title": "NCPD Scanner Hustle 14",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Dogtown",
+    "x": 513,
+    "y": 773,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 361,
+    "title": "NCPD Scanner Hustle 15",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Badlands",
+    "x": 869,
+    "y": 643,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 362,
+    "title": "NCPD Scanner Hustle 16",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Watson",
+    "x": 468,
+    "y": 170,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 363,
+    "title": "NCPD Scanner Hustle 17",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 586,
+    "y": 322,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 364,
+    "title": "NCPD Scanner Hustle 18",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 522,
+    "y": 471,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 365,
+    "title": "NCPD Scanner Hustle 19",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Heywood",
+    "x": 619,
+    "y": 599,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 366,
+    "title": "NCPD Scanner Hustle 20",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Santo Domingo",
+    "x": 634,
+    "y": 611,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 367,
+    "title": "NCPD Scanner Hustle 21",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Pacifica",
+    "x": 428,
+    "y": 874,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 368,
+    "title": "NCPD Scanner Hustle 22",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Dogtown",
+    "x": 430,
+    "y": 745,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 369,
+    "title": "NCPD Scanner Hustle 23",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Badlands",
+    "x": 903,
+    "y": 658,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 370,
+    "title": "NCPD Scanner Hustle 24",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Watson",
+    "x": 483,
+    "y": 223,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 371,
+    "title": "NCPD Scanner Hustle 25",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 658,
+    "y": 357,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 372,
+    "title": "NCPD Scanner Hustle 26",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 481,
+    "y": 493,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 373,
+    "title": "NCPD Scanner Hustle 27",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Heywood",
+    "x": 580,
+    "y": 602,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 374,
+    "title": "NCPD Scanner Hustle 28",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Santo Domingo",
+    "x": 737,
+    "y": 578,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 375,
+    "title": "NCPD Scanner Hustle 29",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Pacifica",
+    "x": 453,
+    "y": 771,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 376,
+    "title": "NCPD Scanner Hustle 30",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Dogtown",
+    "x": 500,
+    "y": 789,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 377,
+    "title": "NCPD Scanner Hustle 31",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Badlands",
+    "x": 865,
+    "y": 652,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 378,
+    "title": "NCPD Scanner Hustle 32",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Watson",
+    "x": 481,
+    "y": 203,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 379,
+    "title": "NCPD Scanner Hustle 33",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 592,
+    "y": 408,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 380,
+    "title": "NCPD Scanner Hustle 34",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 424,
+    "y": 573,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 381,
+    "title": "NCPD Scanner Hustle 35",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Heywood",
+    "x": 585,
+    "y": 605,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 382,
+    "title": "NCPD Scanner Hustle 36",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Santo Domingo",
+    "x": 695,
+    "y": 666,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 383,
+    "title": "NCPD Scanner Hustle 37",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Pacifica",
+    "x": 351,
+    "y": 844,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 384,
+    "title": "NCPD Scanner Hustle 38",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Dogtown",
+    "x": 462,
+    "y": 757,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 385,
+    "title": "NCPD Scanner Hustle 39",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Badlands",
+    "x": 927,
+    "y": 653,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 386,
+    "title": "NCPD Scanner Hustle 40",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Watson",
+    "x": 514,
+    "y": 127,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 387,
+    "title": "NCPD Scanner Hustle 41",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 658,
+    "y": 320,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 388,
+    "title": "NCPD Scanner Hustle 42",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 419,
+    "y": 466,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 389,
+    "title": "NCPD Scanner Hustle 43",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Heywood",
+    "x": 649,
+    "y": 591,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 390,
+    "title": "NCPD Scanner Hustle 44",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Santo Domingo",
+    "x": 727,
+    "y": 658,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 391,
+    "title": "NCPD Scanner Hustle 45",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Pacifica",
+    "x": 350,
+    "y": 845,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 392,
+    "title": "NCPD Scanner Hustle 46",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Dogtown",
+    "x": 524,
+    "y": 779,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 393,
+    "title": "NCPD Scanner Hustle 47",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Badlands",
+    "x": 900,
+    "y": 630,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 394,
+    "title": "NCPD Scanner Hustle 48",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Watson",
+    "x": 418,
+    "y": 214,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 395,
+    "title": "NCPD Scanner Hustle 49",
+    "cat": "NCPD Scanner Hustle",
+    "region": "Westbrook",
+    "x": 564,
+    "y": 379,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 396,
+    "title": "NCPD Scanner Hustle 50",
+    "cat": "NCPD Scanner Hustle",
+    "region": "City Center",
+    "x": 515,
+    "y": 504,
+    "guide": "NCPD assault, reported crime or organised crime activity. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 397,
+    "title": "Vehicle: Quadra Type-66 Avenger",
+    "cat": "Vehicle",
+    "region": "Watson",
+    "x": 520,
+    "y": 175,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 398,
+    "title": "Vehicle: Quadra Turbo-R",
+    "cat": "Vehicle",
+    "region": "Westbrook",
+    "x": 651,
+    "y": 414,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 399,
+    "title": "Vehicle: Rayfield Caliburn",
+    "cat": "Vehicle",
+    "region": "City Center",
+    "x": 528,
+    "y": 537,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 400,
+    "title": "Vehicle: Rayfield Aerondight",
+    "cat": "Vehicle",
+    "region": "Heywood",
+    "x": 553,
+    "y": 680,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 401,
+    "title": "Vehicle: Thorton Galena",
+    "cat": "Vehicle",
+    "region": "Santo Domingo",
+    "x": 710,
+    "y": 654,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 402,
+    "title": "Vehicle: Thorton Colby",
+    "cat": "Vehicle",
+    "region": "Pacifica",
+    "x": 357,
+    "y": 780,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 403,
+    "title": "Vehicle: Villefort Alvarado",
+    "cat": "Vehicle",
+    "region": "Dogtown",
+    "x": 490,
+    "y": 819,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 404,
+    "title": "Vehicle: Archer Hella",
+    "cat": "Vehicle",
+    "region": "Badlands",
+    "x": 920,
+    "y": 690,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 405,
+    "title": "Vehicle: Archer Quartz",
+    "cat": "Vehicle",
+    "region": "Watson",
+    "x": 471,
+    "y": 229,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 406,
+    "title": "Vehicle: Mizutani Shion",
+    "cat": "Vehicle",
+    "region": "Westbrook",
+    "x": 637,
+    "y": 335,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 407,
+    "title": "Vehicle: Makigai MaiMai",
+    "cat": "Vehicle",
+    "region": "City Center",
+    "x": 471,
+    "y": 482,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 408,
+    "title": "Vehicle: Mahir Supron",
+    "cat": "Vehicle",
+    "region": "Heywood",
+    "x": 623,
+    "y": 581,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 409,
+    "title": "Vehicle: Chevillon Thrax",
+    "cat": "Vehicle",
+    "region": "Santo Domingo",
+    "x": 637,
+    "y": 636,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 410,
+    "title": "Vehicle: Delamain No.21",
+    "cat": "Vehicle",
+    "region": "Pacifica",
+    "x": 378,
+    "y": 869,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 411,
+    "title": "Vehicle: Yaiba Kusanagi",
+    "cat": "Vehicle",
+    "region": "Dogtown",
+    "x": 501,
+    "y": 724,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 412,
+    "title": "Vehicle: Brennan Apollo",
+    "cat": "Vehicle",
+    "region": "Badlands",
+    "x": 886,
+    "y": 638,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 413,
+    "title": "Vehicle: Nazare Racer",
+    "cat": "Vehicle",
+    "region": "Watson",
+    "x": 471,
+    "y": 163,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 414,
+    "title": "Vehicle: Type-66 Javelina",
+    "cat": "Vehicle",
+    "region": "Westbrook",
+    "x": 576,
+    "y": 368,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 415,
+    "title": "Vehicle: Mackinaw Beast",
+    "cat": "Vehicle",
+    "region": "City Center",
+    "x": 421,
+    "y": 505,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 416,
+    "title": "Vehicle: Sport R-7",
+    "cat": "Vehicle",
+    "region": "Heywood",
+    "x": 570,
+    "y": 676,
+    "guide": "Vehicle purchase, reward or find location. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 417,
+    "title": "Iconic Weapon: Dying Night",
+    "cat": "Iconic Weapon",
+    "region": "Watson",
+    "x": 472,
+    "y": 208,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 418,
+    "title": "Iconic Weapon: Satori",
+    "cat": "Iconic Weapon",
+    "region": "Westbrook",
+    "x": 602,
+    "y": 328,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 419,
+    "title": "Iconic Weapon: Kongou",
+    "cat": "Iconic Weapon",
+    "region": "City Center",
+    "x": 413,
+    "y": 544,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 420,
+    "title": "Iconic Weapon: Plan B",
+    "cat": "Iconic Weapon",
+    "region": "Heywood",
+    "x": 521,
+    "y": 639,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 421,
+    "title": "Iconic Weapon: Skippy",
+    "cat": "Iconic Weapon",
+    "region": "Santo Domingo",
+    "x": 646,
+    "y": 624,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 422,
+    "title": "Iconic Weapon: Genjiroh",
+    "cat": "Iconic Weapon",
+    "region": "Pacifica",
+    "x": 379,
+    "y": 830,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 423,
+    "title": "Iconic Weapon: Crash",
+    "cat": "Iconic Weapon",
+    "region": "Dogtown",
+    "x": 527,
+    "y": 824,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 424,
+    "title": "Iconic Weapon: Archangel",
+    "cat": "Iconic Weapon",
+    "region": "Badlands",
+    "x": 913,
+    "y": 657,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 425,
+    "title": "Iconic Weapon: Malorian Arms 3516",
+    "cat": "Iconic Weapon",
+    "region": "Watson",
+    "x": 480,
+    "y": 142,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 426,
+    "title": "Iconic Weapon: Comrade's Hammer",
+    "cat": "Iconic Weapon",
+    "region": "Westbrook",
+    "x": 597,
+    "y": 388,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 427,
+    "title": "Iconic Weapon: O'Five",
+    "cat": "Iconic Weapon",
+    "region": "City Center",
+    "x": 459,
+    "y": 543,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 428,
+    "title": "Iconic Weapon: Overwatch",
+    "cat": "Iconic Weapon",
+    "region": "Heywood",
+    "x": 631,
+    "y": 606,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 429,
+    "title": "Iconic Weapon: Widow Maker",
+    "cat": "Iconic Weapon",
+    "region": "Santo Domingo",
+    "x": 699,
+    "y": 669,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 430,
+    "title": "Iconic Weapon: Breakthrough",
+    "cat": "Iconic Weapon",
+    "region": "Pacifica",
+    "x": 487,
+    "y": 778,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 431,
+    "title": "Iconic Weapon: Buzzsaw",
+    "cat": "Iconic Weapon",
+    "region": "Dogtown",
+    "x": 532,
+    "y": 817,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 432,
+    "title": "Iconic Weapon: Fenrir",
+    "cat": "Iconic Weapon",
+    "region": "Badlands",
+    "x": 903,
+    "y": 600,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 433,
+    "title": "Iconic Weapon: Yinglong",
+    "cat": "Iconic Weapon",
+    "region": "Watson",
+    "x": 485,
+    "y": 207,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 434,
+    "title": "Iconic Weapon: Sovereign",
+    "cat": "Iconic Weapon",
+    "region": "Westbrook",
+    "x": 605,
+    "y": 337,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 435,
+    "title": "Iconic Weapon: Ba Xing Chong",
+    "cat": "Iconic Weapon",
+    "region": "City Center",
+    "x": 511,
+    "y": 513,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 436,
+    "title": "Iconic Weapon: Bloody Maria",
+    "cat": "Iconic Weapon",
+    "region": "Heywood",
+    "x": 531,
+    "y": 645,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 437,
+    "title": "Iconic Weapon: Byakko",
+    "cat": "Iconic Weapon",
+    "region": "Santo Domingo",
+    "x": 653,
+    "y": 581,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 438,
+    "title": "Iconic Weapon: Scalpel",
+    "cat": "Iconic Weapon",
+    "region": "Pacifica",
+    "x": 375,
+    "y": 817,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 439,
+    "title": "Iconic Weapon: Black Unicorn",
+    "cat": "Iconic Weapon",
+    "region": "Dogtown",
+    "x": 433,
+    "y": 745,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 440,
+    "title": "Iconic Weapon: Jinchu-Maru",
+    "cat": "Iconic Weapon",
+    "region": "Badlands",
+    "x": 885,
+    "y": 605,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 441,
+    "title": "Iconic Weapon: Tsumetogi",
+    "cat": "Iconic Weapon",
+    "region": "Watson",
+    "x": 477,
+    "y": 172,
+    "guide": "Iconic weapon location or reward. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 442,
+    "title": "Hidden Gem 1",
+    "cat": "Hidden Gem",
+    "region": "Westbrook",
+    "x": 542,
+    "y": 334,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 443,
+    "title": "Hidden Gem 2",
+    "cat": "Hidden Gem",
+    "region": "City Center",
+    "x": 494,
+    "y": 569,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 444,
+    "title": "Hidden Gem 3",
+    "cat": "Hidden Gem",
+    "region": "Heywood",
+    "x": 601,
+    "y": 599,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 445,
+    "title": "Hidden Gem 4",
+    "cat": "Hidden Gem",
+    "region": "Santo Domingo",
+    "x": 723,
+    "y": 677,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 446,
+    "title": "Hidden Gem 5",
+    "cat": "Hidden Gem",
+    "region": "Pacifica",
+    "x": 446,
+    "y": 795,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 447,
+    "title": "Hidden Gem 6",
+    "cat": "Hidden Gem",
+    "region": "Dogtown",
+    "x": 479,
+    "y": 754,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 448,
+    "title": "Hidden Gem 7",
+    "cat": "Hidden Gem",
+    "region": "Badlands",
+    "x": 912,
+    "y": 616,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 449,
+    "title": "Hidden Gem 8",
+    "cat": "Hidden Gem",
+    "region": "Watson",
+    "x": 415,
+    "y": 206,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 450,
+    "title": "Hidden Gem 9",
+    "cat": "Hidden Gem",
+    "region": "Westbrook",
+    "x": 561,
+    "y": 374,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 451,
+    "title": "Hidden Gem 10",
+    "cat": "Hidden Gem",
+    "region": "City Center",
+    "x": 421,
+    "y": 484,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 452,
+    "title": "Hidden Gem 11",
+    "cat": "Hidden Gem",
+    "region": "Heywood",
+    "x": 553,
+    "y": 589,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 453,
+    "title": "Hidden Gem 12",
+    "cat": "Hidden Gem",
+    "region": "Santo Domingo",
+    "x": 727,
+    "y": 632,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 454,
+    "title": "Hidden Gem 13",
+    "cat": "Hidden Gem",
+    "region": "Pacifica",
+    "x": 375,
+    "y": 845,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 455,
+    "title": "Hidden Gem 14",
+    "cat": "Hidden Gem",
+    "region": "Dogtown",
+    "x": 500,
+    "y": 724,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 456,
+    "title": "Hidden Gem 15",
+    "cat": "Hidden Gem",
+    "region": "Badlands",
+    "x": 851,
+    "y": 697,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 457,
+    "title": "Hidden Gem 16",
+    "cat": "Hidden Gem",
+    "region": "Watson",
+    "x": 482,
+    "y": 167,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 458,
+    "title": "Hidden Gem 17",
+    "cat": "Hidden Gem",
+    "region": "Westbrook",
+    "x": 627,
+    "y": 373,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 459,
+    "title": "Hidden Gem 18",
+    "cat": "Hidden Gem",
+    "region": "City Center",
+    "x": 420,
+    "y": 551,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 460,
+    "title": "Hidden Gem 19",
+    "cat": "Hidden Gem",
+    "region": "Heywood",
+    "x": 660,
+    "y": 590,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 461,
+    "title": "Hidden Gem 20",
+    "cat": "Hidden Gem",
+    "region": "Santo Domingo",
+    "x": 672,
+    "y": 680,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 462,
+    "title": "Hidden Gem 21",
+    "cat": "Hidden Gem",
+    "region": "Pacifica",
+    "x": 398,
+    "y": 778,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 463,
+    "title": "Hidden Gem 22",
+    "cat": "Hidden Gem",
+    "region": "Dogtown",
+    "x": 532,
+    "y": 724,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 464,
+    "title": "Hidden Gem 23",
+    "cat": "Hidden Gem",
+    "region": "Badlands",
+    "x": 859,
+    "y": 628,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 465,
+    "title": "Hidden Gem 24",
+    "cat": "Hidden Gem",
+    "region": "Watson",
+    "x": 418,
+    "y": 153,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 466,
+    "title": "Hidden Gem 25",
+    "cat": "Hidden Gem",
+    "region": "Westbrook",
+    "x": 547,
+    "y": 329,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 467,
+    "title": "Hidden Gem 26",
+    "cat": "Hidden Gem",
+    "region": "City Center",
+    "x": 456,
+    "y": 536,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 468,
+    "title": "Hidden Gem 27",
+    "cat": "Hidden Gem",
+    "region": "Heywood",
+    "x": 596,
+    "y": 606,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 469,
+    "title": "Hidden Gem 28",
+    "cat": "Hidden Gem",
+    "region": "Santo Domingo",
+    "x": 629,
+    "y": 666,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 470,
+    "title": "Hidden Gem 29",
+    "cat": "Hidden Gem",
+    "region": "Pacifica",
+    "x": 479,
+    "y": 816,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 471,
+    "title": "Hidden Gem 30",
+    "cat": "Hidden Gem",
+    "region": "Dogtown",
+    "x": 558,
+    "y": 795,
+    "guide": "Hidden gem loot and environmental story scene. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 472,
+    "title": "Arasaka Tower",
+    "cat": "Landmark",
+    "region": "Watson",
+    "x": 481,
+    "y": 129,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 473,
+    "title": "Konpeki Plaza",
+    "cat": "Landmark",
+    "region": "Westbrook",
+    "x": 612,
+    "y": 321,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 474,
+    "title": "Afterlife",
+    "cat": "Landmark",
+    "region": "City Center",
+    "x": 527,
+    "y": 470,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 475,
+    "title": "Lizzie's Bar",
+    "cat": "Landmark",
+    "region": "Heywood",
+    "x": 643,
+    "y": 608,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 476,
+    "title": "Megabuilding H10",
+    "cat": "Landmark",
+    "region": "Santo Domingo",
+    "x": 641,
+    "y": 578,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 477,
+    "title": "Delamain HQ",
+    "cat": "Landmark",
+    "region": "Pacifica",
+    "x": 376,
+    "y": 818,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 478,
+    "title": "Trauma Team Tower",
+    "cat": "Landmark",
+    "region": "Dogtown",
+    "x": 525,
+    "y": 736,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 479,
+    "title": "Militech HQ",
+    "cat": "Landmark",
+    "region": "Badlands",
+    "x": 862,
+    "y": 674,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 480,
+    "title": "Kang Tao HQ",
+    "cat": "Landmark",
+    "region": "Watson",
+    "x": 504,
+    "y": 129,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 481,
+    "title": "Biotechnica HQ",
+    "cat": "Landmark",
+    "region": "Westbrook",
+    "x": 662,
+    "y": 383,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 482,
+    "title": "Petrochem HQ",
+    "cat": "Landmark",
+    "region": "City Center",
+    "x": 415,
+    "y": 503,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 483,
+    "title": "City Hall",
+    "cat": "Landmark",
+    "region": "Heywood",
+    "x": 622,
+    "y": 669,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 484,
+    "title": "NCPD HQ",
+    "cat": "Landmark",
+    "region": "Santo Domingo",
+    "x": 684,
+    "y": 656,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 485,
+    "title": "Grand Imperial Mall",
+    "cat": "Landmark",
+    "region": "Pacifica",
+    "x": 351,
+    "y": 804,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 486,
+    "title": "Batty's Hotel",
+    "cat": "Landmark",
+    "region": "Dogtown",
+    "x": 513,
+    "y": 796,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 487,
+    "title": "Black Sapphire",
+    "cat": "Landmark",
+    "region": "Badlands",
+    "x": 817,
+    "y": 677,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 488,
+    "title": "Heavy Hearts",
+    "cat": "Landmark",
+    "region": "Watson",
+    "x": 503,
+    "y": 148,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 489,
+    "title": "Dogtown Stadium",
+    "cat": "Landmark",
+    "region": "Westbrook",
+    "x": 590,
+    "y": 346,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 490,
+    "title": "Spaceport",
+    "cat": "Landmark",
+    "region": "City Center",
+    "x": 500,
+    "y": 537,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 491,
+    "title": "Morro Rock",
+    "cat": "Landmark",
+    "region": "Heywood",
+    "x": 653,
+    "y": 615,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 492,
+    "title": "Laguna Bend",
+    "cat": "Landmark",
+    "region": "Santo Domingo",
+    "x": 652,
+    "y": 660,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 493,
+    "title": "Rocky Ridge",
+    "cat": "Landmark",
+    "region": "Pacifica",
+    "x": 429,
+    "y": 782,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 494,
+    "title": "Aldecaldos Camp",
+    "cat": "Landmark",
+    "region": "Dogtown",
+    "x": 543,
+    "y": 762,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": true
+  },
+  {
+    "id": 495,
+    "title": "Sunset Motel",
+    "cat": "Landmark",
+    "region": "Badlands",
+    "x": 807,
+    "y": 702,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 496,
+    "title": "Border Checkpoint",
+    "cat": "Landmark",
+    "region": "Watson",
+    "x": 447,
+    "y": 223,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 497,
+    "title": "Biotechnica Flats",
+    "cat": "Landmark",
+    "region": "Westbrook",
+    "x": 642,
+    "y": 347,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 498,
+    "title": "Red Peaks",
+    "cat": "Landmark",
+    "region": "City Center",
+    "x": 481,
+    "y": 537,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 499,
+    "title": "North Oak Sign",
+    "cat": "Landmark",
+    "region": "Heywood",
+    "x": 608,
+    "y": 594,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 500,
+    "title": "Japantown Cherry Blossom",
+    "cat": "Landmark",
+    "region": "Santo Domingo",
+    "x": 668,
+    "y": 638,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  },
+  {
+    "id": 501,
+    "title": "Kabuki Market",
+    "cat": "Landmark",
+    "region": "Pacifica",
+    "x": 384,
+    "y": 787,
+    "guide": "Notable landmark. Position approximate on static map; use in-game marker for exact entrance.",
+    "dlc": false
+  }
 ]

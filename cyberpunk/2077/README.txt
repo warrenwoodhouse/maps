@@ -14,3 +14,5 @@ District links show that district only, normal link shows every district in its 
 Phantom Liberty: ?dlc=phantomliberty
 Images: cyberpunk/2077/map.png logo.png favicon.png favicon.ico preview.png icon-*.png
 Header logo: plugins/header/logos/logos-cyberpunk2077.png in maps repository.
+
+Expanded 29 Dec 2026: 501 markers, 23 categories including Side Job, Gig, NCPD Scanner Hustle, Ripperdoc, Clothing Shop, Bar, Apartment, Metro Station, Vehicle, Iconic Weapon, Hidden Gem, Landmark. District ?district= and Phantom Liberty ?dlc=phantomliberty filters retained. Positions approximate.
