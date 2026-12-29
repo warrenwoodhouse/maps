@@ -5,7 +5,8 @@
   "category": "Base",
   "x": 800,
   "y": 620,
-  "guide": "Home base. Command Centre, Workshop, Womb, Captain's Quarters. Build modules, research, sleep before radiation curfew."
+  "guide": "Home base. Command Centre, Workshop, Womb, Captain's Quarters. Build modules, research, sleep before radiation curfew.",
+  "markerId": "base-1"
  },
  {
   "id": 2,
@@ -13,7 +14,8 @@
   "category": "Prologue",
   "x": 620,
   "y": 760,
-  "guide": "Prologue landing site. Follow flares, find crew capsules, run for base when radiation storm hits."
+  "guide": "Prologue landing site. Follow flares, find crew capsules, run for base when radiation storm hits.",
+  "markerId": "prologue-1"
  },
  {
   "id": 3,
@@ -21,7 +23,8 @@
   "category": "Resources",
   "x": 700,
   "y": 700,
-  "guide": "First shallow metals outside base. Mine fully for Workshop metals. Trophy path: The Fundamentals."
+  "guide": "First shallow metals outside base. Mine fully for Workshop metals. Trophy path: The Fundamentals.",
+  "markerId": "resources-1"
  },
  {
   "id": 4,
@@ -29,7 +32,8 @@
   "category": "Resources",
   "x": 520,
   "y": 520,
-  "guide": "Blue smoke field. Scan with five pylons, place Mining Outpost on darkest red spot, connect pylons to base."
+  "guide": "Blue smoke field. Scan with five pylons, place Mining Outpost on darkest red spot, connect pylons to base.",
+  "markerId": "resources-2"
  },
  {
   "id": 5,
@@ -37,7 +41,8 @@
   "category": "Rapidium",
   "x": 980,
   "y": 520,
-  "guide": "Glitchy distorted ground signals Rapidium. Drain shallow deposit, return sample to base, unlock Womb."
+  "guide": "Glitchy distorted ground signals Rapidium. Drain shallow deposit, return sample to base, unlock Womb.",
+  "markerId": "rapidium-1"
  },
  {
   "id": 6,
@@ -45,7 +50,8 @@
   "category": "Rapidium",
   "x": 1120,
   "y": 420,
-  "guide": "Deep Rapidium vein. Mining Outpost plus pylons. Needed for creating Alters plus Rapidium Arks."
+  "guide": "Deep Rapidium vein. Mining Outpost plus pylons. Needed for creating Alters plus Rapidium Arks.",
+  "markerId": "rapidium-2"
  },
  {
   "id": 7,
@@ -53,7 +59,8 @@
   "category": "Resources",
   "x": 380,
   "y": 380,
-  "guide": "Enriched Metals field west. Cargo pod sits between Metals plus Enriched Metals fields."
+  "guide": "Enriched Metals field west. Cargo pod sits between Metals plus Enriched Metals fields.",
+  "markerId": "resources-3"
  },
  {
   "id": 8,
@@ -61,7 +68,8 @@
   "category": "Resources",
   "x": 760,
   "y": 300,
-  "guide": "Minerals field north. Tunnel north leads towards Damaged Qubit Chip 1."
+  "guide": "Minerals field north. Tunnel north leads towards Damaged Qubit Chip 1.",
+  "markerId": "resources-4"
  },
  {
   "id": 9,
@@ -69,7 +77,8 @@
   "category": "Trophy Collectibles",
   "x": 560,
   "y": 820,
-  "guide": "Prologue pod. Calendar, Book, The History of the Universe movie. Gifts count towards Not Just An Object."
+  "guide": "Prologue pod. Calendar, Book, The History of the Universe movie. Gifts count towards Not Just An Object.",
+  "markerId": "trophycollectibles-1"
  },
  {
   "id": 10,
@@ -77,7 +86,8 @@
   "category": "Trophy Collectibles",
   "x": 900,
   "y": 800,
-  "guide": "Prologue pod. Multitool personal item gift."
+  "guide": "Prologue pod. Multitool personal item gift.",
+  "markerId": "trophycollectibles-2"
  },
  {
   "id": 11,
@@ -85,7 +95,8 @@
   "category": "Trophy Collectibles",
   "x": 460,
   "y": 460,
-  "guide": "Act 1. West of base between mining deposits. Secret Alien movie inside."
+  "guide": "Act 1. West of base between mining deposits. Secret Alien movie inside.",
+  "markerId": "trophycollectibles-3"
  },
  {
   "id": 12,
@@ -93,7 +104,8 @@
   "category": "Trophy Collectibles",
   "x": 800,
   "y": 220,
-  "guide": "Act 1. Through tunnel north of Minerals field. Upgrades Quantum Computer, more Alters."
+  "guide": "Act 1. Through tunnel north of Minerals field. Upgrades Quantum Computer, more Alters.",
+  "markerId": "trophycollectibles-4"
  },
  {
   "id": 13,
@@ -101,7 +113,8 @@
   "category": "Trophy Collectibles",
   "x": 1020,
   "y": 640,
-  "guide": "Act 1 pod. Personal item gifts."
+  "guide": "Act 1 pod. Personal item gifts.",
+  "markerId": "trophycollectibles-5"
  },
  {
   "id": 14,
@@ -109,7 +122,8 @@
   "category": "Trophy Collectibles",
   "x": 940,
   "y": 260,
-  "guide": "Act 1. North along eastern path from Mineral field, near lava river, anomaly corridor, short climb."
+  "guide": "Act 1. North along eastern path from Mineral field, near lava river, anomaly corridor, short climb.",
+  "markerId": "trophycollectibles-6"
  },
  {
   "id": 15,
@@ -117,7 +131,8 @@
   "category": "Trophy Collectibles",
   "x": 1180,
   "y": 700,
-  "guide": "Act 1 pod. Lava Lamp gift."
+  "guide": "Act 1 pod. Lava Lamp gift.",
+  "markerId": "trophycollectibles-7"
  },
  {
   "id": 16,
@@ -125,7 +140,8 @@
   "category": "Trophy Collectibles",
   "x": 300,
   "y": 620,
-  "guide": "Act 2. White cargo box on small rise near Enriched Metals deposit."
+  "guide": "Act 2. White cargo box on small rise near Enriched Metals deposit.",
+  "markerId": "trophycollectibles-8"
  },
  {
   "id": 17,
@@ -133,7 +149,8 @@
   "category": "Trophy Collectibles",
   "x": 1240,
   "y": 360,
-  "guide": "Act 2 higher level pod near crashed cargo pod. Upgraded Climbing Hook helps."
+  "guide": "Act 2 higher level pod near crashed cargo pod. Upgraded Climbing Hook helps.",
+  "markerId": "trophycollectibles-9"
  },
  {
   "id": 18,
@@ -141,7 +158,8 @@
   "category": "Trophy Collectibles",
   "x": 660,
   "y": 180,
-  "guide": "Act 2 pod. Future Ex-Girlfriend movie inside."
+  "guide": "Act 2 pod. Future Ex-Girlfriend movie inside.",
+  "markerId": "trophycollectibles-10"
  },
  {
   "id": 19,
@@ -149,7 +167,8 @@
   "category": "Trophy Collectibles",
   "x": 220,
   "y": 300,
-  "guide": "Act 2. Northwest of Rapidium deposit, cave under bridge to forest. Anomalies dense, bring Luminator plus batteries. Full Quantum Computer."
+  "guide": "Act 2. Northwest of Rapidium deposit, cave under bridge to forest. Anomalies dense, bring Luminator plus batteries. Full Quantum Computer.",
+  "markerId": "trophycollectibles-11"
  },
  {
   "id": 20,
@@ -157,7 +176,8 @@
   "category": "Trophy Collectibles",
   "x": 340,
   "y": 180,
-  "guide": "Act 2. Northwest tunnel from Metals deposit."
+  "guide": "Act 2. Northwest tunnel from Metals deposit.",
+  "markerId": "trophycollectibles-12"
  },
  {
   "id": 21,
@@ -165,7 +185,8 @@
   "category": "Trophy Collectibles",
   "x": 820,
   "y": 940,
-  "guide": "Act 2. Ruined TUR vehicle, southern gorge. Mind Wipe movie inside."
+  "guide": "Act 2. Ruined TUR vehicle, southern gorge. Mind Wipe movie inside.",
+  "markerId": "trophycollectibles-13"
  },
  {
   "id": 22,
@@ -173,7 +194,8 @@
   "category": "Trophy Collectibles",
   "x": 1080,
   "y": 180,
-  "guide": "Act 3. Cave from Rapidium towards Enriched Metals, ledge path south, pod at edge."
+  "guide": "Act 3. Cave from Rapidium towards Enriched Metals, ledge path south, pod at edge.",
+  "markerId": "trophycollectibles-14"
  },
  {
   "id": 23,
@@ -181,7 +203,8 @@
   "category": "Trophy Collectibles",
   "x": 480,
   "y": 900,
-  "guide": "Act 3. Dark canyon southwest of base."
+  "guide": "Act 3. Dark canyon southwest of base.",
+  "markerId": "trophycollectibles-15"
  },
  {
   "id": 24,
@@ -189,7 +212,8 @@
   "category": "Trophy Collectibles",
   "x": 1320,
   "y": 560,
-  "guide": "Act 3. Rebels base containers. Movie collectible."
+  "guide": "Act 3. Rebels base containers. Movie collectible.",
+  "markerId": "trophycollectibles-16"
  },
  {
   "id": 25,
@@ -197,7 +221,8 @@
   "category": "Trophy Collectibles",
   "x": 1040,
   "y": 300,
-  "guide": "Act 3. North of Rapidium deposit, climb ledge, cave holds Ask Me Something Only I Would Know plus Secret Message From Earth."
+  "guide": "Act 3. North of Rapidium deposit, climb ledge, cave holds Ask Me Something Only I Would Know plus Secret Message From Earth.",
+  "markerId": "trophycollectibles-17"
  },
  {
   "id": 26,
@@ -205,7 +230,8 @@
   "category": "Trophy Collectibles",
   "x": 600,
   "y": 1020,
-  "guide": "Act 3 pod. Personal item gift."
+  "guide": "Act 3 pod. Personal item gift.",
+  "markerId": "trophycollectibles-18"
  },
  {
   "id": 27,
@@ -213,7 +239,8 @@
   "category": "Trophy Collectibles",
   "x": 1360,
   "y": 820,
-  "guide": "Act 3 pod. Band T-Shirt gift."
+  "guide": "Act 3 pod. Band T-Shirt gift.",
+  "markerId": "trophycollectibles-19"
  },
  {
   "id": 28,
@@ -221,7 +248,8 @@
   "category": "Anomalies",
   "x": 1160,
   "y": 240,
-  "guide": "Glowing green Interal Vein. Planetary Samples for advanced research. Appears as sun closes in."
+  "guide": "Glowing green Interal Vein. Planetary Samples for advanced research. Appears as sun closes in.",
+  "markerId": "anomalies-1"
  },
  {
   "id": 29,
@@ -229,7 +257,8 @@
   "category": "Anomalies",
   "x": 260,
   "y": 760,
-  "guide": "Planetary Samples source. Purple question mark on in-game map."
+  "guide": "Planetary Samples source. Purple question mark on in-game map.",
+  "markerId": "anomalies-2"
  },
  {
   "id": 30,
@@ -237,7 +266,8 @@
   "category": "Anomalies",
   "x": 880,
   "y": 420,
-  "guide": "Anomaly field. Walk into anomalies deliberately with shield until counter reaches twenty for trophy progress."
+  "guide": "Anomaly field. Walk into anomalies deliberately with shield until counter reaches twenty for trophy progress.",
+  "markerId": "anomalies-3"
  },
  {
   "id": 31,
@@ -245,7 +275,8 @@
   "category": "Anomalies",
   "x": 1220,
   "y": 920,
-  "guide": "Act 3 prism anomalies dense. Clear with Luminator before exploring."
+  "guide": "Act 3 prism anomalies dense. Clear with Luminator before exploring.",
+  "markerId": "anomalies-4"
  },
  {
   "id": 32,
@@ -253,7 +284,8 @@
   "category": "Anomalies",
   "x": 720,
   "y": 860,
-  "guide": "Time dilation anomaly. Sneak around edge, avoid losing hours."
+  "guide": "Time dilation anomaly. Sneak around edge, avoid losing hours.",
+  "markerId": "anomalies-5"
  },
  {
   "id": 33,
@@ -261,7 +293,8 @@
   "category": "Areas",
   "x": 980,
   "y": 180,
-  "guide": "Lava river east. Climbing hook routes north."
+  "guide": "Lava river east. Climbing hook routes north.",
+  "markerId": "areas-1"
  },
  {
   "id": 34,
@@ -269,7 +302,8 @@
   "category": "Areas",
   "x": 300,
   "y": 420,
-  "guide": "Bridge towards forest part, cave beneath holds Broken Qubit Chip 3 route."
+  "guide": "Bridge towards forest part, cave beneath holds Broken Qubit Chip 3 route.",
+  "markerId": "areas-2"
  },
  {
   "id": 35,
@@ -277,7 +311,8 @@
   "category": "Areas",
   "x": 760,
   "y": 980,
-  "guide": "Southern gorge, TUR vehicle wreck, Mind Wipe pod."
+  "guide": "Southern gorge, TUR vehicle wreck, Mind Wipe pod.",
+  "markerId": "areas-3"
  },
  {
   "id": 36,
@@ -285,7 +320,8 @@
   "category": "Areas",
   "x": 1280,
   "y": 620,
-  "guide": "Act 3 rebels base. Movie pod among containers. Reunited storyline area."
+  "guide": "Act 3 rebels base. Movie pod among containers. Reunited storyline area.",
+  "markerId": "areas-4"
  },
  {
   "id": 37,
@@ -293,7 +329,8 @@
   "category": "Trophies",
   "x": 860,
   "y": 560,
-  "guide": "Pet Molly sheep during Prologue for Baaa! missable. Sheep leaves base in Act 2."
+  "guide": "Pet Molly sheep during Prologue for Baaa! missable. Sheep leaves base in Act 2.",
+  "markerId": "trophies-1"
  },
  {
   "id": 38,
@@ -301,7 +338,8 @@
   "category": "Trophies",
   "x": 920,
   "y": 700,
-  "guide": "Build all five Rapidium Arks before finale for Ark trophies."
+  "guide": "Build all five Rapidium Arks before finale for Ark trophies.",
+  "markerId": "trophies-2"
  },
  {
   "id": 39,
@@ -309,7 +347,8 @@
   "category": "Trophies",
   "x": 800,
   "y": 580,
-  "guide": "Save manually on day of Act 2 treatment choice. Implants gives Corporate Plug, alternative gives Bold Science branch."
+  "guide": "Save manually on day of Act 2 treatment choice. Implants gives Corporate Plug, alternative gives Bold Science branch.",
+  "markerId": "trophies-3"
  },
  {
   "id": 40,
@@ -317,7 +356,8 @@
   "category": "Trophies",
   "x": 840,
   "y": 600,
-  "guide": "Create Tabula Rasa Alter for Awareness. Crew planning matters, six slots from nine named plus Tabula Rasa."
+  "guide": "Create Tabula Rasa Alter for Awareness. Crew planning matters, six slots from nine named plus Tabula Rasa.",
+  "markerId": "trophies-4"
  },
  {
   "id": 41,
@@ -325,7 +365,8 @@
   "category": "Demo",
   "x": 660,
   "y": 700,
-  "guide": "2024/2025 demo. Prologue route, captain capsule found intact on climb from landing site."
+  "guide": "2024/2025 demo. Prologue route, captain capsule found intact on climb from landing site.",
+  "markerId": "demo-1"
  },
  {
   "id": 42,
@@ -333,7 +374,8 @@
   "category": "Demo",
   "x": 560,
   "y": 660,
-  "guide": "2024/2025 demo. Vista over beach capsules, no survivors, mobile base opposite."
+  "guide": "2024/2025 demo. Vista over beach capsules, no survivors, mobile base opposite.",
+  "markerId": "demo-2"
  },
  {
   "id": 43,
@@ -341,7 +383,8 @@
   "category": "Demo",
   "x": 720,
   "y": 680,
-  "guide": "2024/2025 demo. Radiation warning, sprint to shielded mobile base."
+  "guide": "2024/2025 demo. Radiation warning, sprint to shielded mobile base.",
+  "markerId": "demo-3"
  },
  {
   "id": 44,
@@ -349,7 +392,8 @@
   "category": "Demo",
   "x": 780,
   "y": 600,
-  "guide": "2024/2025 demo. First base call, static contact listed Unknown."
+  "guide": "2024/2025 demo. First base call, static contact listed Unknown.",
+  "markerId": "demo-4"
  },
  {
   "id": 45,
@@ -357,7 +401,8 @@
   "category": "Demo",
   "x": 480,
   "y": 580,
-  "guide": "2024/2025 demo. Blue smoke organics near base, early surveying plus pylons."
+  "guide": "2024/2025 demo. Blue smoke organics near base, early surveying plus pylons.",
+  "markerId": "demo-5"
  },
  {
   "id": 46,
@@ -365,7 +410,8 @@
   "category": "Demo",
   "x": 820,
   "y": 640,
-  "guide": "2024/2025 demo. Branching life tree, Technician Jan path chosen."
+  "guide": "2024/2025 demo. Branching life tree, Technician Jan path chosen.",
+  "markerId": "demo-6"
  },
  {
   "id": 47,
@@ -373,7 +419,8 @@
   "category": "Demo",
   "x": 860,
   "y": 660,
-  "guide": "2024/2025 demo. First Alter created, Technician Jan wakes."
+  "guide": "2024/2025 demo. First Alter created, Technician Jan wakes.",
+  "markerId": "demo-7"
  },
  {
   "id": 48,
@@ -381,6 +428,7 @@
   "category": "Demo",
   "x": 900,
   "y": 620,
-  "guide": "2024/2025 demo ending beat. Base journey begins with Technician Jan aboard."
+  "guide": "2024/2025 demo ending beat. Base journey begins with Technician Jan aboard.",
+  "markerId": "demo-8"
  }
 ]
