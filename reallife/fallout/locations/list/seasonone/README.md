@@ -1,10 +1,13 @@
 # Fallout Season One Vaults Board Locations
+List by [Warren Woodhouse](https://warrenwoodhouse.github.io/) and [Cirrus](https://warrenwoodhouse.github.io/blogs/cirralis/members/cirrus)
 
-![Vault-Tec board with Vault numbers and unknown dots marked ?](vaults-board-numbered.png)
+![Vault-Tec board with Vault numbers and unknown dots marked ?](vaults-board-numbered-2.png)
+Locations approximated and estimated by [Cirrus](https://warrenwoodhouse.github.io/blogs/cirralis/members/cirrus)
 
-The board in Fallout Season One shows blue dots with no Vault numbers printed beside them. The dots were checked against the numbered Vault markers on the Fallout real life map at https://warrenwoodhouse.github.io/maps/reallife/fallout. Each known Vault number is used once only, on the board dot closest to that Vault marker on the actual map. Every other dot is unknown and labelled ?1, ?2, ?3 and so on. Coordinates are estimated from the board position and are approximate rather than exact Vault entrances.
+The board in Fallout Season One shows blue dots with no Vault numbers printed beside them. The dots were checked against the numbered Vault markers on the [Fallout Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/fallout). Each known Vault number is used once only, on the board dot closest to that Vault marker on the actual map. Every other dot is unknown and labelled ?1, ?2, ?3 and so on. Coordinates are estimated from the board position and are approximate rather than exact Vault entrances.
 
-Known or possible matches: 22 dots. Unknown: 94 dots.
+* Known or possible matches: 22 dots
+* Unknown: 94 dots
 
 ## Unknown Vault numbers
 
@@ -250,3 +253,6 @@ Each number below appears once only. The match is a location match against the a
 - **114.** Vault-Tec Board Vault 114 (Vault 118 (possible, unconfirmed)) — 44.65936, -70.74056
 - **115.** Vault-Tec Board Vault 115 (Vault 81 (possible, unconfirmed)) — 43.41175, -70.04229
 - **116.** Vault-Tec Board Vault 116 (Vault 114 (possible, unconfirmed)) — 42.83991, -69.46874
+
+# Disclosure
+Not entirely 100% accurate due to the image and the episode lacking suitable context material for said locations, so this was compiled against the current known locations that are available on my real life map.
