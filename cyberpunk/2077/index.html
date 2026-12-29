@@ -39,7 +39,7 @@ map.attributionControl.setPrefix('Map by Warren Woodhouse');
 function latlng(m){return [H-m.y/1000*H,m.x]}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function shareUrl(e){return location.href.split('?')[0].split('#')[0]+'?'+e}
-function iconFor(m){return L.icon({iconUrl:'assets/pins/'+window.ICONS[m.cat],iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-16],className:found[m.id]?'found-pin':''})}
+function iconFor(m){return L.icon({iconUrl:window.ICONS[m.cat],iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-16],className:found[m.id]?'found-pin':''})}
 function popup(m){return '<h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+' · '+esc(m.region)+(m.dlc?' · Phantom Liberty':'')+'</em></p><p>'+esc(m.guide)+'</p><label><input type="checkbox" data-found="'+m.id+'" '+(found[m.id]?'checked':'')+'> Found</label><p><a href="'+shareUrl('pin='+m.id)+'">Share this marker</a></p>'}
 var layer=L.layerGroup().addTo(map),objs={};
 function visible(m){return activeCats.includes(m.cat)&&(!dlcOnly||m.dlc)&&(!regionFilter||m.region===regionFilter)}
