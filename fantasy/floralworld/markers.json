@@ -1,0 +1,137 @@
+[
+  {
+    "id": "flower-1",
+    "markerId": "flower-1",
+    "title": "First Bloom",
+    "cat": "Flower",
+    "x": 560,
+    "y": 237.5,
+    "guide": "The first red bloom of Petal Fields. Wave first here."
+  },
+  {
+    "id": "flower-2",
+    "markerId": "flower-2",
+    "title": "Golden Marigold Ring",
+    "cat": "Flower",
+    "x": 660,
+    "y": 300.0,
+    "guide": "A ring of mustard marigolds."
+  },
+  {
+    "id": "flower-3",
+    "markerId": "flower-3",
+    "title": "Orange Poppy Steps",
+    "cat": "Flower",
+    "x": 480,
+    "y": 175.0,
+    "guide": "Orange steps down to Teal Lagoon."
+  },
+  {
+    "id": "place-1",
+    "markerId": "place-1",
+    "title": "Blush Bay",
+    "cat": "Place",
+    "x": 100,
+    "y": 450.0,
+    "guide": "Pink shore with teal bobble islands."
+  },
+  {
+    "id": "place-2",
+    "markerId": "place-2",
+    "title": "Teal Lagoon",
+    "cat": "Place",
+    "x": 320,
+    "y": 162.5,
+    "guide": "A teardrop lagoon, calm as glass."
+  },
+  {
+    "id": "place-3",
+    "markerId": "place-3",
+    "title": "Mustard Meadows",
+    "cat": "Place",
+    "x": 570,
+    "y": 525.0,
+    "guide": "Golden grass under a round sun."
+  },
+  {
+    "id": "place-4",
+    "markerId": "place-4",
+    "title": "Yellow Chair Hill",
+    "cat": "Place",
+    "x": 840,
+    "y": 175.0,
+    "guide": "Sit, look over Petal Fields, rest."
+  },
+  {
+    "id": "place-5",
+    "markerId": "place-5",
+    "title": "Black Frame Gate",
+    "cat": "Place",
+    "x": 900,
+    "y": 475.0,
+    "guide": "A doorway frame to the striped beyond."
+  },
+  {
+    "id": "secret-1",
+    "markerId": "secret-1",
+    "title": "Bobble Islands",
+    "cat": "Secret",
+    "x": 40,
+    "y": 337.5,
+    "guide": "Three teal bobbles in Blush Bay."
+  },
+  {
+    "id": "secret-2",
+    "markerId": "secret-2",
+    "title": "Twin Black Lines",
+    "cat": "Secret",
+    "x": 280,
+    "y": 512.5,
+    "guide": "Two tall lines hum when wind passes."
+  },
+  {
+    "id": "secret-3",
+    "markerId": "secret-3",
+    "title": "Pink Door Cellar",
+    "cat": "Secret",
+    "x": 60,
+    "y": 50.0,
+    "guide": "A pink door in the black corner."
+  },
+  {
+    "id": "secret-4",
+    "markerId": "secret-4",
+    "title": "Striped Waterfall",
+    "cat": "Secret",
+    "x": 940,
+    "y": 325.0,
+    "guide": "Curved teal stripes fall forever."
+  },
+  {
+    "id": "quest-1",
+    "markerId": "quest-1",
+    "title": "Petal Post Office",
+    "cat": "Quest",
+    "x": 620,
+    "y": 350.0,
+    "guide": "Deliver a petal letter to Chair Hill."
+  },
+  {
+    "id": "quest-2",
+    "markerId": "quest-2",
+    "title": "Lagoon Lanterns",
+    "cat": "Quest",
+    "x": 380,
+    "y": 262.5,
+    "guide": "Light five lanterns round the lagoon."
+  },
+  {
+    "id": "quest-3",
+    "markerId": "quest-3",
+    "title": "Frame Key",
+    "cat": "Quest",
+    "x": 800,
+    "y": 400.0,
+    "guide": "Find the key that opens Black Frame Gate."
+  }
+]

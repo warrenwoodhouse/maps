@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Floral World Interactive Map - Maps - Warren Woodhouse</title>
+<meta name="description" content="Floral World fantasy interactive map, Blush Bay, Teal Lagoon, Mustard Meadows, Petal Fields, filters, search, offline.">
+<link rel="icon" href="favicon.ico"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#241d20">
+<link rel="preload" as="image" href="map.webp">
+<link rel="stylesheet" href="assets/leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#241d20;color:#fff}
+.hero{text-align:center;padding:14px 10px 4px}.hero img{width:min(680px,92vw)}.hero p{color:#f3c6bd;max-width:820px;margin:6px auto}
+.searchbar{text-align:center;padding:8px}.searchbar input{width:min(680px,94%);padding:12px;border:3px solid #f2cd55;border-radius:10px;background:#171214;color:#fff;font-size:17px}
+#progress{text-align:center;color:#f2cd55;font-weight:700;padding:4px}
+.share-row{text-align:center;padding:6px}.share-row button{margin:3px;padding:8px 12px;border-radius:999px;border:2px solid #f2cd55;background:#3a2a30;color:#fff;cursor:pointer}
+#mapwrap{position:relative;width:min(1240px,97vw);margin:10px auto 18px}
+#map{height:76vh;min-height:500px;border:4px solid #f2cd55;border-radius:14px;background:#f6f0e7;z-index:1}
+.leaflet-container{background:#f6f0e7}.leaflet-control-attribution{background:rgba(36,29,32,.88)!important;color:#fff!important}.leaflet-control-attribution a{color:#f2cd55!important}
+#filters{position:absolute;right:12px;top:12px;z-index:600;background:rgba(36,29,32,.92);border:2px solid #f2cd55;border-radius:12px;padding:10px 12px;max-width:230px}
+#filters h2{font-size:16px;margin:0 0 6px;color:#f2cd55}#filters label{display:block;padding:3px 0;cursor:pointer}
+.found-pin{opacity:.32!important;filter:grayscale(1)}
+#results{width:min(900px,94vw);margin:0 auto 20px}.result-row{display:flex;justify-content:space-between;gap:10px;padding:8px;border-bottom:1px solid #5a454c}.result-row.found{opacity:.5;filter:grayscale(.8)}
+.jump{background:none;border:0;color:#fff;text-align:left;font-size:16px;cursor:pointer}.hint{text-align:center;color:#ddd;padding:0 12px 16px}
+@media(max-width:560px){#map{height:68vh;min-height:430px}#filters{max-width:170px;font-size:14px}}
+</style></head><body>
+<script src="../../plugins/header/plugin.js"></script><site-header data-brand="floralworld" title="Floral World Interactive Map - Maps - Warren Woodhouse"></site-header>
+<div class="hero"><img src="logo.png" alt="Floral World Interactive Map">
+<p>A made-up fantasy world from blush pink, teal, mustard, black frames, yellow chairs, red-orange-yellow blooms. Select a category in the filter box on the map, for example <a href="?filters=flower" style="color:#f2cd55">Flowers only</a>.</p></div>
+<div class="searchbar"><input id="search" list="pin-names" placeholder="Search Blush Bay, Petal Fields, Chair Hill…" autocomplete="off" aria-label="Search map markers"><datalist id="pin-names"></datalist></div>
+<div id="progress"></div>
+<div class="share-row"><button id="share-filters">Copy share link with filters</button><button id="share-embed">Copy embed code</button><button id="show-all">Show all categories</button></div>
+<div id="mapwrap"><div id="map"></div><div id="filters"><h2>Filters</h2></div></div>
+<div id="results"></div>
+<p class="hint">Found pins dim, stay dimmed when filters change, restore colour when unticked. Progress saved on this device. Works offline after first visit.</p>
+<script src="assets/leaflet.js"></script>
+<script>
+var MARKERS=[{"id": "flower-1", "markerId": "flower-1", "title": "First Bloom", "cat": "Flower", "x": 560, "y": 237.5, "guide": "The first red bloom of Petal Fields. Wave first here."}, {"id": "flower-2", "markerId": "flower-2", "title": "Golden Marigold Ring", "cat": "Flower", "x": 660, "y": 300.0, "guide": "A ring of mustard marigolds."}, {"id": "flower-3", "markerId": "flower-3", "title": "Orange Poppy Steps", "cat": "Flower", "x": 480, "y": 175.0, "guide": "Orange steps down to Teal Lagoon."}, {"id": "place-1", "markerId": "place-1", "title": "Blush Bay", "cat": "Place", "x": 100, "y": 450.0, "guide": "Pink shore with teal bobble islands."}, {"id": "place-2", "markerId": "place-2", "title": "Teal Lagoon", "cat": "Place", "x": 320, "y": 162.5, "guide": "A teardrop lagoon, calm as glass."}, {"id": "place-3", "markerId": "place-3", "title": "Mustard Meadows", "cat": "Place", "x": 570, "y": 525.0, "guide": "Golden grass under a round sun."}, {"id": "place-4", "markerId": "place-4", "title": "Yellow Chair Hill", "cat": "Place", "x": 840, "y": 175.0, "guide": "Sit, look over Petal Fields, rest."}, {"id": "place-5", "markerId": "place-5", "title": "Black Frame Gate", "cat": "Place", "x": 900, "y": 475.0, "guide": "A doorway frame to the striped beyond."}, {"id": "secret-1", "markerId": "secret-1", "title": "Bobble Islands", "cat": "Secret", "x": 40, "y": 337.5, "guide": "Three teal bobbles in Blush Bay."}, {"id": "secret-2", "markerId": "secret-2", "title": "Twin Black Lines", "cat": "Secret", "x": 280, "y": 512.5, "guide": "Two tall lines hum when wind passes."}, {"id": "secret-3", "markerId": "secret-3", "title": "Pink Door Cellar", "cat": "Secret", "x": 60, "y": 50.0, "guide": "A pink door in the black corner."}, {"id": "secret-4", "markerId": "secret-4", "title": "Striped Waterfall", "cat": "Secret", "x": 940, "y": 325.0, "guide": "Curved teal stripes fall forever."}, {"id": "quest-1", "markerId": "quest-1", "title": "Petal Post Office", "cat": "Quest", "x": 620, "y": 350.0, "guide": "Deliver a petal letter to Chair Hill."}, {"id": "quest-2", "markerId": "quest-2", "title": "Lagoon Lanterns", "cat": "Quest", "x": 380, "y": 262.5, "guide": "Light five lanterns round the lagoon."}, {"id": "quest-3", "markerId": "quest-3", "title": "Frame Key", "cat": "Quest", "x": 800, "y": 400.0, "guide": "Find the key that opens Black Frame Gate."}];
+var ICONS={Flower:'icon-flower.png',Place:'icon-place.png',Secret:'icon-secret.png',Quest:'icon-quest.png'};
+var KEY='floralworld-found',found={};try{found=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+var params=new URLSearchParams(location.search);
+var cats=[...new Set(MARKERS.map(m=>m.cat))];
+var active=params.get('filters')?params.get('filters').split(',').map(s=>cats.find(c=>c.toLowerCase()===s.toLowerCase())).filter(Boolean):cats.slice();
+if(!active.length)active=cats.slice();
+var H=625,W=1000,bounds=[[0,0],[H,W]];
+var map=L.map('map',{crs:L.CRS.Simple,minZoom:-2,maxZoom:3,zoomSnap:.25});
+var img=L.imageOverlay('map.webp',bounds).addTo(map);var fb=false;
+function fallback(){if(fb)return;fb=true;img.setUrl('map.png')}
+img.on('error',fallback);if(img.getElement())img.getElement().addEventListener('error',fallback,{once:true});
+map.fitBounds(bounds);map.setMaxBounds(bounds);map.attributionControl.setPrefix('Map by Warren Woodhouse');
+var layer=L.layerGroup().addTo(map),pinById={};
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function shareUrl(q){return location.href.split('?')[0]+'?'+q}
+function copy(t){if(navigator.clipboard)navigator.clipboard.writeText(t)}
+function iconFor(m){return L.icon({iconUrl:ICONS[m.cat],iconSize:[38,38],iconAnchor:[19,36],popupAnchor:[0,-34],className:found[m.markerId]?'found-pin':''})}
+function popup(m){return '<h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+'</em></p><p>'+esc(m.guide)+'</p><label><input type="checkbox" data-found="'+m.markerId+'" '+(found[m.markerId]?'checked':'')+'> Found</label><p><a href="'+shareUrl('marker='+m.markerId)+'">Share this marker</a></p>'}
+function visible(m){return active.includes(m.cat)}
+function render(){
+ layer.clearLayers();pinById={};
+ MARKERS.filter(visible).forEach(m=>{var p=L.marker([m.y,m.x],{icon:iconFor(m)}).bindPopup(popup(m)).addTo(layer);pinById[m.markerId]=p;p.on('click',()=>{try{var u=new URL(location.href);u.searchParams.set('marker',m.markerId);history.replaceState(null,'',u)}catch(e){}})});
+ document.getElementById('progress').textContent=MARKERS.filter(m=>found[m.markerId]).length+' of '+MARKERS.length+' found · '+MARKERS.filter(visible).length+' markers showing';
+ var f=document.getElementById('filters');f.querySelectorAll('label').forEach(e=>e.remove());
+ cats.forEach(c=>{var l=document.createElement('label');l.innerHTML='<input type="checkbox" data-cat="'+c+'" '+(active.includes(c)?'checked':'')+'> '+c+' ('+MARKERS.filter(m=>m.cat===c).length+')';f.append(l)});
+ renderResults();
+}
+function renderResults(){
+ var q=document.getElementById('search').value.trim().toLowerCase();
+ var hits=q?MARKERS.filter(m=>(m.title+' '+m.cat+' '+m.guide).toLowerCase().includes(q)):[];
+ document.getElementById('results').innerHTML=hits.map(m=>'<div class="result-row '+(found[m.markerId]?'found':'')+'"><button class="jump" data-jump="'+m.markerId+'">'+esc(m.title)+' <small>'+esc(m.cat)+'</small></button><label><input type="checkbox" data-found="'+m.markerId+'" '+(found[m.markerId]?'checked':'')+'> Found</label></div>').join('');
+}
+MARKERS.forEach(m=>{var o=document.createElement('option');o.value=m.title;document.getElementById('pin-names').append(o)});
+document.getElementById('search').addEventListener('input',renderResults);
+document.addEventListener('change',e=>{
+ if(e.target.dataset.found!==undefined){found[e.target.dataset.found]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(found))}catch(err){}render()}
+ if(e.target.dataset.cat){var c=e.target.dataset.cat;active=e.target.checked?[...new Set([...active,c])]:active.filter(x=>x!==c);if(!active.length)active=[];render()}
+});
+document.addEventListener('click',e=>{var id=e.target.dataset&&e.target.dataset.jump;if(id)jump(id)});
+function jump(id){var m=MARKERS.find(x=>x.markerId===id);if(!m)return;if(!active.includes(m.cat)){active.push(m.cat);render()}map.setView([m.y,m.x],1);setTimeout(()=>pinById[id]&&pinById[id].openPopup(),250);try{var u=new URL(location.href);u.searchParams.set('marker',id);history.replaceState(null,'',u)}catch(e){}}
+document.getElementById('share-filters').onclick=()=>copy(shareUrl('filters='+active.map(c=>c.toLowerCase()).join(',')));
+document.getElementById('share-embed').onclick=()=>copy('<iframe src="'+shareUrl('filters='+active.map(c=>c.toLowerCase()).join(','))+'" width="100%" height="700" style="border:0" loading="lazy" title="Floral World Interactive Map"></iframe>');
+document.getElementById('show-all').onclick=()=>{active=cats.slice();render()};
+render();
+var sm=params.get('marker');if(sm)jump(sm);
+if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+</script></body></html>
