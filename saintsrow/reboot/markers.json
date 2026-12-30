@@ -5447,7 +5447,8 @@
   "x": 2479,
   "y": 1214,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "fasttravel-7"
+  "markerId": "fasttravel-7",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 546,
@@ -5457,7 +5458,8 @@
   "x": 2538,
   "y": 1237,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "dlc-1"
+  "markerId": "dlc-1",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 547,
@@ -5467,7 +5469,8 @@
   "x": 2585,
   "y": 1260,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "dlc-2"
+  "markerId": "dlc-2",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 548,
@@ -5477,7 +5480,8 @@
   "x": 2505,
   "y": 1284,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "dlc-3"
+  "markerId": "dlc-3",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 549,
@@ -5487,7 +5491,8 @@
   "x": 2472,
   "y": 1346,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "sidehustles-42"
+  "markerId": "sidehustles-42",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 550,
@@ -5497,7 +5502,8 @@
   "x": 2571,
   "y": 1315,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "stores-37"
+  "markerId": "stores-37",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 551,
@@ -5507,7 +5513,8 @@
   "x": 2637,
   "y": 1362,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "sidehustles-43"
+  "markerId": "sidehustles-43",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 552,
@@ -5517,7 +5524,8 @@
   "x": 2499,
   "y": 1416,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "sidehustles-44"
+  "markerId": "sidehustles-44",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 553,
@@ -5527,7 +5535,8 @@
   "x": 2604,
   "y": 1237,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "hiddenhistory-17"
+  "markerId": "hiddenhistory-17",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 554,
@@ -5537,7 +5546,8 @@
   "x": 2552,
   "y": 1377,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "photohunts-44"
+  "markerId": "photohunts-44",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 555,
@@ -5547,7 +5557,8 @@
   "x": 2525,
   "y": 1323,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "dlc-4"
+  "markerId": "dlc-4",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 556,
@@ -5557,7 +5568,8 @@
   "x": 2598,
   "y": 1292,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "dlc-5"
+  "markerId": "dlc-5",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 557,
@@ -5567,7 +5579,8 @@
   "x": 2558,
   "y": 1214,
   "guide": "Sunshine Springs DLC district, south-east corner of Santo Ileso, south-east of the Rojas Desert along Route 22. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "dlc-6"
+  "markerId": "dlc-6",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 558,
@@ -5577,7 +5590,8 @@
   "x": 2459,
   "y": 1307,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "threats-76"
+  "markerId": "threats-76",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 559,
@@ -5587,7 +5601,8 @@
   "x": 2519,
   "y": 1292,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "threats-77"
+  "markerId": "threats-77",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 560,
@@ -5597,7 +5612,8 @@
   "x": 2492,
   "y": 1377,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "threats-78"
+  "markerId": "threats-78",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 561,
@@ -5607,7 +5623,8 @@
   "x": 2479,
   "y": 1471,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "threats-79"
+  "markerId": "threats-79",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 562,
@@ -5617,7 +5634,8 @@
   "x": 2618,
   "y": 1331,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Sunshine Springs district at the bottom-right of Rojas Desert South, following the Wand map area.",
-  "markerId": "threats-80"
+  "markerId": "threats-80",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 563,
@@ -5627,7 +5645,8 @@
   "x": 144,
   "y": 1279,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-7"
+  "markerId": "dlc-7",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 564,
@@ -5637,7 +5656,8 @@
   "x": 208,
   "y": 1342,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "stores-38"
+  "markerId": "stores-38",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 565,
@@ -5647,7 +5667,8 @@
   "x": 247,
   "y": 1300,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "sidehustles-45"
+  "markerId": "sidehustles-45",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 566,
@@ -5657,7 +5678,8 @@
   "x": 87,
   "y": 1230,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "sidehustles-46"
+  "markerId": "sidehustles-46",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 567,
@@ -5667,7 +5689,8 @@
   "x": 292,
   "y": 1352,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "fasttravel-8"
+  "markerId": "fasttravel-8",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 568,
@@ -5677,7 +5700,8 @@
   "x": 170,
   "y": 1377,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "hiddenhistory-18"
+  "markerId": "hiddenhistory-18",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 569,
@@ -5687,7 +5711,8 @@
   "x": 234,
   "y": 1391,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "stores-39"
+  "markerId": "stores-39",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 570,
@@ -5697,7 +5722,8 @@
   "x": 68,
   "y": 1328,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-8"
+  "markerId": "dlc-8",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 571,
@@ -5707,7 +5733,8 @@
   "x": 272,
   "y": 1412,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-9"
+  "markerId": "dlc-9",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 572,
@@ -5717,7 +5744,8 @@
   "x": 125,
   "y": 1342,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-10"
+  "markerId": "dlc-10",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 573,
@@ -5727,7 +5755,8 @@
   "x": 164,
   "y": 1321,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-11"
+  "markerId": "dlc-11",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 574,
@@ -5737,7 +5766,8 @@
   "x": 100,
   "y": 1391,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-12"
+  "markerId": "dlc-12",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 575,
@@ -5747,7 +5777,8 @@
   "x": 196,
   "y": 1412,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-13"
+  "markerId": "dlc-13",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 576,
@@ -5757,7 +5788,8 @@
   "x": 151,
   "y": 1440,
   "guide": "Vallejo DLC district, south-west of the Gehenna Badlands. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "dlc-14"
+  "markerId": "dlc-14",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 577,
@@ -5767,7 +5799,8 @@
   "x": 55,
   "y": 1279,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "threats-81"
+  "markerId": "threats-81",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 578,
@@ -5777,7 +5810,8 @@
   "x": 221,
   "y": 1265,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "threats-82"
+  "markerId": "threats-82",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 579,
@@ -5787,7 +5821,8 @@
   "x": 106,
   "y": 1314,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "threats-83"
+  "markerId": "threats-83",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 580,
@@ -5797,7 +5832,8 @@
   "x": 260,
   "y": 1363,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "threats-84"
+  "markerId": "threats-84",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 581,
@@ -5807,7 +5843,8 @@
   "x": 183,
   "y": 1468,
   "guide": "Threats appear after a venture is built in the district. Pin placed on the generated Vallejo district at the bottom-left of Badlands South, following the Wand map area.",
-  "markerId": "threats-85"
+  "markerId": "threats-85",
+  "dlc": "asongoficeanddust"
  },
  {
   "id": 582,
@@ -5817,7 +5854,8 @@
   "x": 1245,
   "y": 655,
   "guide": "Standalone DLC mode on Boot Hill island, launched from the Murder Circus phone app.",
-  "markerId": "dlc-15"
+  "markerId": "dlc-15",
+  "dlc": "event"
  },
  {
   "id": 583,
@@ -6297,7 +6335,8 @@
   "x": 2578,
   "y": 1346,
   "guide": "Sunshine Springs. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
-  "markerId": "wanted-12"
+  "markerId": "wanted-12",
+  "dlc": "theheistandthehazardous"
  },
  {
   "id": 631,
