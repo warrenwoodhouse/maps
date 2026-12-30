@@ -1,4 +1,4 @@
-const CACHE_NAME = `interactive-map-${new URL(self.registration.scope).pathname}`;
+const CACHE_NAME = `interactive-map-v2-${new URL(self.registration.scope).pathname}`;
 self.addEventListener('install', event => {
     event.waitUntil((async () => {
         const cache = await caches.open(CACHE_NAME);
@@ -7,7 +7,31 @@ self.addEventListener('install', event => {
             'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
             'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
             'https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js',
-            'https://warrenwoodhouse.github.io/maps/plugins/offlinefunctionalityandcheckbox/plugin.js'
+            'https://warrenwoodhouse.github.io/maps/plugins/offlinefunctionalityandcheckbox/plugin.js',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/map.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/plugin.js',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/favicon.ico',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-area.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-backtrack.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-book.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-caravan.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-chad.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-church.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-completionist.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-lookout.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-marker.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-memory.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-observatory.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-perceptualmotion.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-phone.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-pub.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-radio.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-readymeal.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-surgery.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-trainset.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-trainspotter.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-water.png',
+            'https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/icon-youarehere.png'
         ];
         await Promise.all(assets.map(async url => {
             try {
