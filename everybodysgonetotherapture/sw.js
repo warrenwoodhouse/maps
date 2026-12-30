@@ -1,4 +1,4 @@
-const CACHE_NAME = `interactive-map-v3-${new URL(self.registration.scope).pathname}`;
+const CACHE_NAME = `interactive-map-v4-${new URL(self.registration.scope).pathname}`;
 self.addEventListener('install', event => {
     event.waitUntil((async () => {
         const cache = await caches.open(CACHE_NAME);
