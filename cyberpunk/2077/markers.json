@@ -9362,7 +9362,7 @@
  },
  {
   "id": 852,
-  "title": "Airdrop: Montezuma\u2019s Throne tower (Taigan)",
+  "title": "Airdrop: Montezuma’s Throne tower (Taigan)",
   "cat": "Airdrop",
   "region": "Dogtown",
   "x": 486,
@@ -10891,12 +10891,12 @@
  },
  {
   "id": 991,
-  "title": "Burrito XXL Vending Machine (V\u2019s Apartment H10)",
+  "title": "Burrito XXL Vending Machine (V’s Apartment H10)",
   "cat": "Vending Machine",
   "region": "Watson",
   "x": 502,
   "y": 176,
-  "guide": "Inside V\u2019s Megabuilding H10 apartment. Sells Burrito XXL variants.",
+  "guide": "Inside V’s Megabuilding H10 apartment. Sells Burrito XXL variants.",
   "dlc": false,
   "markerId": "vendingmachine-57"
  },
@@ -10979,7 +10979,7 @@
  },
  {
   "id": 999,
-  "title": "Apartment Collectible: Jackie\u2019s pin-up posters",
+  "title": "Apartment Collectible: Jackie’s pin-up posters",
   "cat": "Minor Collectible",
   "region": "Watson",
   "x": 514,
@@ -10990,7 +10990,7 @@
  },
  {
   "id": 1000,
-  "title": "Apartment Collectible: Misty\u2019s dreamcatcher",
+  "title": "Apartment Collectible: Misty’s dreamcatcher",
   "cat": "Minor Collectible",
   "region": "Watson",
   "x": 529,
@@ -11023,7 +11023,7 @@
  },
  {
   "id": 1003,
-  "title": "Apartment Collectible: Judy\u2019s diving equipment",
+  "title": "Apartment Collectible: Judy’s diving equipment",
   "cat": "Minor Collectible",
   "region": "Watson",
   "x": 529,
@@ -11056,7 +11056,7 @@
  },
  {
   "id": 1006,
-  "title": "Apartment Collectible: Kerry\u2019s vinyl record player",
+  "title": "Apartment Collectible: Kerry’s vinyl record player",
   "cat": "Minor Collectible",
   "region": "Watson",
   "x": 523,
@@ -11067,7 +11067,7 @@
  },
  {
   "id": 1007,
-  "title": "Apartment Collectible: Scorpion\u2019s action figure",
+  "title": "Apartment Collectible: Scorpion’s action figure",
   "cat": "Minor Collectible",
   "region": "Watson",
   "x": 513,
@@ -11166,7 +11166,7 @@
  },
  {
   "id": 1016,
-  "title": "Apartment Collectible: Johnny\u2019s records",
+  "title": "Apartment Collectible: Johnny’s records",
   "cat": "Minor Collectible",
   "region": "Watson",
   "x": 535,
@@ -11361,5 +11361,16 @@
   "guide": "Playable arcade cabinet. Beat the high score for prizes. Approximate district placement on static map; search the named area, check rooftops, alleys, bodies and containers nearby.",
   "dlc": false,
   "markerId": "arcademachine-8"
+ },
+ {
+  "id": 1034,
+  "title": "The Streetkid, El Coyote Cojo",
+  "cat": "Streetkid",
+  "region": "Heywood",
+  "x": 501,
+  "y": 678,
+  "guide": "Streetkid lifepath opening job. Starts at El Coyote Cojo in The Glen, Heywood. Take the elevator to the garage during the job.",
+  "dlc": false,
+  "markerId": "streetkid-1"
  }
 ]

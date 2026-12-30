@@ -21,3 +21,4 @@ Full coverage expansion 29 Dec 2026: 1033 markers. Hidden Gems expanded to distr
 Marker share links use ?marker=category-number (e.g. ?marker=mainjob-1). Old ?pin=<number> links still work.
 Map image is HQ WebP (map.webp, quality 95) replacing the 15 MB map.png for faster loading. PiNgStR page loader plugin (warrenwoodhouse/pingstr) included in the page head with a map.webp preload.
 Map image path is absolute: https://warrenwoodhouse.github.io/maps/cyberpunk/2077/map.webp (preload and Leaflet overlay). If the WebP fails to load, the page falls back once to https://warrenwoodhouse.github.io/maps/cyberpunk/2077/map.png.
+Streetkid lifepath marker added 30 Dec 2026: 1034 markers. Category filter ?filters=streetkid, marker ?marker=streetkid-1, El Coyote Cojo in The Glen, Heywood.
