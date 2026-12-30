@@ -5818,5 +5818,585 @@
   "y": 655,
   "guide": "Standalone DLC mode on Boot Hill island, launched from the Murder Circus phone app.",
   "markerId": "dlc-15"
+ },
+ {
+  "id": 583,
+  "title": "Main Mission: First Fucking Day",
+  "cat": "Main Missions",
+  "district": "Badlands South",
+  "x": 284,
+  "y": 1059,
+  "guide": "Badlands South. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-1"
+ },
+ {
+  "id": 584,
+  "title": "Main Mission: Morning Commute",
+  "cat": "Main Missions",
+  "district": "Lakeshore South",
+  "x": 723,
+  "y": 612,
+  "guide": "Lakeshore South. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-2"
+ },
+ {
+  "id": 585,
+  "title": "Main Mission: Making Rent",
+  "cat": "Main Missions",
+  "district": "Lakeshore South",
+  "x": 751,
+  "y": 612,
+  "guide": "Lakeshore South. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-3"
+ },
+ {
+  "id": 586,
+  "title": "Main Mission: Observe and Report",
+  "cat": "Main Missions",
+  "district": "Lakeshore North",
+  "x": 878,
+  "y": 326,
+  "guide": "Lakeshore North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-4"
+ },
+ {
+  "id": 587,
+  "title": "Main Mission: A Piece of the Action",
+  "cat": "Main Missions",
+  "district": "El Dorado",
+  "x": 1196,
+  "y": 1053,
+  "guide": "El Dorado. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-5"
+ },
+ {
+  "id": 588,
+  "title": "Main Mission: The Peter Principle",
+  "cat": "Main Missions",
+  "district": "Lakeshore North",
+  "x": 934,
+  "y": 326,
+  "guide": "Lakeshore North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-6"
+ },
+ {
+  "id": 589,
+  "title": "Main Mission: Be Your Own Boss",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1835,
+  "y": 443,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-7"
+ },
+ {
+  "id": 590,
+  "title": "Main Mission: Take Me to Church",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1863,
+  "y": 443,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-8"
+ },
+ {
+  "id": 591,
+  "title": "Main Mission: Office Decor",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1891,
+  "y": 443,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-9"
+ },
+ {
+  "id": 592,
+  "title": "Main Mission: Shootin' the Shit",
+  "cat": "Main Missions",
+  "district": "Badlands North",
+  "x": 263,
+  "y": 526,
+  "guide": "Badlands North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-10"
+ },
+ {
+  "id": 593,
+  "title": "Main Mission: The Fast and the Foodiest",
+  "cat": "Main Missions",
+  "district": "West Providencia",
+  "x": 2068,
+  "y": 752,
+  "guide": "West Providencia. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-11"
+ },
+ {
+  "id": 594,
+  "title": "Main Mission: Networking",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1975,
+  "y": 443,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-12"
+ },
+ {
+  "id": 595,
+  "title": "Main Mission: Neenah's Car",
+  "cat": "Main Missions",
+  "district": "Smelterville West",
+  "x": 1715,
+  "y": 1080,
+  "guide": "Smelterville West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-13"
+ },
+ {
+  "id": 596,
+  "title": "Main Mission: Idol Threat",
+  "cat": "Main Missions",
+  "district": "Marina West",
+  "x": 1452,
+  "y": 293,
+  "guide": "Marina West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-14"
+ },
+ {
+  "id": 597,
+  "title": "Main Mission: Aggressive Recruiting",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1891,
+  "y": 467,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-15"
+ },
+ {
+  "id": 598,
+  "title": "Main Mission: The Dustmoot",
+  "cat": "Main Missions",
+  "district": "Rojas Desert South",
+  "x": 2293,
+  "y": 1199,
+  "guide": "Rojas Desert South. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-16"
+ },
+ {
+  "id": 599,
+  "title": "Main Mission: The Forge",
+  "cat": "Main Missions",
+  "district": "Marina East",
+  "x": 1802,
+  "y": 261,
+  "guide": "Marina East. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-17"
+ },
+ {
+  "id": 600,
+  "title": "Main Mission: Drawing Heat",
+  "cat": "Main Missions",
+  "district": "Old Town East",
+  "x": 2256,
+  "y": 500,
+  "guide": "Old Town East. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-18"
+ },
+ {
+  "id": 601,
+  "title": "Main Mission: The Rod Warrior",
+  "cat": "Main Missions",
+  "district": "Rojas Desert North",
+  "x": 2239,
+  "y": 549,
+  "guide": "Rojas Desert North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-19"
+ },
+ {
+  "id": 602,
+  "title": "Main Mission: Unto the Breach",
+  "cat": "Main Missions",
+  "district": "Badlands North",
+  "x": 207,
+  "y": 574,
+  "guide": "Badlands North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-20"
+ },
+ {
+  "id": 603,
+  "title": "Main Mission: The Frontier",
+  "cat": "Main Missions",
+  "district": "Badlands North",
+  "x": 235,
+  "y": 574,
+  "guide": "Badlands North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-21"
+ },
+ {
+  "id": 604,
+  "title": "Main Mission: Body of Evidence",
+  "cat": "Main Missions",
+  "district": "East Flats",
+  "x": 584,
+  "y": 763,
+  "guide": "East Flats. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-22"
+ },
+ {
+  "id": 605,
+  "title": "Main Mission: Donut Run",
+  "cat": "Main Missions",
+  "district": "West Providencia",
+  "x": 2068,
+  "y": 800,
+  "guide": "West Providencia. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-23"
+ },
+ {
+  "id": 606,
+  "title": "Main Mission: Idol Hands",
+  "cat": "Main Missions",
+  "district": "Monte Vista",
+  "x": 1966,
+  "y": 163,
+  "guide": "Monte Vista. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-24"
+ },
+ {
+  "id": 607,
+  "title": "Main Mission: Corporate Retreat",
+  "cat": "Main Missions",
+  "district": "Monte Vista",
+  "x": 1826,
+  "y": 187,
+  "guide": "Monte Vista. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-25"
+ },
+ {
+  "id": 608,
+  "title": "Main Mission: The Great Train Robbery",
+  "cat": "Main Missions",
+  "district": "Rojas Desert North",
+  "x": 2267,
+  "y": 573,
+  "guide": "Rojas Desert North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-26"
+ },
+ {
+  "id": 609,
+  "title": "Main Mission: Good Cop/Bad Cop",
+  "cat": "Main Missions",
+  "district": "Old Town East",
+  "x": 2172,
+  "y": 548,
+  "guide": "Old Town East. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-27"
+ },
+ {
+  "id": 610,
+  "title": "Main Mission: Art Appreciation",
+  "cat": "Main Missions",
+  "district": "Marina West",
+  "x": 1508,
+  "y": 341,
+  "guide": "Marina West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-28"
+ },
+ {
+  "id": 611,
+  "title": "Main Mission: Going Overboard",
+  "cat": "Main Missions",
+  "district": "Lake Sabastian",
+  "x": 1227,
+  "y": 722,
+  "guide": "Lake Sabastian. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-29"
+ },
+ {
+  "id": 612,
+  "title": "Main Mission: Non-Compete Clause",
+  "cat": "Main Missions",
+  "district": "Lakeshore North",
+  "x": 934,
+  "y": 422,
+  "guide": "Lakeshore North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-30"
+ },
+ {
+  "id": 613,
+  "title": "Main Mission: Severance Package",
+  "cat": "Main Missions",
+  "district": "Badlands North",
+  "x": 179,
+  "y": 622,
+  "guide": "Badlands North. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-31"
+ },
+ {
+  "id": 614,
+  "title": "Main Mission: After Party",
+  "cat": "Main Missions",
+  "district": "El Dorado",
+  "x": 1112,
+  "y": 1173,
+  "guide": "El Dorado. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-32"
+ },
+ {
+  "id": 615,
+  "title": "Main Mission: High Noon",
+  "cat": "Main Missions",
+  "district": "Rojas Desert South",
+  "x": 2265,
+  "y": 1271,
+  "guide": "Rojas Desert South. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-33"
+ },
+ {
+  "id": 616,
+  "title": "Main Mission: Showdown",
+  "cat": "Main Missions",
+  "district": "Badlands South",
+  "x": 368,
+  "y": 1179,
+  "guide": "Badlands South. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-34"
+ },
+ {
+  "id": 617,
+  "title": "Main Mission: Let's Build a Skyscraper",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1947,
+  "y": 539,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-35"
+ },
+ {
+  "id": 618,
+  "title": "Main Mission: Best Friends Forever",
+  "cat": "Main Missions",
+  "district": "Old Town West",
+  "x": 1975,
+  "y": 539,
+  "guide": "Old Town West. Main mission start area, district-approximate; start it from the Missions app.",
+  "markerId": "mainmissions-36"
+ },
+ {
+  "id": 619,
+  "title": "Wanted: Snitches",
+  "cat": "Wanted",
+  "district": "Lakeshore North",
+  "x": 814,
+  "y": 344,
+  "guide": "Lakeshore North. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-1"
+ },
+ {
+  "id": 620,
+  "title": "Wanted: Car Rustler",
+  "cat": "Wanted",
+  "district": "Old Town West",
+  "x": 1891,
+  "y": 437,
+  "guide": "Old Town West. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-2"
+ },
+ {
+  "id": 621,
+  "title": "Wanted: Foreign Spy",
+  "cat": "Wanted",
+  "district": "Lakeshore South",
+  "x": 787,
+  "y": 630,
+  "guide": "Lakeshore South. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-3"
+ },
+ {
+  "id": 622,
+  "title": "Wanted: Muscleheads",
+  "cat": "Wanted",
+  "district": "West Providencia",
+  "x": 2084,
+  "y": 746,
+  "guide": "West Providencia. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-4"
+ },
+ {
+  "id": 623,
+  "title": "Wanted: Meth Cookery",
+  "cat": "Wanted",
+  "district": "Rojas Desert North",
+  "x": 2259,
+  "y": 525,
+  "guide": "Rojas Desert North. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-5"
+ },
+ {
+  "id": 624,
+  "title": "Wanted: Necromancer",
+  "cat": "Wanted",
+  "district": "West Providencia",
+  "x": 2012,
+  "y": 776,
+  "guide": "West Providencia. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-6"
+ },
+ {
+  "id": 625,
+  "title": "Wanted: Un Mecanico",
+  "cat": "Wanted",
+  "district": "East Providencia",
+  "x": 2336,
+  "y": 862,
+  "guide": "East Providencia. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-7"
+ },
+ {
+  "id": 626,
+  "title": "Wanted: Kart Queen",
+  "cat": "Wanted",
+  "district": "East Flats",
+  "x": 628,
+  "y": 739,
+  "guide": "East Flats. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-8"
+ },
+ {
+  "id": 627,
+  "title": "Wanted: Backstabbers",
+  "cat": "Wanted",
+  "district": "El Dorado",
+  "x": 1104,
+  "y": 1131,
+  "guide": "El Dorado. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-9"
+ },
+ {
+  "id": 628,
+  "title": "Wanted: Marshall VIP",
+  "cat": "Wanted",
+  "district": "Monte Vista",
+  "x": 1882,
+  "y": 169,
+  "guide": "Monte Vista. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-10"
+ },
+ {
+  "id": 629,
+  "title": "Wanted: Demon Slayer",
+  "cat": "Wanted",
+  "district": "Badlands South",
+  "x": 376,
+  "y": 1137,
+  "guide": "Badlands South. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-11"
+ },
+ {
+  "id": 630,
+  "title": "Wanted: Producer Credit (Sunshine Springs)",
+  "cat": "Wanted",
+  "district": "Sunshine Springs",
+  "x": 2523,
+  "y": 1298,
+  "guide": "Sunshine Springs. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "markerId": "wanted-12"
+ },
+ {
+  "id": 631,
+  "title": "Armored Truck (random event)",
+  "cat": "Armored Trucks",
+  "district": "El Dorado",
+  "x": 1200,
+  "y": 1061,
+  "guide": "El Dorado. Random repeatable event, often near banks and casinos; watch for the white truck icon on the minimap.",
+  "markerId": "armoredtrucks-1"
+ },
+ {
+  "id": 632,
+  "title": "Headquarters: Saints Church",
+  "cat": "Locations",
+  "district": "Old Town West",
+  "x": 1891,
+  "y": 467,
+  "guide": "Saints HQ church. District-approximate pin.",
+  "markerId": "locations-1"
+ },
+ {
+  "id": 633,
+  "title": "Headquarters Garage",
+  "cat": "Locations",
+  "district": "Old Town West",
+  "x": 1936,
+  "y": 492,
+  "guide": "Vehicle garage beside the HQ church. District-approximate pin.",
+  "markerId": "locations-2"
+ },
+ {
+  "id": 634,
+  "title": "Headquarters Helipad",
+  "cat": "Locations",
+  "district": "Old Town West",
+  "x": 1846,
+  "y": 492,
+  "guide": "Helipad beside the HQ garage, unlocked by The Forge. District-approximate pin.",
+  "markerId": "locations-3"
+ },
+ {
+  "id": 635,
+  "title": "Headquarters Boat Dock",
+  "cat": "Locations",
+  "district": "Old Town West",
+  "x": 1891,
+  "y": 537,
+  "guide": "Boat dock access near HQ / shoreline. District-approximate pin.",
+  "markerId": "locations-4"
+ },
+ {
+  "id": 636,
+  "title": "Apartment (starting home)",
+  "cat": "Locations",
+  "district": "Lakeshore South",
+  "x": 751,
+  "y": 660,
+  "guide": "Starting apartment area. District-approximate pin.",
+  "markerId": "locations-5"
+ },
+ {
+  "id": 637,
+  "title": "Saints Tower",
+  "cat": "Locations",
+  "district": "Old Town West",
+  "x": 1971,
+  "y": 417,
+  "guide": "Saints Tower, built after all ventures. District-approximate pin.",
+  "markerId": "locations-6"
+ },
+ {
+  "id": 638,
+  "title": "Helicopter: Monte Vista mansion",
+  "cat": "Helicopters",
+  "district": "Monte Vista",
+  "x": 1942,
+  "y": 179,
+  "guide": "Respawning helicopter at the mansion helipad north-east of HQ. District-approximate pin.",
+  "markerId": "helicopters-1"
+ },
+ {
+  "id": 639,
+  "title": "Helicopter: El Dorado lake",
+  "cat": "Helicopters",
+  "district": "El Dorado",
+  "x": 1060,
+  "y": 1161,
+  "guide": "Helipad helicopter beside the lake in El Dorado. District-approximate pin.",
+  "markerId": "helicopters-2"
+ },
+ {
+  "id": 640,
+  "title": "Helicopter: Badlands North prison",
+  "cat": "Helicopters",
+  "district": "Badlands North",
+  "x": 275,
+  "y": 630,
+  "guide": "Helicopter spawn south of the Marshall prison. District-approximate pin.",
+  "markerId": "helicopters-3"
  }
 ]
