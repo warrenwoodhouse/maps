@@ -15,4 +15,12 @@ Districts overlay: `districts.png` sits beside `index.html` with the marker icon
 
 Demon Slayer: six Halloween event markers added. Five ghost events plus Quinn. Districts from Saints Row Wiki event references. Hexy Halloween is a cosmetic pack with no map locations.
 
-Icons: every filter category uses `icon-<categoryslug>.png` in this folder. Example: Demon Slayer uses `icon-demonslayer.png`. Easter Eggs uses `icon-eastereggs.png`.
+Icons: extracted overlay icons now drive the final map. Collectibles use the magnifying glass. Threats use the knuckle duster. Photo Hunts use the camera. Weather Stations use the weather vane. Dumpster Diving uses the dumpster. Hidden History uses the open chest. Fast Travel uses the sign. Shooting Galleries use the target. Rooftop Access uses the arrow. Lost Wheels use the car. Armored Trucks use the car. Helicopters use the helicopter cargo icon.
+
+Stores split by type. Friendly Fire uses the weapon icon. Needle shops use the tattoo icon. Dance, arcade, art, studio shops use the theatre masks. Other stores use the clothing shirt.
+
+Side Hustles split by type. @Tcha uses the phone star. Pony Express uses the car. Riding Shotgun uses the sniper. Choplifting uses the helicopter cargo icon. Wingsuit Saboteur uses the shark.
+
+Drug Pallet Pickups render as grouped cluster icons. Thirty-five clusters use `icon-drugpalletpickups-x3.png`. Five clusters use `icon-drugpalletpickups-x4.png`. Each cluster popup lists every pickup in that cluster with its own found tick box plus share link. Search still finds individual pickups. Progress still counts all 125 pickups.
+
+Uniform pins remain for Main Missions, Easter Eggs, Ventures, DLC, Wanted, Locations, Demon Slayer. All icon files sit in this folder beside `index.html`.
