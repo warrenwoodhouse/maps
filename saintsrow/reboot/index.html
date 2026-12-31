@@ -83,7 +83,7 @@ function init(){cats().forEach(c=>active[c]=true);
  if(districtFilter==='sunshinesprings'||dlcFilter==='theheistandthehazardous')map.fitBounds([[40,930],[190,1065]]);else if(districtFilter==='vallejo'||dlcFilter==='asongoficeanddust')map.fitBounds([[0,0],[150,150]]);else if(dlcFilter==='event')map.setView([mapHeight-268,547],0);
  var target=params.get('marker');if(target)target=target.replace(/^busstops-/,'busstop-');if(target&&markerObjs[target])setTimeout(()=>{map.setView(markerObjs[target].getLatLng(),1);markerObjs[target].openPopup()},300);
 }
-document.addEventListener('DOMContentLoaded',init);
+document.addEventListener('error',e=>{var i=e.target;if(i&&i.tagName==='IMG'&&i.src.includes('icon-busstop.png'))i.src=i.src.replace('icon-busstop.png','icon-bus-stops.png')},true);document.addEventListener('DOMContentLoaded',init);
 document.body.addEventListener('change',e=>{if(e.target.dataset.found){found[e.target.dataset.found]=e.target.checked;save();render()}});
 document.body.addEventListener('click',e=>{var b=e.target.closest('[data-share],[data-jump]');if(b&&b.dataset.share){var m=markers.find(x=>x.markerId===b.dataset.share);copy(shareUrl(m),b)}if(b&&b.dataset.jump&&markerObjs[b.dataset.jump]){map.setView(markerObjs[b.dataset.jump].getLatLng(),1);markerObjs[b.dataset.jump].openPopup()}
  if(e.target.id==='resetview')map.fitBounds([[0,0],[mapHeight,mapWidth]]);
