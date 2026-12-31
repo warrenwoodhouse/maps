@@ -28,3 +28,5 @@ Uniform pins remain for Main Missions, Easter Eggs, Ventures, DLC, Wanted, Locat
 Map canvas: native 1065 x 596 brightened Santo Ileso image. Marker coordinates use that width and height.
 
 Historical: ten markers from the Museum of Santo Ileso Fort Cullen map, filter link ?filters=historical (also ?filter=historical). Fort Cullen compound buildings pin their modern footprints where present. Barracks tents, horseramp, El Mercado de la Diligencias plus the stagecoach station are labelled vanished or approximate in their popups. La Iglesia de la Anunciación pins the Saints HQ church footprint in Old Town Shoreline.
+
+Trails filter: ?filters=trails (8 trailhead and trail sign markers). Historical filter: ?filters=historical.
