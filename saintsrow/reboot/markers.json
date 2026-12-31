@@ -5084,9 +5084,9 @@
   "title": "JimRob Garage",
   "cat": "Ventures",
   "district": "West Providencia",
-  "x": 792.448,
-  "y": 297.447,
-  "guide": "Fixed starting venture. JimRob Garage is fixed in West Providencia.",
+  "x": 705,
+  "y": 320,
+  "guide": "Fixed starting venture. JimRob Garage in West Providencia, east of Panther Rock. MapGenie Vacant Lot district slot.",
   "markerId": "ventures-1"
  },
  {
@@ -5096,7 +5096,7 @@
   "district": "Smelterville West",
   "x": 640,
   "y": 425,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Smelterville West; player chooses which venture builds there.",
   "markerId": "ventures-2"
  },
  {
@@ -5106,7 +5106,7 @@
   "district": "Old Town West",
   "x": 690,
   "y": 235,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Old Town West; player chooses which venture builds there.",
   "markerId": "ventures-3"
  },
  {
@@ -5116,7 +5116,7 @@
   "district": "Lakeshore South",
   "x": 390,
   "y": 255,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Lakeshore South; player chooses which venture builds there.",
   "markerId": "ventures-4"
  },
  {
@@ -5126,7 +5126,7 @@
   "district": "Smelterville East",
   "x": 740,
   "y": 400,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Smelterville East; player chooses which venture builds there.",
   "markerId": "ventures-5"
  },
  {
@@ -5136,7 +5136,7 @@
   "district": "Marina West",
   "x": 570,
   "y": 160,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Marina West; player chooses which venture builds there.",
   "markerId": "ventures-6"
  },
  {
@@ -5146,7 +5146,7 @@
   "district": "East Flats",
   "x": 390,
   "y": 345,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for East Flats; player chooses which venture builds there.",
   "markerId": "ventures-7"
  },
  {
@@ -5156,7 +5156,7 @@
   "district": "West Flats",
   "x": 335,
   "y": 330,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for West Flats; player chooses which venture builds there.",
   "markerId": "ventures-8"
  },
  {
@@ -5166,7 +5166,7 @@
   "district": "El Dorado",
   "x": 520,
   "y": 390,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for El Dorado; player chooses which venture builds there.",
   "markerId": "ventures-9"
  },
  {
@@ -5176,7 +5176,7 @@
   "district": "Mercado",
   "x": 630,
   "y": 340,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Mercado; player chooses which venture builds there.",
   "markerId": "ventures-10"
  },
  {
@@ -5186,7 +5186,7 @@
   "district": "Monte Vista",
   "x": 705,
   "y": 135,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Monte Vista; player chooses which venture builds there.",
   "markerId": "ventures-11"
  },
  {
@@ -5196,7 +5196,7 @@
   "district": "Marina East",
   "x": 650,
   "y": 165,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Marina East; player chooses which venture builds there.",
   "markerId": "ventures-12"
  },
  {
@@ -5206,7 +5206,7 @@
   "district": "Old Town East",
   "x": 750,
   "y": 230,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for Old Town East; player chooses which venture builds there.",
   "markerId": "ventures-13"
  },
  {
@@ -5216,7 +5216,7 @@
   "district": "East Providencia",
   "x": 755,
   "y": 335,
-  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. Player-placed venture slot, illustrative district placement only.",
+  "guide": "Player-placed through Empire Table. Pin shows a possible district slot, not a fixed location. District audit 2026-12-31: position checked against MapGenie, Wand, Google Images and Warren overlays; landmark-approximate where the exact building footprint is not exposed. MapGenie Vacant Lot for East Providencia; player chooses which venture builds there.",
   "markerId": "ventures-14"
  },
  {
@@ -5226,7 +5226,7 @@
   "district": "Lakeshore North",
   "x": 464,
   "y": 184,
-  "guide": "Saints Tower epilogue HQ in Lakeshore North, between the L marker and the last E of Lakeshore, on the edge road above the E. Player-placed venture; Warren placement.",
+  "guide": "Saints Tower epilogue HQ building spot on the MapGenie Vacant Lot in Lakeshore North, between the L marker and the last E of Lakeshore, on the edge road above the E. Warren placement.",
   "markerId": "ventures-15"
  },
  {
@@ -6512,7 +6512,7 @@
   "district": "Lakeshore North",
   "x": 464,
   "y": 184,
-  "guide": "Saints Tower epilogue HQ in Lakeshore North, between the L marker and the last E of Lakeshore, on the edge road above the E. Player-placed venture; Warren placement.",
+  "guide": "Saints Tower epilogue HQ building spot on the MapGenie Vacant Lot in Lakeshore North, between the L marker and the last E of Lakeshore, on the edge road above the E. Warren placement.",
   "markerId": "locations-6"
  },
  {
