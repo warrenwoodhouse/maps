@@ -6683,5 +6683,195 @@
   "y": 152,
   "guide": "Bear Lake small lake in north-east Marina West, bear statue in the water. Pin uses the Bear Lake fast travel spot.",
   "markerId": "trails-8"
+ },
+ {
+  "id": 665,
+  "title": "Bus Stop: Holy Mountain",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 935,
+  "y": 95,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 1 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-1"
+ },
+ {
+  "id": 666,
+  "title": "Bus Stop: Rotten Cave",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 905,
+  "y": 105,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 2 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-2"
+ },
+ {
+  "id": 667,
+  "title": "Bus Stop: Amazing",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 925,
+  "y": 120,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 3 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-3"
+ },
+ {
+  "id": 668,
+  "title": "Bus Stop: Ghetto Cave",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 895,
+  "y": 138,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 4 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-4"
+ },
+ {
+  "id": 669,
+  "title": "Bus Stop: Weed Camp",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 875,
+  "y": 158,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 5 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-5"
+ },
+ {
+  "id": 670,
+  "title": "Bus Stop: Rally Riverspot",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 860,
+  "y": 182,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 6 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-6"
+ },
+ {
+  "id": 671,
+  "title": "Bus Stop: Roundabout",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 845,
+  "y": 208,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 7 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-7"
+ },
+ {
+  "id": 672,
+  "title": "Bus Stop: Playground",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert North",
+  "x": 832,
+  "y": 232,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 8 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-8"
+ },
+ {
+  "id": 673,
+  "title": "Bus Stop: NI Museum",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 845,
+  "y": 262,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 9 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-9"
+ },
+ {
+  "id": 674,
+  "title": "Bus Stop: Cookdown Town",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 862,
+  "y": 292,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 10 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-10"
+ },
+ {
+  "id": 675,
+  "title": "Bus Stop: Desert",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 850,
+  "y": 322,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 11 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-11"
+ },
+ {
+  "id": 676,
+  "title": "Bus Stop: Abandoned Cafe",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 865,
+  "y": 352,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 12 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-12"
+ },
+ {
+  "id": 677,
+  "title": "Bus Stop: HOT DOGS",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 880,
+  "y": 380,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 13 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-13"
+ },
+ {
+  "id": 678,
+  "title": "Bus Stop: Silly Savanna",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 895,
+  "y": 405,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 14 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-14"
+ },
+ {
+  "id": 679,
+  "title": "Bus Stop: Raccoon",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 890,
+  "y": 427,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 15 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-15"
+ },
+ {
+  "id": 680,
+  "title": "Bus Stop: Canyon Rock",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 875,
+  "y": 452,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 16 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-16"
+ },
+ {
+  "id": 681,
+  "title": "Bus Stop: Wild West",
+  "cat": "Bus Stops",
+  "district": "Rojas Desert South",
+  "x": 860,
+  "y": 478,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 17 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "markerId": "busstops-17"
+ },
+ {
+  "id": 682,
+  "title": "Bus Stop: Apollo's Coffee, El Dorado",
+  "cat": "Bus Stops",
+  "district": "El Dorado",
+  "x": 539.446,
+  "y": 358.466,
+  "guide": "Sourced exact. Bus stop in front of Apollo's Coffee in north-east El Dorado, beside the Poker Chips collectible. Public collectible guides place Poker Chips at this bus stop.",
+  "markerId": "busstops-18"
+ },
+ {
+  "id": 683,
+  "title": "Bus Stop: East Flats, Grandma Pickup",
+  "cat": "Bus Stops",
+  "district": "East Flats",
+  "x": 385,
+  "y": 365,
+  "guide": "Sourced approximate. Millennial Wanted contract sends you to pick up Grandma at a bus stop in East Flats, near Meeker Mall and The Swole Hole area. Exact shelter may need in-game refinement.",
+  "markerId": "busstops-19"
  }
 ]
