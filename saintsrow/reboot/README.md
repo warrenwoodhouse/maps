@@ -32,3 +32,5 @@ Historical: ten markers from the Museum of Santo Ileso Fort Cullen map, filter l
 Trails filter: ?filters=trails (8 trailhead and trail sign markers). Historical filter: ?filters=historical.
 
 Overlay check 2026-12-31: Warren discoveries, collectibles, side hustles, threats, stores overlays registered to the native 1065 x 596 map. Singing Bush, Smelterville West Pony Express, Wearhard Industrial Clothing moved to clear overlay anchors. Historical, Trails, Rojas Desert South corrections preserved. Cache v28.
+
+Wingsuit Challenge filter: `?filters=wingsuitchallenge` (5 Kaijuice Wingsuit Event markers, district-approximate).
