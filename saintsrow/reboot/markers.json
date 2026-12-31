@@ -174,9 +174,9 @@
   "title": "Singing Bush",
   "cat": "Collectibles",
   "district": "Badlands South",
-  "x": 347.205,
-  "y": 444.497,
-  "guide": "Badlands South. Position from Warren overlay map.",
+  "x": 552.8,
+  "y": 473.4,
+  "guide": "Badlands South. Small island in the Rio Salinas south of the lake. Position corrected from Warren overlay map.",
   "markerId": "collectibles-18"
  },
  {
@@ -4344,9 +4344,9 @@
   "title": "Side Hustle: Pony Express",
   "cat": "Side Hustles",
   "district": "Smelterville West",
-  "x": 709.346,
-  "y": 441.642,
-  "guide": "Smelterville West. Position from Warren overlay map.",
+  "x": 714.9,
+  "y": 475.9,
+  "guide": "Smelterville West. South-eastern part of Smelterville West by the southern pier. Position corrected from Warren overlay map.",
   "markerId": "sidehustles-3"
  },
  {
@@ -4904,9 +4904,9 @@
   "title": "Store: Wearhard Industrial Clothing",
   "cat": "Stores",
   "district": "Smelterville East",
-  "x": 689.32,
-  "y": 432.629,
-  "guide": "Smelterville East. Position from Warren overlay map.",
+  "x": 670.0,
+  "y": 417.1,
+  "guide": "Smelterville East. Position corrected from Warren overlay map.",
   "markerId": "stores-18"
  },
  {
@@ -6566,7 +6566,7 @@
  },
  {
   "id": 653,
-  "title": "La Iglesia de la Anunciaci\u00f3n",
+  "title": "La Iglesia de la Anunciación",
   "cat": "Historical",
   "district": "Old Town Shoreline",
   "x": 676,
