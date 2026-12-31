@@ -36,4 +36,4 @@ Overlay check 2026-12-31: Warren discoveries, collectibles, side hustles, threat
 Wingsuit Challenge filter: `?filters=wingsuitchallenge` (5 Kaijuice Wingsuit Event markers, district-approximate).
 
 Bus Stop filter: `?filters=busstop` (19 bus stop markers, icon `icon-busstop.png`, marker IDs `busstop-1` to `busstop-19`).
-Saints: The Church marker saints-1 in Old Town Shoreline, filter link ?filters=saints. Pin sits on the TOWN word of the Old Town Shoreline district overlay label.
+Saints: The Church marker saints-1 in Old Town Shoreline, filter link ?filters=saints. Pin sits on the TOWN word of the Old Town Shoreline district overlay label. Map marker icon is `icon-saints-church.png` (Warren church image, background removed, no redesign). Purple `icon-saints.png` is the Saints category filter icon only, like the DLC icons.
