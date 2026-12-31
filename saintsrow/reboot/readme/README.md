@@ -1,6 +1,6 @@
 # Saints Row Reboot Interactive Map
 
-700 markers. Leaflet, offline, filters, search, found ticking, share links ?marker=category-number.
+701 markers. Leaflet, offline, filters, search, found ticking, share links ?marker=category-number.
 
 Positions are district-approximate from public guides and Warren reference images. Ventures except JimRob Garage are player-placed. Threats appear after ventures are built.
 
@@ -36,3 +36,4 @@ Overlay check 2026-12-31: Warren discoveries, collectibles, side hustles, threat
 Wingsuit Challenge filter: `?filters=wingsuitchallenge` (5 Kaijuice Wingsuit Event markers, district-approximate).
 
 Bus Stop filter: `?filters=busstop` (19 bus stop markers, icon `icon-busstop.png`, marker IDs `busstop-1` to `busstop-19`).
+Saints: The Church marker saints-1 in Old Town Shoreline, filter link ?filters=saints. Pin sits on the TOWN word of the Old Town Shoreline district overlay label.
