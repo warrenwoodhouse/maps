@@ -24,3 +24,5 @@ Side Hustles split by type. @Tcha uses the phone star. Pony Express uses the car
 Drug Pallet Pickups render as grouped cluster icons. Thirty-five clusters use `icon-drugpalletpickups-x3.png`. Five clusters use `icon-drugpalletpickups-x4.png`. Each cluster popup lists every pickup in that cluster with its own found tick box plus share link. Search still finds individual pickups. Progress still counts all 125 pickups.
 
 Uniform pins remain for Main Missions, Easter Eggs, Ventures, DLC, Wanted, Locations, Demon Slayer. All icon files sit in this folder beside `index.html`.
+
+Map canvas: native 1065 x 596 brightened Santo Ileso image. Marker coordinates use that width and height.
