@@ -1344,9 +1344,9 @@
   "title": "Fast Travel: Twin Coyote",
   "cat": "Fast Travel",
   "district": "Rojas Desert North",
-  "x": 915.541,
-  "y": 245.509,
-  "guide": "Photograph landmark to unlock fast travel.",
+  "x": 926.3,
+  "y": 240.3,
+  "guide": "Photograph landmark to unlock fast travel. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "fasttravel-6"
  },
  {
@@ -4634,9 +4634,9 @@
   "title": "Side Hustle: Pony Express 2",
   "cat": "Side Hustles",
   "district": "Badlands South",
-  "x": 325.231,
-  "y": 474.51,
-  "guide": "Badlands South. Position from Warren overlay map.",
+  "x": 338.2,
+  "y": 457.4,
+  "guide": "Badlands South. Position from Warren overlay map. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "sidehustles-32"
  },
  {
@@ -4644,9 +4644,9 @@
   "title": "Side Hustle: Choplifting",
   "cat": "Side Hustles",
   "district": "Badlands North",
-  "x": 303.025,
-  "y": 104.267,
-  "guide": "Badlands North. Position from Warren overlay map.",
+  "x": 325.8,
+  "y": 159.2,
+  "guide": "Badlands North. Position from Warren overlay map. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "sidehustles-33"
  },
  {
@@ -6262,9 +6262,9 @@
   "title": "Wanted: Meth Cookery",
   "cat": "Wanted",
   "district": "Rojas Desert North",
-  "x": 843.483,
-  "y": 224.523,
-  "guide": "Rojas Desert North. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target.",
+  "x": 851.4,
+  "y": 237.4,
+  "guide": "Rojas Desert North. Wanted app job area, district-approximate; pick up the burner phone in game for the exact target. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "wanted-5"
  },
  {
@@ -6566,7 +6566,7 @@
  },
  {
   "id": 653,
-  "title": "La Iglesia de la Anunciación",
+  "title": "La Iglesia de la Anunciaci\u00f3n",
   "cat": "Historical",
   "district": "Old Town Shoreline",
   "x": 676,
@@ -6759,9 +6759,9 @@
   "title": "Bus Stop: Playground",
   "cat": "Bus Stops",
   "district": "Rojas Desert North",
-  "x": 832,
-  "y": 232,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 8 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 825.9,
+  "y": 239.7,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 8 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-8"
  },
  {
@@ -6769,9 +6769,9 @@
   "title": "Bus Stop: NI Museum",
   "cat": "Bus Stops",
   "district": "Rojas Desert South",
-  "x": 845,
-  "y": 262,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 9 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 840.9,
+  "y": 249.9,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 9 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-9"
  },
  {
@@ -6779,9 +6779,9 @@
   "title": "Bus Stop: Cookdown Town",
   "cat": "Bus Stops",
   "district": "Rojas Desert South",
-  "x": 862,
-  "y": 292,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 10 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 879.2,
+  "y": 286.0,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 10 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-10"
  },
  {
@@ -6799,9 +6799,9 @@
   "title": "Bus Stop: Abandoned Cafe",
   "cat": "Bus Stops",
   "district": "Rojas Desert South",
-  "x": 865,
-  "y": 352,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 12 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 865.0,
+  "y": 338.0,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 12 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-12"
  },
  {
@@ -6809,9 +6809,9 @@
   "title": "Bus Stop: HOT DOGS",
   "cat": "Bus Stops",
   "district": "Rojas Desert South",
-  "x": 880,
-  "y": 380,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 13 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 877.6,
+  "y": 392.1,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 13 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-13"
  },
  {
@@ -6829,9 +6829,9 @@
   "title": "Bus Stop: Raccoon",
   "cat": "Bus Stops",
   "district": "Rojas Desert South",
-  "x": 890,
-  "y": 427,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 15 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 889.2,
+  "y": 414.0,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 15 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-15"
  },
  {
@@ -6839,9 +6839,9 @@
   "title": "Bus Stop: Canyon Rock",
   "cat": "Bus Stops",
   "district": "Rojas Desert South",
-  "x": 875,
-  "y": 452,
-  "guide": "Rio Salinas Recreation Area shuttle bus route stop 16 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign.",
+  "x": 883.3,
+  "y": 455.8,
+  "guide": "Rio Salinas Recreation Area shuttle bus route stop 16 of 17, named on Warren bus route sign photograph. No public catalogue lists these shuttle stops, so this pin is inferred in route order along the recreation area and Rojas road south towards Cranston. Approximate, please check in-game and nudge to the exact shelter or sign. Road-reference corrected against Wand map scale: pin moved to nearest visible road edge, same side.",
   "markerId": "busstops-16"
  },
  {
