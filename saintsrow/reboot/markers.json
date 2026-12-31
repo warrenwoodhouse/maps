@@ -1434,9 +1434,9 @@
   "title": "Hidden History: Fort Cullen",
   "cat": "Hidden History",
   "district": "Old Town West",
-  "x": 690,
-  "y": 228,
-  "guide": "Hidden History: Fort Cullen signs inside the west Old Town West fort compound, north-east of Saints HQ church.",
+  "x": 668,
+  "y": 226,
+  "guide": "Hidden History: Fort Cullen signs inside the triangle-shaped fort block west of the Old Town West grid, north-east of Saints HQ church. Anchor from Warren discoveries overlay.",
   "markerId": "hiddenhistory-10"
  },
  {
@@ -5304,9 +5304,9 @@
   "title": "Easter Egg: Minecraft Breakable Wall, Fort Cullen",
   "cat": "Easter Eggs",
   "district": "Old Town West",
-  "x": 676,
+  "x": 650,
   "y": 214,
-  "guide": "Minecraft breakable wall at Fort Cullen compound wall, west Old Town West.",
+  "guide": "Minecraft breakable wall at Fort Cullen compound wall, western side of the triangular fort block.",
   "markerId": "eastereggs-8"
  },
  {
@@ -6640,9 +6640,9 @@
   "title": "Fort Cullen (formerly El Presidio de Santo Ileso)",
   "cat": "Historical",
   "district": "Old Town West",
-  "x": 684,
-  "y": 221,
-  "guide": "Fort Cullen compound centre, west Old Town West inside the purple district boundary. Museum-map layout aligned to the modern fort compound.",
+  "x": 662,
+  "y": 220,
+  "guide": "Fort Cullen compound centre inside the triangle-shaped block west of Old Town West grid, east of the diagonal road.",
   "markerId": "historical-1"
  },
  {
@@ -6650,9 +6650,9 @@
   "title": "Fort Cullen Watchtower",
   "cat": "Historical",
   "district": "Old Town West",
-  "x": 672,
-  "y": 208,
-  "guide": "Fort Cullen Watchtower, north-western compound footprint.",
+  "x": 652,
+  "y": 207,
+  "guide": "Fort Cullen Watchtower, north-western compound footprint inside the triangular block.",
   "markerId": "historical-2"
  },
  {
@@ -6660,9 +6660,9 @@
   "title": "Fort Cullen Barracks and Tents",
   "cat": "Historical",
   "district": "Old Town West",
-  "x": 671,
-  "y": 221,
-  "guide": "Fort Cullen Barracks and Tents, western compound ground. Tents have vanished, so this part remains approximate.",
+  "x": 656,
+  "y": 219,
+  "guide": "Fort Cullen Barracks and Tents, western compound ground inside the triangular block. Tents have vanished, approximate.",
   "markerId": "historical-3"
  },
  {
@@ -6670,9 +6670,9 @@
   "title": "Fort Cullen Armory, Stores and Clinic",
   "cat": "Historical",
   "district": "Old Town West",
-  "x": 686,
-  "y": 216,
-  "guide": "Fort Cullen Armory, Stores and Clinic, central compound building footprint.",
+  "x": 666,
+  "y": 214,
+  "guide": "Fort Cullen Armory, Stores and Clinic, central compound building footprint inside the triangular block.",
   "markerId": "historical-4"
  },
  {
@@ -6680,9 +6680,9 @@
   "title": "Fort Cullen Stables",
   "cat": "Historical",
   "district": "Old Town Shoreline",
-  "x": 668,
-  "y": 236,
-  "guide": "Fort Cullen Stables, south-western compound edge towards Old Town Shoreline.",
+  "x": 660,
+  "y": 233,
+  "guide": "Fort Cullen Stables, south-western compound edge towards Old Town Shoreline, inside the triangular block.",
   "markerId": "historical-5"
  },
  {
@@ -6690,9 +6690,9 @@
   "title": "Fort Cullen Horseramp",
   "cat": "Historical",
   "district": "Old Town West",
-  "x": 697,
+  "x": 669,
   "y": 205,
-  "guide": "Fort Cullen Horseramp, north-eastern compound edge. Vanished feature, approximate ground.",
+  "guide": "Fort Cullen Horseramp, north-eastern compound edge inside the triangular block. Vanished feature, approximate ground.",
   "markerId": "historical-6"
  },
  {
@@ -6730,9 +6730,9 @@
   "title": "Silver Cannonballs and Werewolf Lore, Fort Cullen",
   "cat": "Historical",
   "district": "Old Town West",
-  "x": 694,
-  "y": 232,
-  "guide": "Silver Cannonballs and Werewolf Lore, cannon display on the south-eastern side of Fort Cullen compound. Museum map notes no evidence was ever found.",
+  "x": 668,
+  "y": 229,
+  "guide": "Silver Cannonballs and Werewolf Lore, cannon display on the south-eastern side of Fort Cullen compound inside the triangular block. Museum map notes no evidence was ever found.",
   "markerId": "historical-10"
  },
  {
@@ -7196,9 +7196,9 @@
   "title": "Western Golden Cannon",
   "cat": "Collectibles",
   "district": "Old Town West",
-  "x": 694,
-  "y": 232,
-  "guide": "Western Golden Cannon on top of Fort Cullen compound, west Old Town West. Photographed during Office Decor.",
+  "x": 654,
+  "y": 210,
+  "guide": "Western Golden Cannon on the north-western wall of Fort Cullen triangular compound. Photographed during Office Decor.",
   "markerId": "collectibles-87"
  }
 ]
