@@ -163,10 +163,10 @@
   "id": 17,
   "title": "Centerpiece Bowl",
   "cat": "Collectibles",
-  "district": "Lake Sabastian",
+  "district": "Boot Hill Island, Lake Sabastian",
   "x": 1558,
   "y": 688,
-  "guide": "Lake Sabastian. Position from Warren overlay map.",
+  "guide": "Lake Sabastian. Position from Warren overlay map. On Boot Hill Island in Lake Sabastian, reached by boat or swimming.",
   "markerId": "collectibles-17"
  },
  {
@@ -353,10 +353,10 @@
   "id": 36,
   "title": "Atlas Statue",
   "cat": "Collectibles",
-  "district": "Lake Sabastian",
+  "district": "Boot Hill Island, Lake Sabastian",
   "x": 1546,
   "y": 630,
-  "guide": "Lake Sabastian. Position from Warren overlay map.",
+  "guide": "Lake Sabastian. Position from Warren overlay map. On Boot Hill Island in Lake Sabastian, reached by boat or swimming.",
   "markerId": "collectibles-36"
  },
  {
@@ -594,8 +594,8 @@
   "title": "Bronze Feather",
   "cat": "Collectibles",
   "district": "Old Town West",
-  "x": 1503,
-  "y": 410,
+  "x": 1504,
+  "y": 408,
   "guide": "Old Town West. Position from Warren overlay map.",
   "markerId": "collectibles-60"
  },
@@ -694,8 +694,8 @@
   "title": "Cemetery Angel",
   "cat": "Collectibles",
   "district": "East Providencia",
-  "x": 1447,
-  "y": 943,
+  "x": 1445,
+  "y": 944,
   "guide": "East Providencia. Position from Warren overlay map.",
   "markerId": "collectibles-70"
  },
@@ -1124,8 +1124,8 @@
   "title": "Photo Hunt: The Coyote Rodeo",
   "cat": "Photo Hunts",
   "district": "Lakeshore North",
-  "x": 1111,
-  "y": 474,
+  "x": 1110,
+  "y": 473,
   "guide": "Lakeshore North. Position from Warren overlay map.",
   "markerId": "photohunts-27"
  },
@@ -1663,20 +1663,20 @@
   "id": 167,
   "title": "Dumpster Diving 1",
   "cat": "Dumpster Diving",
-  "district": "Lake Sabastian",
+  "district": "Boot Hill Island, Lake Sabastian",
   "x": 1520,
   "y": 705,
-  "guide": "Lake Sabastian. Position from Warren overlay map.",
+  "guide": "Lake Sabastian. Position from Warren overlay map. On Boot Hill Island in Lake Sabastian, reached by boat or swimming.",
   "markerId": "dumpsterdiving-16"
  },
  {
   "id": 168,
   "title": "Dumpster Diving 2",
   "cat": "Dumpster Diving",
-  "district": "Lake Sabastian",
+  "district": "Boot Hill Island, Lake Sabastian",
   "x": 1547,
   "y": 600,
-  "guide": "Lake Sabastian. Position from Warren overlay map.",
+  "guide": "Lake Sabastian. Position from Warren overlay map. On Boot Hill Island in Lake Sabastian, reached by boat or swimming.",
   "markerId": "dumpsterdiving-17"
  },
  {
@@ -3095,7 +3095,7 @@
   "cat": "Drug Pallet Pickups",
   "district": "Lakeshore North",
   "x": 1509,
-  "y": 345,
+  "y": 347,
   "guide": "Pallets usually cluster in stacks. District-approximate.",
   "markerId": "drugpalletpickups-78"
  },
@@ -3324,8 +3324,8 @@
   "title": "Drug Pallet Pickup 8",
   "cat": "Drug Pallet Pickups",
   "district": "El Dorado",
-  "x": 1467,
-  "y": 947,
+  "x": 1469,
+  "y": 948,
   "guide": "Pallets usually cluster in stacks. District-approximate.",
   "markerId": "drugpalletpickups-101"
  },
@@ -4424,8 +4424,8 @@
   "title": "Side Hustle: Wingsuit Saboteur",
   "cat": "Side Hustles",
   "district": "Old Town East",
-  "x": 1780,
-  "y": 422,
+  "x": 1779,
+  "y": 423,
   "guide": "Old Town East. Position from Warren overlay map.",
   "markerId": "sidehustles-11"
  },
@@ -5303,10 +5303,10 @@
   "id": 531,
   "title": "Easter Egg: Red Balloon, It",
   "cat": "Easter Eggs",
-  "district": "Lake Sabastian",
-  "x": 1350,
-  "y": 700,
-  "guide": "Confirmed reference. District-approximate pin.",
+  "district": "Boot Hill Island, Lake Sabastian",
+  "x": 1585,
+  "y": 670,
+  "guide": "Red balloon inside the storm drain on the eastern shore of Boot Hill Island, in the middle of Lake Sabastian. Swim or take a boat to the island, then follow the high east wall to the drain opening. Pin sits on the island shore, not open water.",
   "markerId": "eastereggs-7"
  },
  {
@@ -6141,10 +6141,10 @@
   "id": 611,
   "title": "Main Mission: Going Overboard",
   "cat": "Main Missions",
-  "district": "Lake Sabastian",
-  "x": 1680,
-  "y": 820,
-  "guide": "Lake Sabastian. Main mission start area, district-approximate; start it from the Missions app.",
+  "district": "Old Town West",
+  "x": 2228,
+  "y": 485,
+  "guide": "Starts at the Saints Church HQ board meeting, accepted from the Missions app. The mission then goes to the Idols boathouse plus a yacht on Lake Sabastian, which is why the pin was wrongly placed on the lake. Pin now sits at the Church start point.",
   "markerId": "mainmissions-29"
  },
  {
