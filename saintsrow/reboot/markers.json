@@ -754,9 +754,9 @@
   "title": "Mechaburger Stand",
   "cat": "Collectibles",
   "district": "Smelterville East",
-  "x": 906.604,
-  "y": 408.555,
-  "guide": "Smelterville East. Position from Warren overlay map.",
+  "x": 776.2,
+  "y": 343.4,
+  "guide": "Smelterville East. Scenic overlook by vending machines, north-east Smelterville East. Position corrected to Warren collectibles overlay anchor, checked against MapGenie/Wand category lists and collectible guides.",
   "markerId": "collectibles-76"
  },
  {
@@ -844,9 +844,9 @@
   "title": "Train Signal",
   "cat": "Collectibles",
   "district": "Smelterville East",
-  "x": 904.695,
-  "y": 490.628,
-  "guide": "Smelterville East. Position from Warren overlay map.",
+  "x": 723.1,
+  "y": 441.7,
+  "guide": "Smelterville East. Behind International Sail Storage where tracks split, near Smelterville East weather station. Position corrected to Warren collectibles overlay anchor.",
   "markerId": "collectibles-85"
  },
  {
