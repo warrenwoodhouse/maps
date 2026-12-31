@@ -1,6 +1,6 @@
 # Saints Row Reboot Interactive Map
 
-646 markers. Leaflet, offline, filters, search, found ticking, share links ?marker=category-number.
+656 markers. Leaflet, offline, filters, search, found ticking, share links ?marker=category-number.
 
 Positions are district-approximate from public guides and Warren reference images. Ventures except JimRob Garage are player-placed. Threats appear after ventures are built.
 
@@ -26,3 +26,5 @@ Drug Pallet Pickups render as grouped cluster icons. Thirty-five clusters use `i
 Uniform pins remain for Main Missions, Easter Eggs, Ventures, DLC, Wanted, Locations, Demon Slayer. All icon files sit in this folder beside `index.html`.
 
 Map canvas: native 1065 x 596 brightened Santo Ileso image. Marker coordinates use that width and height.
+
+Historical: ten markers from the Museum of Santo Ileso Fort Cullen map, filter link ?filters=historical (also ?filter=historical). Fort Cullen compound buildings pin their modern footprints where present. Barracks tents, horseramp, El Mercado de la Diligencias plus the stagecoach station are labelled vanished or approximate in their popups. La Iglesia de la Anunciación pins the Saints HQ church footprint in Old Town Shoreline.
