@@ -9,7 +9,7 @@ button{background:#8e24aa;color:#fff;border:0;padding:9px 13px;border-radius:8px
 input[type=search]{width:100%;padding:10px;border-radius:8px;box-sizing:border-box}
 .filter-control{background:#140a23;color:#fff;padding:8px;border:1px solid #8e24aa!important;border-radius:12px;max-width:min(320px,84vw);max-height:76vh;overflow:auto}
 .filter-control.collapsed .filter-panel{display:none}.filter-control label{display:block;margin:7px 0;cursor:pointer}.filter-control h2{font-size:1rem}
-.pin.found{filter:grayscale(1);opacity:.38}.pop label{display:block;margin-top:8px}.sharebox input{width:100%;box-sizing:border-box;padding:6px}
+.district-label{color:#fff;font-weight:bold;text-shadow:0 1px 3px #000;pointer-events:none;white-space:nowrap;transform:translate(-50%,-50%)}.pin.found{filter:grayscale(1);opacity:.38}.pop label{display:block;margin-top:8px}.sharebox input{width:100%;box-sizing:border-box;padding:6px}
 #status{text-align:center;color:#d580ff;padding:8px}.search-results{max-height:34vh;overflow:auto}.result-row{display:flex;gap:6px;margin:6px 0}.result-row .jump-btn{flex:1;text-align:left}
 @media(max-width:760px){#mapwrap{height:72vh;min-height:480px}}
 </style></head><body>
@@ -59,14 +59,21 @@ function init(){cats().forEach(c=>active[c]=true);
  var districtsOverlay=L.imageOverlay('districts.png',[[0,0],[mapHeight,mapWidth]],{pane:'districtsPane',opacity:.85,interactive:false,attribution:'Districts overlay by Warren Woodhouse'});
  districtsOverlay.on('error',function(){if(map.hasLayer(districtsOverlay))map.removeLayer(districtsOverlay)});
  districtsOverlay.addTo(map);
+ var sunshinePts=[[908,383],[928,382],[952,385],[980,395],[1008,410],[1024,428],[1033,453],[1034,476],[1026,501],[1009,519],[984,529],[964,530],[939,516],[918,498],[915,466],[913,434],[910,403]];
+ var vallejoPts=[[19,454],[47,447],[83,464],[124,483],[165,485],[215,473],[223,496],[248,512],[234,523],[165,531],[99,536],[74,552],[27,559],[8,542],[7,489],[11,464]];
+ function districtPolygon(pts,colour,label,labelAt){var poly=L.polygon(pts.map(function(pt){return [mapHeight-pt[1],pt[0]]}),{pane:'districtsPane',color:colour,weight:3,opacity:.85,fillColor:colour,fillOpacity:.08,interactive:false});var lab=L.marker([mapHeight-labelAt[1],labelAt[0]],{pane:'districtsPane',interactive:false,icon:L.divIcon({className:'district-label',html:label,iconSize:[0,0]})});var group=L.layerGroup([poly,lab]);group.setStyle=function(st){poly.setStyle(st)};group.addTo(map);return group}
+ var sunshineOverlay=districtPolygon(sunshinePts,'#2471b3','Sunshine Springs',[970,455]);
+ var vallejoOverlay=districtPolygon(vallejoPts,'#c2185b','Vallejo',[62,505]);
  layer=L.layerGroup().addTo(map);
  var FC=L.Control.extend({options:{position:'topright'},onAdd:function(){var d=L.DomUtil.create('div','leaflet-bar filter-control');if(innerWidth<760)d.classList.add('collapsed');
- d.innerHTML='<button class="filter-toggle">Filters</button><div class="filter-panel"><h2>Districts overlay</h2><label><input type="checkbox" id="districts-toggle" checked> Show districts</label><label>Overlay opacity <input type="range" id="districts-opacity" min="0" max="100" value="85"></label><h2>Filters</h2><div id="filters"></div><h2>Search</h2><input type="search" id="q" placeholder="Search markers"><div id="results" class="search-results"></div></div>';
+ d.innerHTML='<button class="filter-toggle">Filters</button><div class="filter-panel"><h2>Districts overlay</h2><label><input type="checkbox" id="districts-toggle" checked> Show districts</label><label><input type="checkbox" id="sunshine-toggle" checked> Show Sunshine Springs district</label><label><input type="checkbox" id="vallejo-toggle" checked> Show Vallejo district</label><label>Overlay opacity <input type="range" id="districts-opacity" min="0" max="100" value="85"></label><h2>Filters</h2><div id="filters"></div><h2>Search</h2><input type="search" id="q" placeholder="Search markers"><div id="results" class="search-results"></div></div>';
  var box=d.querySelector('#filters');cats().forEach(c=>{var n=markers.filter(m=>m.cat===c).length;var l=document.createElement('label');l.innerHTML='<input type="checkbox" data-cat="'+esc(c)+'"'+(active[c]?' checked':'')+'> '+esc(c)+' ('+n+')';box.appendChild(l)});
  box.addEventListener('change',e=>{active[e.target.dataset.cat]=e.target.checked;render()});
  d.querySelector('#q').addEventListener('input',render);
   d.querySelector('#districts-toggle').addEventListener('change',function(e){if(e.target.checked)districtsOverlay.addTo(map);else map.removeLayer(districtsOverlay)});
-  d.querySelector('#districts-opacity').addEventListener('input',function(e){districtsOverlay.setOpacity(e.target.value/100)});
+  d.querySelector('#sunshine-toggle').addEventListener('change',function(e){if(e.target.checked)sunshineOverlay.addTo(map);else map.removeLayer(sunshineOverlay)});
+  d.querySelector('#vallejo-toggle').addEventListener('change',function(e){if(e.target.checked)vallejoOverlay.addTo(map);else map.removeLayer(vallejoOverlay)});
+  d.querySelector('#districts-opacity').addEventListener('input',function(e){var o=e.target.value/100;districtsOverlay.setOpacity(o);sunshineOverlay.setStyle({opacity:o,fillOpacity:o*.1});vallejoOverlay.setStyle({opacity:o,fillOpacity:o*.1})});
  d.querySelector('.filter-toggle').addEventListener('click',()=>d.classList.toggle('collapsed'));
  L.DomEvent.disableClickPropagation(d);L.DomEvent.disableScrollPropagation(d);return d}});
  map.addControl(new FC());map.fitBounds([[0,0],[mapHeight,mapWidth]]);L.control.scale({imperial:false}).addTo(map);
