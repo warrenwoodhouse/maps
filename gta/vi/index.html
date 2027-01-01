@@ -17,7 +17,7 @@
 #map{height:min(78vh,820px);min-height:480px;margin:12px;border:2px solid #ff2e88;border-radius:14px;background:#35a7c9}
 .leaflet-container{background:#35a7c9}.leaflet-control-attribution{background:rgba(11,16,38,.85)!important;color:#fff!important}.leaflet-control-attribution a{color:#ff7ac8!important}
 .region-label{background:rgba(11,16,38,.72);color:#fff;border:1px solid rgba(255,255,255,.75);border-radius:6px;padding:3px 8px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;cursor:pointer;text-shadow:0 1px 2px #000}
-.region-label:hover{background:#ff2e88}
+.region-label:hover{filter:brightness(1.14)}
 .pin-dot{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;box-shadow:0 2px 6px rgba(0,0,0,.5)}
 .pin-dot span{transform:rotate(45deg)}
 .found-pin{opacity:.35!important;filter:grayscale(1)}.cluster-pin{width:38px;height:38px;border-radius:50%;background:rgba(255,46,136,.88);border:2px solid #fff;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.55);font-size:13px}
@@ -27,10 +27,10 @@
 .share-row button,.share-row a{background:#ff2e88;color:#fff;border:0;border-radius:9px;padding:10px 14px;font-weight:800;text-decoration:none;cursor:pointer}
 #progress{text-align:center;font-weight:800}.hint{color:#dbe7ff;text-align:center;padding:0 14px 22px}
 .region-label{transform:translate(-50%,-50%);display:inline-block}
-.region-label.tier0{font-size:15px;padding:5px 12px;background:rgba(11,16,38,.82);border-color:#ff7ac8}
-.region-label.tier1{font-size:13px}
-.region-label.tier2{font-size:11px;padding:2px 7px;background:rgba(11,16,38,.62)}
-.region-label.selected{background:#ff2e88;border-color:#fff}
+.region-label.tier0{font-size:15px;padding:5px 12px;background:#ff2e88;border-color:#ffd6ea}
+.region-label.tier1{font-size:13px;background:#d81b74;border-color:#ffb3d6}
+.region-label.tier2{font-size:11px;padding:2px 7px;background:#9d145e;border-color:#f48fc0}
+.region-label.selected{border-color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 4px #7a0c49}
 .filter-panel h3{margin:10px 0 4px;color:#ff7ac8}
 .filter-panel select{width:100%;padding:8px;border-radius:8px;margin:4px 0 8px;font-size:15px}
 .region-counts{font-size:13px;color:#dbe7ff;line-height:1.5}
@@ -129,12 +129,12 @@ function renderResults(q){var box=document.getElementById('results');if(!q){box.
  box.innerHTML=hits.length?hits.map(m=>'<div class="result-row '+(found[m.id]?'found':'')+'"><button class="jump" data-jump="'+m.id+'">'+esc(m.title)+' <small>'+esc(m.cat)+' · '+esc([m.district,m.area,m.county].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(', '))+'</small></button><label><input type="checkbox" data-found="'+m.id+'" '+(found[m.id]?'checked':'')+'> Found</label></div>').join(''):'<p class="hint">No pins match.</p>';}
 document.getElementById('search').addEventListener('input',e=>renderResults(e.target.value.trim().toLowerCase()));
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.found!==undefined){found[e.target.dataset.found]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(found))}catch(err){}render();}});
-document.addEventListener('click',e=>{var id=e.target.dataset&&e.target.dataset.jump;if(id){var m=markers.find(x=>x.id==id);setMarkerUrl(m);regionFilter='';if(!activeCats.includes(m.cat))activeCats.push(m.cat);render();map.flyTo(latlng(m),1);setTimeout(()=>objs[id]&&objs[id].openPopup(),450);}});
+document.addEventListener('click',e=>{var id=e.target.dataset&&e.target.dataset.jump;if(id){var m=markers.find(x=>x.id==id);setMarkerUrl(m);setRegion('',false);if(!activeCats.includes(m.cat))activeCats.push(m.cat);render();map.flyTo(latlng(m),1);setTimeout(()=>objs[id]&&objs[id].openPopup(),450);}});
 function copy(t){navigator.clipboard&&navigator.clipboard.writeText(t);alert('Copied: '+t)}
 document.getElementById('share-filters').onclick=()=>copy(shareUrl('filters='+encodeURIComponent(activeCats.join(','))+(regionFilter?'&region='+regionFilter:'')));
 document.getElementById('share-embed').onclick=()=>copy('<iframe src="'+shareUrl('filters='+encodeURIComponent(activeCats.join(','))+(regionFilter?'&region='+regionFilter:'')+'&embed=1')+'" width="100%" height="700" style="border:0" loading="lazy" title="Grand Theft Auto VI Interactive Map"></iframe>');
 document.getElementById('clear-region').onclick=()=>{setRegion('',false);map.fitBounds(bounds);};
 render();
-var pin=params.get('marker')||params.get('pin');if(pin){var m=findMarkerParam(pin,markers);if(m){regionFilter='';setMarkerUrl(m);if(!activeCats.includes(m.cat))activeCats.push(m.cat);render();map.setView(latlng(m),1);setTimeout(()=>objs[m.id]&&objs[m.id].openPopup(),300);}}
+var pin=params.get('marker')||params.get('pin');if(pin){var m=findMarkerParam(pin,markers);if(m){setRegion('',false);setMarkerUrl(m);if(!activeCats.includes(m.cat))activeCats.push(m.cat);render();map.setView(latlng(m),1);setTimeout(()=>objs[m.id]&&objs[m.id].openPopup(),300);}}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
