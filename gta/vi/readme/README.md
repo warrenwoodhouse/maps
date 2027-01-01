@@ -2,7 +2,7 @@
 
 Main map: `maps/gta/vi/` · State map: `maps/gta/vi/state/`
 
-11,316 markers on both maps, clustered when zoomed out, viewport rendered, found state saved on device. Map dimensions: main 4716×4716, state 3537×4840 (`const mapWidth` / `const mapHeight` at original image size).
+11,223 markers on both maps, clustered when zoomed out, viewport rendered, found state saved on device. Map dimensions: main 4716×4716, state 3537×4840 (`const mapWidth` / `const mapHeight` at original image size).
 
 ## Credits and sources
 
@@ -16,7 +16,7 @@ Main map: `maps/gta/vi/` · State map: `maps/gta/vi/state/`
 
 ## Coverage audit, 2027-01-01
 
-Audited category by category against MapGenie and gta6map.io counts. This map holds 11,316 markers in 137 categories, against MapGenie's 4,071 pins in 122 categories and gta6map.io's 6,758 category entries, so most layers here are larger. Examples: Random events 1,219; Yellow Loot Boxes 1,154; Standout vehicles 970; Hidden packages 441; Safes 341; Easter Eggs 332 plus 5 theorised; Meteorites 327; Bus stops 307 (MapGenie 287, gta6map.io 288); Under the Bridge 202 plus Knife Flights 40, together matching gta6map.io Flight stunts 242; Collectible cards 594 across sets (both sources 480); Ammu-Nation 24 (all sources 24); Bars 143 (MapGenie 122, PowerPyx 127 named, gta6map.io 151 counting extra service points); Clothing 67; Convenience stores 73; Gas stations 58.
+Audited category by category against MapGenie and gta6map.io counts. This map holds 11,223 markers in 136 categories, against MapGenie's 4,071 pins in 122 categories and gta6map.io's 6,758 category entries, so most layers here are larger. Examples: Random events 1,219; Yellow Loot Boxes 1,154; Standout vehicles 970; Hidden packages 441; Safes 341; Easter Eggs 329 plus 5 theorised; Meteorites 327; Bus stops 307 (MapGenie 287, gta6map.io 288); Under the Bridge 202 plus Knife Flights 40, together matching gta6map.io Flight stunts 242; Collectible cards 594 across sets (both sources 480); Ammu-Nation 24 (all sources 24); Bars 143 (MapGenie 122, PowerPyx 127 named, gta6map.io 151 counting extra service points); Clothing 67; Convenience stores 73; Gas stations 58. Fences 14 after the duplicate audit below.
 
 Layers where a source count is higher, and why no pins were invented to chase the number:
 
@@ -29,3 +29,7 @@ Layers where a source count is higher, and why no pins were invented to chase th
 - Safehouses, hospitals, police and fire stations, marinas and landmarks count higher here than on gta6map.io because this dataset splits buildings and service points more finely. Counts differ by definition, not only by coverage.
 
 Sea pins are mostly genuine: doubloons, treasure, underwater discoveries, fishing spots and seabed meteorites belong in the water. Remaining coastal pins sit at their source spots on piers, boats and small islands the artwork does not draw.
+
+## Duplicate audit, 2027-01-01
+
+93 clear duplicates were removed (same place and same or generic title, mostly generic Building/Shop/Transport/Civic/Restaurant pins duplicating a specific pin, plus three duplicate safehouses and the eight generic Fence pins that duplicated pawn shops, leaving Fences at 14). Cafe Takeout was merged into Café and takeout. Nearby distinct objects were kept: arcade cabinets, race courses at one venue, paired ATMs and chargers, clustered loot, prison blocks, and places that sit in two established game filters. Marker total is now 11,223 in 136 categories on both maps.
