@@ -45,4 +45,55 @@ Local audit follow-up (cache v12): fixed undefined region labels that halted bot
 
 Dynamic region labels sit over both maps and change with zoom: the five counties (Lummox County, Leonard County, Kelly County, Vice-Dale County, Mariana County) at wider zoom, regions and towns (Vice City, Vice Beach, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park, Hamlet, Key Lento, Watson Bay, Capri, Waning Sands, Belville, Grayson, Bonanza, Moreau, Millport, Frogswater, Emerald Springs, Buckskin Swamp, Pelican Valley, Southwind, Lake Leonida) next, Vice City districts (Downtown, Little Cuba, Stockyard, Southside, Tequesta, Rockridge, Crosstown, Bayside, La Perle, Balsero, Salton, Decor District, Leaf Links, Peacock Bay, Port Vice City, Starfish Island, Rialto Islands, Catalan Key, Gloriana Key, Ocean Beach, Washington Beach, Tequesta Retreat) closer in. Region names follow MapGenie public naming, cross-checked against PowerPyx, IGN, GTA Wiki public lists. Selecting a label, or the grouped Regions menu inside Filters, filters markers and writes a share slug into the address: `?region=vicedalecounty`, `?region=vicecity`, `?region=downtown`, `?region=leonidakeys` style, lower case with spaces removed. Older spaced values still resolve through the same slug rule.
 
-Every marker now carries `county`, `area` plus `district` fields in `markers.json`, matched in the embedded data on both pages. District is set only where the marker record names that district. Town grouping uses the named place in the record first, nearest named town next, broad county geography last. County counts: Vice-Dale County 5,298; Mariana County 2,212; Kelly County 2,117; Leonard County 531; Lummox County 1,062. The map artwork prints county names without border lines, so no border lines were invented here. Boundary towns follow the public references used for this pass: Ambrosia grouped with Kelly County, Hamlet grouped with Vice-Dale County. Pins near a county edge therefore carry an approximate grouping, stated plainly rather than dressed as a surveyed border. Cache v13.
+Every marker now carries `county`, `area` plus `district` fields in `markers.json`, matched in the embedded data on both pages. District is set only where the marker record names that district. Town grouping uses the named place in the record first, nearest named town next, broad county geography last. County counts: Vice-Dale County 5,298; Mariana County 2,212; Kelly County 2,117; Leonard County 531; Lummox County 1,062. The map artwork prints county names without border lines, so no border lines were invented here. Boundary towns follow the public references used for this pass: Ambrosia grouped with Kelly County, Hamlet grouped with Vice-Dale County. Pins near a county edge therefore carry an approximate grouping, stated plainly rather than dressed as a surveyed border. Cache v15 with pink region labels.
+
+## Changelog
+
+Future updates: add a dated entry here with every push, naming the change, marker count where it changes, cache version where it changes, plus commit short hashes. Split pushes for one update share one entry listing every commit.
+
+### 2027-01-01
+
+- Pink region labels plus prepared highlight fix, cache v15. Counties use Vice-Dale pink `#ff2e88`, regions and towns intermediate `#d81b74`, districts slightly darker pink `#9d145e`. Selected label keeps a white plus dark-pink outline. The v14 search-jump highlight clearing fix, prepared earlier with its push approval timed out, is included here. Markers unchanged at 11,220. Commits `78d8f5d`, `14f6b1c`, `cef51d7`.
+- Region, town plus district overlays, cache v13. Fifty dynamic labels, grouped Regions menu, `?region=` lower-case slug filter such as `?region=vicedalecounty`. Every marker gained county, area plus district fields. Markers 11,220. Commits `d5d6d11`, `7762a57`, `df1a641`.
+- Region label halt fix, cache v12. Undefined region labels had halted both pages before markers, filters, search plus service worker ran. Theorised pins anchored consistently between maps. Markers 11,220. Commits `a1822bf`, `fc65369`, `643032d`.
+- Zoomed reference audit, cache v11. Corrections from zoomed-in MapGenie, PowerPyx, IGN, GTA Wiki, Wand plus gta6map.io public descriptions, no restricted dataset harvested. Duplicate King Gator golf plus Vault playlist pins removed, categories split where definitions were muddled. Markers 11,223 to 11,220. Commits `f2b9cd5`, `de87565`, `cd5d73f`.
+- Duplicate audit, cache v10. Ninety-three clear duplicates removed, nearby distinct objects kept. Markers 11,316 to 11,223, categories 136. Commits `604437f`, `ad0cab8`, `c1253e3`.
+- Missing ATM plus doubloon positions from open public factual sources, cache v9. Forty ATMs, six towable ATMs plus twenty-two numbered doubloons added with CC BY-SA credit. Unique weapon names checked, none duplicated. Markers 11,248 to 11,316. Commits `1500f76`, `907ed25`, `6dd0d55`.
+- Live category icons wired, cache v8. Ten live `icon-*.png` files in `gta/vi` put into use on both maps, offline cache list trimmed to live files. One hundred twenty-eight categories still await icon files. Markers 11,248. Commits `f822d16`, `ae6ed64`, `618640f`, `0287145`, `fcd46f2`.
+- Coverage audit plus README credits, cache v7. Fast food category created from tracked branches, Scrapper VF5C unique weapon plus three named other animals added from public factual lists. Credits, fair-use reasoning plus source limits written into this README. Markers 11,244 to 11,248. Commits `77d5f50`, `767b140`, `ffedf49`, `c41fee7`.
+- Ocean plus sea-pin audit, cache v6. Registration drift corrected, coastline matching improved, genuine water pins kept in water, visitor wording added. Markers 11,244. Commits `100980f`, `dabafe7`, `e79a601`, `6cd9dca`.
+- README moved to `gta/vi/readme/README.md`, old `gta/vi/README.txt` removed. Commits `8f87e72`, `4dbd3ea`.
+- Thousands of markers, cache v3. Open GTA 6 Map CC BY 4.0 dataset registered onto both artworks, clustered pins, viewport rendering, theorised pins labelled. Markers 297 to 11,244 across 137 categories. Commits `899e355`, `1240ef3`, `85ef8d2`, `04688ac`, `80558f0`, `ecab337`.
+- Main plus state maps improved to 297 markers each before the thousands pass. Commit `e8b1bc4`.
+
+### 2026-12-29
+
+- HQ WebP map image with PNG fallback plus PiNgStR preload. Commit `81dadd3`.
+- Marker share links in `?marker=category-number` form. Commit `5e003a3`.
+- Map files uploaded by Warren. Commits `39c096e`, `972f8f2`.
+
+### 2026-12-28
+
+- GTA VI Leonida interactive maps added, main plus state. Commit `8bf5454`.
+- Theorised trophy, collectible, prologue plus Easter Egg markers added, labelled theorised. Commit `09f3291`.
+- Road name markers added. Commit `28ce4eb`.
+- Logo sizing updated. Commit `48135f5`.
+
+### 2026-12-15
+
+- Markers kept inside visible map area. Commits `1bab4e1`, merge `bd61195`.
+- Found marker tracking added. Commit `706e05e`.
+
+### 2026-12-14
+
+- Offline plugin assets added to map folders. Commit `1852bee`.
+
+### 2026-11-22
+
+- Store tracking removed from map functionality. Commit `dedfb0a`.
+- Map position plus dimensions fixed. Commit `95002c9`.
+- Page updated, files uploaded, superseded icon files deleted, Ammu-Nation icons plus locations updated, store filter plus URL parameters improved. Commits `1a489bd`, `91eca37`, `33274dd`, `5a9d110`, `4d10fab`, `06bc5af`, `e2e8332`, `528e3a9`, `a1d2231`.
+
+### 2026-11-20
+
+- GTA VI interactive map created, map dimensions plus store coordinates updated, page updated. Commits `58773fd`, `3971289`, `534592a`, `b810a9f`, `9035f77`.
