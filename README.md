@@ -209,6 +209,10 @@ Here is the full list of Interactive Maps. Enjoy!
 * > Altered World Events DLC (WIP)
 * Control: Resonant (WIP)
 
+## Cyberpunk - Games - Interactive Maps
+* [Cyberpunk 2077: Ultimate Edition](https://warrenwoodhouse.github.io/maps/cyberpunk/2077)
+* > [Phantom Liberty DLC](https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?dlc=phantomliberty)
+
 ## Dishonored - Games - Interactive Maps
 * Dishonored: Definitive Edition (WIP)
 * > [City of Dunwall](https://warrenwoodhouse.github.io/maps/dishonored/dunwall)
@@ -249,14 +253,7 @@ Here is the full list of Interactive Maps. Enjoy!
 * > Lenny Avery Real Estates Map (WIP)
 * > Los Santos Freegans Map (WIP)
 * > Grand Theft Auto V: Grand Theft Auto Online (WIP)
-* [Grand Theft Auto VI](https://warrenwoodhouse.github.io/maps/gta/vi) (WIP)
-* > [Stores](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=store)
-* > [Missions](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=mission)
-* > [Collectibles](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=collectible)
-* > [Activities](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=activity)
-* > [Public Transport](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=transport)
-* > [Emergency Services](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=emergency)
-* > [Points of Interest](https://warrenwoodhouse.github.io/maps/gta/vi/?filters=poi)
+* [Grand Theft Auto VI](https://warrenwoodhouse.github.io/maps/gta/vi)
 
 ## Horizon - Games - Interactive Maps
 * Horizon: Zero Dawn & Horizon: Zero Dawn Remastered (WIP)
@@ -350,17 +347,22 @@ Here is the full list of Interactive Maps. Enjoy!
 * [Saints Row: Gat out of Hell](https://warrenwoodhouse.github.io/maps/saintsrow/gatoutofhell) (WIP)
 * [Agents of Mayhem](https://warrenwoodhouse.github.io/maps/saintsrow/agentsofmayhem) (WIP)
 * [Saints Row Reboot (Saints Row (2022))](https://warrenwoodhouse.github.io/maps/saintsrow/reboot) (WIP)
-* [The Heist and The Hazardous DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=theheistandthehazardous&filters=null) (WIP)
-* > [Doc Ketchum's Murder Circus DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=docketchumsmurdercircus&filters=null) (WIP)
-* > [A Song of Ice and Dust DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=asongoficeanddust&filters=null) (WIP)
-* > [Haunted House Free Update DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=hauntedhouse&filters=null) (WIP)
+* [The Heist and The Hazardous DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=theheistandthehazardous)
+* > [Doc Ketchum's Murder Circus DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=docketchumsmurdercircus)
+* > [A Song of Ice and Dust DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=asongoficeanddust)
+* > [Halloween Update DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=halloween)
 
 ## Submerged - Games - Interactive Maps
 * [Submerged](https://warrenwoodhouse.github.io/maps/submerged)
+* > [Visions Update DLC](https://warrenwoodhouse.github.io/maps/submerged/?dlc=visions)
 * [Submerged: Hidden Depths](https://warrenwoodhouse.github.io/maps/submerged/hiddendepths)
 
 ## Tomb Raider - Games - Interactive Maps
 * [Shadow of the Tomb Raider](https://warrenwoodhouse.github.io/maps/tombraider/shadowofthetombraider) (WIP)
+
+## The Alters - Games - Interactive Maps
+* [The Alters](https://warrenwoodhouse.github.io/maps/thealters)
+* > [Last Variable DLC](https://warrenwoodhouse.github.io/maps/thealters/?dlc=lastvariable)
 
 # Static Game Maps
 [CLICK HERE](https://warrenwoodhouse.github.io/maps/static) to see all of the static game maps.
