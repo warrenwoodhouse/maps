@@ -37,3 +37,6 @@ Wingsuit Challenge filter: `?filters=wingsuitchallenge` (5 Kaijuice Wingsuit Eve
 
 Bus Stop filter: `?filters=busstop` (19 bus stop markers, icon `icon-busstop.png`, marker IDs `busstop-1` to `busstop-19`).
 Saints: The Church marker saints-1 in Old Town Shoreline, filter link ?filters=saints. Pin sits on the TOWN word of the Old Town Shoreline district overlay label. Map marker icon is `icon-saints-church.png` (Warren church image, background removed, no redesign). Purple `icon-saints.png` is the Saints category filter icon only, like the DLC icons.
+
+
+Halloween DLC filter: `?dlc=halloween` (6 Demon Slayer markers, also in `?dlc=event`). Legacy `?dlc=hexyhalloween` links still work as an alias. Filter icon file remains `icon-dlc-hexyhalloween.png`. Cache v60, 2027-01-02.
