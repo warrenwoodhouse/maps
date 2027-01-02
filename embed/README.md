@@ -188,6 +188,24 @@ BB Code, for forum signatures and posts:
 
 Use the exact links your own My GamerCard page gives you where they differ, since designs and shapes change the image address. To show a map beside your GamerCard on a blog or forum, put the map iframe code from the HTML or BB Code sections above next to the GamerCard code. On TrueTrophies itself, link the embed address from a blog post or forum post rather than pasting iframe code, since the site does not run member-supplied iframes.
 
+### Linked map preview workaround
+
+Where iframes are stripped, use this preview image as a linked picture. It opens the GTA VI embed view showing the map logo, search box and map frame.
+
+BB Code, for TrueTrophies posts and signatures where image BB Code is allowed:
+
+```
+[url=https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1][img]https://warrenwoodhouse.github.io/maps/embed/gtavi-map-preview.png[/img][/url]
+```
+
+HTML, for blogs and websites:
+
+```html
+<a href="https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1"><img src="https://warrenwoodhouse.github.io/maps/embed/gtavi-map-preview.png" alt="Grand Theft Auto VI Interactive Map by Warren Woodhouse" width="800" style="max-width:100%;height:auto;border:0"></a>
+```
+
+The preview is a picture, so the map itself opens after a click rather than running inside the TrueTrophies page. A true in-page embed would need TrueTrophies to whitelist iframe embeds for the map address.
+
 ## Testing Embeds: Visitor and Admin Views
 
 Some platforms show embeds differently to the site admin and to visitors, so test both before publishing:
