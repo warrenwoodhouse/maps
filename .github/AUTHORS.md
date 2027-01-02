@@ -6,3 +6,4 @@ Compare this file to the file `CONTRIBUTORS`.
 ## List
 - [Warren Woodhouse](https://github.com/warrenwoodhouse)
 - [Cirrus](https://warrenwoodhouse.github.io/blogs/cirralis)
+- [Copilot](https://github.com/apps/copilot-swe-agent)
