@@ -31,3 +31,141 @@ Those who are currently using my maps or are using Leaflet maps, I’ve created 
 ```
 
 If you want to use a custom version of this plugin yourself, [CLICK HERE](https://github.com/warrenwoodhouse/header) to check out Template Repository for the Header Plugin.
+
+# Embed Mode: Search Box and Map Frame Only
+
+Add `?embed=1` to a map address and only the marker search box, search results, progress line and the map frame show. The sticky header, logo hero, share buttons and hint text stay hidden, so the embed sits neatly inside a blog post or web page. Zoom controls, the filter menu, markers and popups all keep working inside the frame.
+
+Direct embed addresses:
+
+- Grand Theft Auto VI: `https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1`
+- Grand Theft Auto VI state map: `https://warrenwoodhouse.github.io/maps/gta/vi/state/?embed=1`
+- Cyberpunk 2077: `https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1`
+- Everybody's Gone To The Rapture: `https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/?embed=1`
+
+Every other map on the site embeds through the wrapper page. Put the map folder after `map=`:
+
+`https://warrenwoodhouse.github.io/maps/embed/?map=saintsrow/reboot`
+
+Swap `saintsrow/reboot` for any other map folder, for example `gta/iv`, `gta/v`, `saintsrow/thethird`, `thealters` or `fantasy/floralworld`. Extra settings pass through unchanged, so filters and single markers embed too:
+
+- Filtered: `https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1&filters=tollbooth`
+- One marker: `https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1&marker=metrostation-2`
+- Region: `https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1&region=vicecity`
+
+## HTML
+
+```html
+<p>Map by Warren Woodhouse</p>
+<iframe src="https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1" width="100%" height="700" style="border:0" loading="lazy" allowfullscreen title="Grand Theft Auto VI Interactive Map"></iframe>
+<p><a href="https://warrenwoodhouse.github.io/maps/gta/vi/">CLICK HERE</a> to check out the map on my GitHub page.</p>
+```
+
+Cyberpunk 2077:
+
+```html
+<p>Map by Warren Woodhouse</p>
+<iframe src="https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1" width="100%" height="700" style="border:0" loading="lazy" allowfullscreen title="Cyberpunk 2077 Interactive Map"></iframe>
+<p><a href="https://warrenwoodhouse.github.io/maps/cyberpunk/2077/">CLICK HERE</a> to check out the map on my GitHub page.</p>
+```
+
+Everybody's Gone To The Rapture:
+
+```html
+<p>Map by Warren Woodhouse</p>
+<iframe src="https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/?embed=1" width="100%" height="700" style="border:0" loading="lazy" allowfullscreen title="Everybody's Gone To The Rapture Interactive Map"></iframe>
+<p><a href="https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture/">CLICK HERE</a> to check out the map on my GitHub page.</p>
+```
+
+Any other map through the wrapper:
+
+```html
+<p>Map by Warren Woodhouse</p>
+<iframe src="https://warrenwoodhouse.github.io/maps/embed/?map=saintsrow/reboot" width="100%" height="700" style="border:0" loading="lazy" allowfullscreen title="Interactive Map by Warren Woodhouse"></iframe>
+```
+
+## Blogger
+
+Paste this in the HTML view of a Blogger post:
+
+```html
+<p>Map by Warren Woodhouse</p>
+<iframe src="https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1" width="100%" height="600" frameborder="0" allowfullscreen title="Grand Theft Auto VI Interactive Map"></iframe>
+<p><a href="https://warrenwoodhouse.github.io/maps/gta/vi/">CLICK HERE</a> to check out the map on my GitHub page.</p>
+```
+
+Swap the address for the Cyberpunk 2077, Everybody's Gone To The Rapture or wrapper address above to embed a different map.
+
+## BB Code
+
+For forums with an iframe BB Code tag:
+
+```
+Map by Warren Woodhouse.
+[iframe=100%,700]https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1[/iframe]
+[url=https://warrenwoodhouse.github.io/maps/gta/vi/]CLICK HERE[/url] to check out the map on my GitHub page.
+```
+
+Some forums use a fixed size instead, for example `[iframe=800,600]https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1[/iframe]`. If a forum has no iframe tag, link the embed address directly and it still opens showing only the search box and map frame.
+
+## Other Blogging Platforms
+
+### WordPress
+
+Self-hosted WordPress: add a Custom HTML block and paste the HTML code above. WordPress.com removes iframes on free plans, so there the map cannot embed directly; link the embed address instead, or use a paid plan that allows custom HTML.
+
+### Tumblr
+
+Create a text post, switch the editor to HTML, then paste the HTML code above. Tumblr keeps iframes in posts, so the search box and map frame show inside the post.
+
+### Ghost
+
+Add an HTML card in the editor and paste the HTML code above.
+
+### Substack
+
+Substack does not allow custom iframes in posts. Add the embed address as a link, for example `https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1`, and readers open the search box and map frame on their own page.
+
+### Medium
+
+Medium does not allow custom iframes either. Paste the embed address on its own line to create a link card, or link it from your text.
+
+### Squarespace and Wix
+
+Squarespace: add an Embed block, choose Code Snippet, then paste the HTML code above. Wix: add an Embed HTML element and paste the HTML code above.
+
+## Site and Wiki Building Platforms
+
+### Notion
+
+Type `/embed`, choose Embed, then paste the embed address, for example `https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1`. Drag the block edges to size the map frame.
+
+### GitBook
+
+Add an Embed block and paste the embed address. GitBook shows the search box and map frame inside the page.
+
+### MediaWiki
+
+With the Widgets or iframe extension enabled, use the iframe tag your wiki provides, pointing at the embed address, for example:
+
+```
+<iframe src="https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1" width="100%" height="700" frameborder="0"></iframe>
+```
+
+Without an iframe extension, MediaWiki strips the tag for safety, so link the embed address instead.
+
+### DokuWiki
+
+With the iframe plugin installed:
+
+```
+{{url>https://warrenwoodhouse.github.io/maps/gta/vi/?embed=1 100%,700}}
+```
+
+### Confluence
+
+Insert the iframe macro and paste the embed address, for example `https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1`, then set the width to 100% and the height to 700.
+
+### Fandom and other hosted wikis
+
+Most hosted wikis strip iframes. Link the embed address from the article and the map opens showing only the search box and map frame.
