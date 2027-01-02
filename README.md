@@ -352,11 +352,11 @@ Here is the full list of Interactive Maps. Enjoy!
 * > [The Heist and The Hazardous DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=theheistandthehazardous)
 * > [Doc Ketchum’s Murder Circus DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=docketchumsmurdercircus)
 * > [A Song of Ice and Dust DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=asongoficeanddust)
-* > [Halloween Update DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=halloween)
+* > [Halloween Update DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=halloween) - Go on the hunt for ghosts and demons in this free update.
 
 ## Submerged - Games - Interactive Maps
 * [Submerged](https://warrenwoodhouse.github.io/maps/submerged)
-* > [Visions Update DLC](https://warrenwoodhouse.github.io/maps/submerged/?dlc=visions)
+* > [Visions Update DLC](https://warrenwoodhouse.github.io/maps/submerged/?dlc=visions) - Relive the visions of the past in this free update.
 * [Submerged: Hidden Depths](https://warrenwoodhouse.github.io/maps/submerged/hiddendepths)
 
 ## Tomb Raider - Games - Interactive Maps
@@ -364,7 +364,7 @@ Here is the full list of Interactive Maps. Enjoy!
 
 ## The Alters - Games - Interactive Maps
 * [The Alters](https://warrenwoodhouse.github.io/maps/thealters) (needs a better map design)
-* > [Last Variable DLC](https://warrenwoodhouse.github.io/maps/thealters/?dlc=lastvariable)
+* > [Last Variable DLC](https://warrenwoodhouse.github.io/maps/thealters/?dlc=lastvariable) - After Jan(Scientist) stays behind, go deeper into the world and explore a new and harsh region in search for a solution to the problem.
 
 # Static Game Maps
 [CLICK HERE](https://warrenwoodhouse.github.io/maps/static) to see all of the static game maps.
