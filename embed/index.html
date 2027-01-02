@@ -6,13 +6,13 @@
 <noscript><p class="fallback">JavaScript is needed for the embedded map. <a href="../">Open the maps</a>.</p></noscript>
 <script>
 // Generic embed wrapper for every map in this repository.
-// Usage: embed/?map=gta/vi  (extra parameters such as filters, marker,
+// Usage: embed/?map=template  (extra parameters such as filters, marker,
 // region, district or dlc are passed through to the map unchanged).
 // Only the marker search box, results, progress line and map frame show.
 (function () {
   var params = new URLSearchParams(location.search);
-  var mapPath = (params.get('map') || 'gta/vi').replace(/^\/+|\/+$/g, '');
-  if (!/^[a-z0-9][a-z0-9\-/]*$/i.test(mapPath) || mapPath.indexOf('..') !== -1) mapPath = 'gta/vi';
+  var mapPath = (params.get('map') || '').replace(/^\/+|\/+$/g, '');
+  if (!/^[a-z0-9][a-z0-9\-/]*$/i.test(mapPath) || mapPath.indexOf('..') !== -1) mapPath = '';
   params.delete('map');
   params.set('embed', '1');
   var frame = document.createElement('iframe');
