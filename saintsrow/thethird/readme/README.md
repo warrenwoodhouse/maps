@@ -1,6 +1,6 @@
 # Saints Row: The Third Interactive Map
 
-Steelport Leaflet map by Warren Woodhouse. 525 markers plus 263 GPS shortcut paths.
+Steelport Leaflet map by Warren Woodhouse. 524 markers plus 263 GPS shortcut paths.
 
 ## Features
 - Filter menu inside the map, search box with result tally matching the marker total, found ticking saved on device, share marker links (`?marker=`), embed mode (`?embed=1`, logo above search, search and map frame only).
@@ -16,4 +16,4 @@ Activities 56, Stores 34, Properties 30, Cribs 10, Gang Operations 32, Collectib
 Marker positions are facts about the game world, placed neighbourhood-approximate from public guides: Warren Woodhouse locations guide, Saints Row Wiki, Prima, GameFAQs, Steam guides and TrueAchievements. Fan maps own only their original code and original UI artwork. This map uses Warren's own original code built using Leaflet, with Warren's existing icon files in this folder. Saints Row and Steelport are trademarks of their respective owners. This is an unofficial fan map.
 
 ## Changelog
-- 2027-01-02: Built Steelport map with 525 markers, 263 shortcut paths, district overlays, DLC filters, embed mode and search tally. Cache saintsrowthethird-v1.
+- 2027-01-02: Built Steelport map with 524 markers, 263 shortcut paths, district overlays, DLC filters, embed mode and search tally. Cache saintsrowthethird-v1.
