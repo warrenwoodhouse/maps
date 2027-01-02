@@ -20,7 +20,7 @@
 .region-label:hover{filter:brightness(1.14)}
 .pin-dot{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;box-shadow:0 2px 6px rgba(0,0,0,.5)}
 .pin-dot span{transform:rotate(45deg)}
-.found-pin{opacity:.35!important;filter:grayscale(1)}.cluster-pin{width:38px;height:38px;border-radius:50%;background:rgba(255,46,136,.88);border:2px solid #fff;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.55);font-size:13px}
+.found-pin{opacity:.35!important;filter:grayscale(1)}.selected-pin{filter:drop-shadow(0 0 5px #fff) drop-shadow(0 0 14px #ff2e88)!important}.cluster-pin{width:38px;height:38px;border-radius:50%;background:rgba(255,46,136,.88);border:2px solid #fff;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.55);font-size:13px}
 .filter-control{background:#141b3d;color:#fff;border-radius:10px;overflow:hidden}.filter-control button{padding:10px 14px;font-weight:800;cursor:pointer}
 .filter-panel{display:none;max-height:55vh;overflow:auto;padding:10px 14px;min-width:230px}.filter-control.open .filter-panel{display:block}
 .filter-panel label{display:block;padding:5px 0}.share-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px}
@@ -61,15 +61,15 @@ map.attributionControl.setPrefix('Map by Warren Woodhouse');
 function latlng(m){return window.MODE==='state'?[H-(m.sy/10)/1000*H,m.sx/10]:[1000-m.my,m.mx];}
 var colours={Cities:'#ff2e88',Landmarks:'#7b2ff7',Airports:'#0077ff',Activities:'#ff8c00',Trophies:'#d4a017',Collectibles:'#00a676',Prologue:'#e63946','Easter Eggs':'#9b5de5',Roads:'#444444'};
 var iconCache={};
-function iconFor(m){var f=m.icon||window.ICONS[m.cat];var cls=found[m.id]?'found-pin':'';
+function iconFor(m){var f=m.icon||window.ICONS[m.cat];var cls=(found[m.id]?'found-pin ':'')+(m.id===selectedId?'selected-pin':'');
  if(f){var key=f+'|'+cls;if(!iconCache[key]){var sz=f==='icon-evcharger.png'?[39,34]:[34,34];iconCache[key]=L.icon({iconUrl:window.ROOT+f,iconSize:sz,iconAnchor:[sz[0]/2,sz[1]/2],popupAnchor:[0,-16],className:cls});}return iconCache[key];}
  return L.divIcon({className:'',html:'<div class="pin-dot '+cls+'" style="background:'+(colours[m.cat]||'#ff2e88')+'"><span>'+m.cat[0]+'</span></div>',iconSize:[30,30],iconAnchor:[15,28],popupAnchor:[0,-26]});}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function shareUrl(extra){var u=location.href.split('?')[0].split('#')[0];return u+'?'+extra}
 function popup(m){return '<h3>'+esc(m.title)+'</h3><p><em>'+esc(m.cat)+' · '+esc([m.district,m.area,m.county].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(', '))+'</em></p><p>'+esc(m.guide)+'</p><label><input type="checkbox" data-found="'+m.id+'" '+(found[m.id]?'checked':'')+'> Found</label><p><a href="'+shareUrl('marker='+m.markerId)+'">Share this marker</a></p>'}
-var layer=L.layerGroup().addTo(map),objs={},forceId=null,lastVis=0,renderTimer=null;
+var layer=L.layerGroup().addTo(map),objs={},forceId=null,selectedId=null,lastVis=0,renderTimer=null,openPopupId=null,renderPending=false;
 function visible(m){return activeCats.includes(m.cat)&&(!regionFilter||(m._slugs&&m._slugs.has(regionFilter)))}
-function addMarker(m){var mk=L.marker(latlng(m),{icon:iconFor(m),title:m.title}).bindPopup(function(){return popup(m)});mk.addTo(layer);objs[m.id]=mk}
+function addMarker(m){var mk=L.marker(latlng(m),{icon:iconFor(m),title:m.title,zIndexOffset:m.id===selectedId?10000:0}).bindPopup(function(){return popup(m)});mk.on('popupopen',function(){openPopupId=m.id;});mk.on('popupclose',function(){if(openPopupId===m.id)openPopupId=null;if(renderPending){renderPending=false;queueRender();}});mk.addTo(layer);objs[m.id]=mk}
 function updateProgress(){document.getElementById('progress').textContent=markers.filter(m=>found[m.id]).length+' of '+markers.length+' found · Showing '+lastVis+(regionFilter?' · Region: '+regionName(regionFilter):'');}
 function render(){layer.clearLayers();objs={};
  var vis=markers.filter(visible);lastVis=vis.length;
@@ -86,7 +86,7 @@ function render(){layer.clearLayers();objs={};
  }else inView.forEach(addMarker);
  updateProgress();
  renderResults(document.getElementById('search').value.trim().toLowerCase());}
-function queueRender(){clearTimeout(renderTimer);renderTimer=setTimeout(render,120);}
+function queueRender(){clearTimeout(renderTimer);renderTimer=setTimeout(function(){if(openPopupId!==null){renderPending=true;return;}render();},120);}
 map.on('moveend zoomend',queueRender);
 
 // Region, town plus district overlays. Names follow MapGenie plus PowerPyx, IGN, GTA Wiki public region naming.
@@ -148,12 +148,12 @@ function renderResults(q){var box=document.getElementById('results');if(!q){box.
 document.getElementById('search').addEventListener('input',e=>renderResults(e.target.value.trim().toLowerCase()));
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.found!==undefined){var fid=e.target.dataset.found;found[fid]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(found))}catch(err){}
  var fm=markers.find(x=>x.id==fid);if(fm&&objs[fid])objs[fid].setIcon(iconFor(fm));updateProgress();renderResults(document.getElementById('search').value.trim().toLowerCase());}});
-document.addEventListener('click',e=>{var id=e.target.dataset&&e.target.dataset.jump;if(id){var m=markers.find(x=>x.id==id);forceId=m.id;setMarkerUrl(m);setRegion('',false);if(!activeCats.includes(m.cat))activeCats.push(m.cat);map.flyTo(latlng(m),Math.max(map.getZoom(),2));render();setTimeout(()=>objs[id]&&objs[id].openPopup(),650);}});
+document.addEventListener('click',e=>{var id=e.target.dataset&&e.target.dataset.jump;if(id){var m=markers.find(x=>x.id==id);if(!m)return;forceId=m.id;selectedId=m.id;setMarkerUrl(m);setRegion('',false);if(!activeCats.includes(m.cat))activeCats.push(m.cat);document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'});render();map.flyTo(latlng(m),2.5);setTimeout(()=>{if(selectedId===m.id&&objs[m.id]&&openPopupId!==m.id)objs[m.id].openPopup();},900);}});
 function copy(t){navigator.clipboard&&navigator.clipboard.writeText(t);alert('Copied: '+t)}
 document.getElementById('share-filters').onclick=()=>copy(shareUrl('filters='+encodeURIComponent(activeCats.join(','))+(regionFilter?'&region='+regionFilter:'')));
 document.getElementById('share-embed').onclick=()=>copy('<iframe src="'+shareUrl('filters='+encodeURIComponent(activeCats.join(','))+(regionFilter?'&region='+regionFilter:'')+'&embed=1')+'" width="100%" height="700" style="border:0" loading="lazy" title="Grand Theft Auto VI Interactive Map"></iframe>');
 document.getElementById('clear-region').onclick=()=>{setRegion('',false);map.fitBounds(bounds);};
 render();
-var pin=params.get('marker')||params.get('pin');if(pin){var m=findMarkerParam(pin,markers);if(m){forceId=m.id;setRegion('',false);setMarkerUrl(m);if(!activeCats.includes(m.cat))activeCats.push(m.cat);map.setView(latlng(m),2);render();setTimeout(()=>objs[m.id]&&objs[m.id].openPopup(),300);}}
+var pin=params.get('marker')||params.get('pin');if(pin){var m=findMarkerParam(pin,markers);if(m){forceId=m.id;selectedId=m.id;setRegion('',false);setMarkerUrl(m);if(!activeCats.includes(m.cat))activeCats.push(m.cat);map.setView(latlng(m),2);render();setTimeout(()=>objs[m.id]&&objs[m.id].openPopup(),300);}}
 if('serviceWorker' in navigator)window.addEventListener('load',()=>setTimeout(()=>navigator.serviceWorker.register('sw.js').catch(()=>{}),1000));
 </script></body></html>
