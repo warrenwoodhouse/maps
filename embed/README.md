@@ -169,3 +169,31 @@ Insert the iframe macro and paste the embed address, for example `https://warren
 ### Fandom and other hosted wikis
 
 Most hosted wikis strip iframes. Link the embed address from the article and the map opens showing the map logo, search box and map frame.
+
+## TrueTrophies
+
+TrueTrophies has no public API for embedding maps, and its pages are not offered as iframe embeds. What TrueTrophies does offer is a GamerCard: a live image of your PlayStation trophy stats, created from the My GamerCard page in your social settings or gamer menu, with ready-made HTML and BB Code links that update every time your account is scanned. Source: https://www.truetrophies.com/n5769/truetrophies-gamercards
+
+HTML, for blogs and websites. Swap `YourPSNID` for your PlayStation Network ID:
+
+```html
+<a href="https://www.truetrophies.com/YourPSNID.htm"><img src="https://www.truetrophies.com/gamercards/YourPSNID.png" alt="TrueTrophies GamerCard"></a>
+```
+
+BB Code, for forum signatures and posts:
+
+```
+[url=https://www.truetrophies.com/YourPSNID.htm][img]https://www.truetrophies.com/gamercards/YourPSNID.png[/img][/url]
+```
+
+Use the exact links your own My GamerCard page gives you where they differ, since designs and shapes change the image address. To show a map beside your GamerCard on a blog or forum, put the map iframe code from the HTML or BB Code sections above next to the GamerCard code. On TrueTrophies itself, link the embed address from a blog post or forum post rather than pasting iframe code, since the site does not run member-supplied iframes.
+
+## Testing Embeds: Visitor and Admin Views
+
+Some platforms show embeds differently to the site admin and to visitors, so test both before publishing:
+
+- Open the post as a visitor, signed out or in a private window. The map logo, search box and map frame should show, with zoom controls and the filter menu working.
+- Open the same post as admin. Editor previews sometimes block iframes or show a placeholder while the published page works, and the reverse happens too, so the visitor view is the one that counts.
+- WordPress.com, Substack, Medium and hosted wikis strip iframe code for non-admin or free-plan users even when the editor accepts it. Where the frame vanishes for visitors, use the link or GamerCard image methods above instead.
+- Check the embed at phone width as well as desktop width, and tap a marker to confirm the popup opens inside the frame.
+- If an old cached copy shows the full page instead of embed mode, refresh once. The maps update their offline cache with each release, and the embed view takes over on the next load.
