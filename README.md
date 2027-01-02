@@ -370,11 +370,6 @@ Here is the full list of Interactive Maps. Enjoy!
 # Real Life Maps
 ![logo](https://raw.githubusercontent.com/warrenwoodhouse/maps/refs/heads/main/logo-realfilminglocations-maps.png)
 
-* Everybody’s Gone to the Rapture
-* Atomfall
-* The Order 1886
-* Tomb Raider Franchise
-
 ## TV Series - Real Life Maps
 * [Coronation Street](https://warrenwoodhouse.github.io/maps/reallife/coronationstreet) (WIP, converting from Google MyMaps)
 * > [Street Finder Map by The Sun Newspaper (1996)](https://warrenwoodhouse.github.io/maps/reallife/coronationstreet/streetfinder) (WIP)
@@ -395,13 +390,13 @@ I'll add some here
 * [Ouseburn Farm Water Feature by Warren Woodhouse](https://warrenwoodhouse.github.io/maps/reallife/ouseburnfarmwaterfeature) (converted from Google MyMaps)
 
 ## Assassin’s Creed Franchise - Real Life Maps
-* [Assassin’s Creed Franchise Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/assassinscreed/franchise) (WIP, converting from Google MyMaps)
+* [Assassin’s Creed Franchise Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/assassinscreed) (WIP, converting from Google MyMaps)
 
 ## Control Franchise - Real Life Maps
 * [Control Franchise Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/control) (WIP, converting from Google MyMaps)
 
 ## Fallout Franchise - Real Life Maps
-* [Fallout Franchise Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/fallout/franchise) (WIP, converting from Google MyMaps)
+* [Fallout Franchise Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/fallout) (WIP, converting from Google MyMaps)
 
 ## Noire Franchise - Real Life Maps
 * [Noire Franchise Real Life Map](https://warrenwoodhouse.github.io/maps/reallife/noire) (WIP, converting from Google MyMaps)
