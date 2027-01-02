@@ -10,6 +10,8 @@ Hello, welcome to my Interactive Maps website, which you can just remember as Wa
 <a href="https://github.com/warrenwoodhouse" target="_blank"><img src="https://img.shields.io/github/followers/warrenwoodhouse?style=for-the-badge&logo=leaflet&label=Follow%20Warren%20Maps%20on%20Leaflet&labelColor=ff0000&color=grey&cacheSeconds=3600"></a>
 
 ## Status
+Upcoming map: Saints Row: The Third Remastered
+
 <a href="https://github.com/warrenwoodhouse/maps/commits" target="_blank"><img src="https://img.shields.io/github/commit-activity/t/warrenwoodhouse/maps?style=for-the-badge&logo=github&labelColor=ff0000&color=grey"></a>
 
 ## Contributors
@@ -220,7 +222,7 @@ Here is the full list of Interactive Maps. Enjoy!
 * Dishonored: Death of the Outsider (WIP)
 
 ## Everybody’s Gone To The Rapture - Games - Interactive Maps
-* [Everybody's Gone To The Rapture](https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture) (WIP)
+* [Everybody's Gone To The Rapture](https://warrenwoodhouse.github.io/maps/everybodysgonetotherapture) (checking marker positions are correct)
 
 ## Firewatch - Games - Interactive Maps
 * Firewatch (WIP)
@@ -253,7 +255,7 @@ Here is the full list of Interactive Maps. Enjoy!
 * > Lenny Avery Real Estates Map (WIP)
 * > Los Santos Freegans Map (WIP)
 * > Grand Theft Auto V: Grand Theft Auto Online (WIP)
-* [Grand Theft Auto VI](https://warrenwoodhouse.github.io/maps/gta/vi)
+* [Grand Theft Auto VI](https://warrenwoodhouse.github.io/maps/gta/vi) (checking marker positions are correct and adding replacing icons for the banks and such)
 
 ## Horizon - Games - Interactive Maps
 * Horizon: Zero Dawn & Horizon: Zero Dawn Remastered (WIP)
@@ -346,9 +348,9 @@ Here is the full list of Interactive Maps. Enjoy!
 * > [How the Saints Save Christmas DLC](https://warrenwoodhouse.github.io/maps/saintsrow/iv/howthesaintssavechristmas) (WIP)
 * [Saints Row: Gat out of Hell](https://warrenwoodhouse.github.io/maps/saintsrow/gatoutofhell) (WIP)
 * [Agents of Mayhem](https://warrenwoodhouse.github.io/maps/saintsrow/agentsofmayhem) (WIP)
-* [Saints Row Reboot (Saints Row (2022))](https://warrenwoodhouse.github.io/maps/saintsrow/reboot) (WIP)
-* [The Heist and The Hazardous DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=theheistandthehazardous)
-* > [Doc Ketchum's Murder Circus DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=docketchumsmurdercircus)
+* [Saints Row Reboot (Saints Row (2022))](https://warrenwoodhouse.github.io/maps/saintsrow/reboot) (checking marker positions are correct)
+* > [The Heist and The Hazardous DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=theheistandthehazardous)
+* > [Doc Ketchum’s Murder Circus DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=docketchumsmurdercircus)
 * > [A Song of Ice and Dust DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=asongoficeanddust)
 * > [Halloween Update DLC](https://warrenwoodhouse.github.io/maps/saintsrow/reboot/?dlc=halloween)
 
@@ -361,7 +363,7 @@ Here is the full list of Interactive Maps. Enjoy!
 * [Shadow of the Tomb Raider](https://warrenwoodhouse.github.io/maps/tombraider/shadowofthetombraider) (WIP)
 
 ## The Alters - Games - Interactive Maps
-* [The Alters](https://warrenwoodhouse.github.io/maps/thealters)
+* [The Alters](https://warrenwoodhouse.github.io/maps/thealters) (needs a better map design)
 * > [Last Variable DLC](https://warrenwoodhouse.github.io/maps/thealters/?dlc=lastvariable)
 
 # Static Game Maps
