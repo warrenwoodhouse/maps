@@ -27,7 +27,7 @@
       doc.documentElement.classList.add('embed-mode');
       var style = doc.createElement('style');
       style.textContent =
-        'site-header,.hero,.share-row,.hint,header,footer{display:none!important}' +
+        'site-header,.hero p,.share-row,.hint,header,footer{display:none!important}.hero{display:block;text-align:center;padding:10px 10px 0}.hero img{width:min(320px,72vw);max-height:120px;object-fit:contain}' +
         '.searchbar{margin-top:10px}' +
         '#map{min-height:320px}';
       doc.head.appendChild(style);

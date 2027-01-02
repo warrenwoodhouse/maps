@@ -34,7 +34,7 @@ If you want to use a custom version of this plugin yourself, [CLICK HERE](https:
 
 # Embed Mode: Search Box and Map Frame Only
 
-Add `?embed=1` to a map address and only the marker search box, search results, progress line and the map frame show. The sticky header, logo hero, share buttons and hint text stay hidden, so the embed sits neatly inside a blog post or web page. Zoom controls, the filter menu, markers and popups all keep working inside the frame.
+Add `?embed=1` to a map address and the interactive map logo, marker search box, search results, progress line and map frame show. The sticky header, hero text, share buttons and hint text stay hidden, so the embed sits neatly inside a blog post or web page. Zoom controls, the filter menu, markers and popups all keep working inside the frame.
 
 Direct embed addresses:
 
@@ -106,7 +106,7 @@ Map by Warren Woodhouse.
 [url=https://warrenwoodhouse.github.io/maps/gta/vi/]CLICK HERE[/url] to check out the map on my GitHub page.
 ```
 
-Some forums use a fixed size instead, for example `[iframe=800,600]https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1[/iframe]`. If a forum has no iframe tag, link the embed address directly and it still opens showing only the search box and map frame.
+Some forums use a fixed size instead, for example `[iframe=800,600]https://warrenwoodhouse.github.io/maps/cyberpunk/2077/?embed=1[/iframe]`. If a forum has no iframe tag, link the embed address directly and it still opens showing the map logo, search box and map frame.
 
 ## Other Blogging Platforms
 
@@ -168,4 +168,4 @@ Insert the iframe macro and paste the embed address, for example `https://warren
 
 ### Fandom and other hosted wikis
 
-Most hosted wikis strip iframes. Link the embed address from the article and the map opens showing only the search box and map frame.
+Most hosted wikis strip iframes. Link the embed address from the article and the map opens showing the map logo, search box and map frame.

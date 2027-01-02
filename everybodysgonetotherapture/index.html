@@ -99,7 +99,7 @@
     .searchbar{max-width:860px;margin:10px auto;padding:0 12px}.searchbar input{width:100%;padding:13px;border-radius:10px;border:2px solid #f5c542;background:#111;color:#fff;font-size:17px;box-sizing:border-box}
 #results{max-width:860px;margin:0 auto;padding:0 12px;color:#fff;font-family:system-ui,sans-serif}.result-row{display:flex;justify-content:space-between;gap:10px;background:#172044;border:1px solid #334;margin:6px 0;padding:9px;border-radius:9px}.jump{background:none;border:0;color:#fff;text-align:left;font-size:16px;cursor:pointer}
 #progress{text-align:center;color:#f5c542;font-weight:800;font-family:system-ui,sans-serif;margin:6px}
-html.embed-mode site-header{display:none!important}html.embed-mode .searchbar{margin-top:10px}html.embed-mode #map{min-height:320px}
+html.embed-mode site-header{display:none!important}.embed-logo{display:none}html.embed-mode .embed-logo{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 10px 2px;color:#fff;font-family:system-ui,sans-serif;font-weight:800;font-size:clamp(18px,4vw,28px);text-align:center}html.embed-mode .embed-logo img{width:56px;height:56px;object-fit:contain}html.embed-mode .searchbar{margin-top:10px}html.embed-mode #map{min-height:320px}
 </style>
 </head>
 <body><script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed-mode');</script>
@@ -107,7 +107,7 @@ html.embed-mode site-header{display:none!important}html.embed-mode .searchbar{ma
     <script src="https://warrenwoodhouse.github.io/maps/plugins/header/plugin.js"></script>
     <site-header brand="maps" data-brand="everybodysgonetotherapture"></site-header>
 
-    <div class="searchbar"><input id="search" placeholder="Search markers, areas, categories…" autocomplete="off" aria-label="Search map markers"></div><div id="results"></div><p id="progress"></p><div id="map"></div>
+    <div class="embed-logo"><img src="favicon.ico" alt=""><span>Everybody's Gone To The Rapture Interactive Map</span></div><div class="searchbar"><input id="search" placeholder="Search markers, areas, categories…" autocomplete="off" aria-label="Search map markers"></div><div id="results"></div><p id="progress"></p><div id="map"></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script>
