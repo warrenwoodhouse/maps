@@ -2,7 +2,7 @@
 
 Main map: `maps/gta/vi/` · State map: `maps/gta/vi/state/`
 
-11,222 markers on both maps, clustered when zoomed out, viewport rendered, found state saved on device. Map dimensions: main 4716×4716, state 3537×4840 (`const mapWidth` / `const mapHeight` at original image size).
+11,223 markers on both maps, clustered when zoomed out, viewport rendered, found state saved on device. Map dimensions: main 4716×4716, state 3537×4840 (`const mapWidth` / `const mapHeight` at original image size).
 
 ## Credits and sources
 
@@ -16,7 +16,7 @@ Main map: `maps/gta/vi/` · State map: `maps/gta/vi/state/`
 
 ## Coverage audit, 2027-01-01
 
-Audited category by category against MapGenie and gta6map.io counts. This map holds 11,222 markers in 136 categories, against MapGenie's 4,071 pins in 122 categories and gta6map.io's 6,758 category entries, so most layers here are larger. Examples: Random events 1,219; Yellow Loot Boxes 1,154; Standout vehicles 970; Hidden packages 441; Safes 341; Easter Eggs 329 plus 5 theorised; Meteorites 327; Bus stops 307 (MapGenie 287, gta6map.io 288); Under the Bridge 202 plus Knife Flights 40, together matching gta6map.io Flight stunts 242; Collectible cards 594 across sets (both sources 480); Ammu-Nation 24 (all sources 24); Bars 143 (MapGenie 122, PowerPyx 127 named, gta6map.io 151 counting extra service points); Clothing 67; Convenience stores 73; Gas stations 58. Electric charger bays 126 after the paired-bay check below. Fences 14 after the duplicate audit below.
+Audited category by category against MapGenie and gta6map.io counts. This map holds 11,223 markers in 137 categories, against MapGenie's 4,071 pins in 122 categories and gta6map.io's 6,758 category entries, so most layers here are larger. Examples: Random events 1,219; Yellow Loot Boxes 1,154; Standout vehicles 970; Hidden packages 441; Safes 341; Easter Eggs 329 plus 5 theorised; Meteorites 327; Bus stops 307 (MapGenie 287, gta6map.io 288); Under the Bridge 202 plus Knife Flights 40, together matching gta6map.io Flight stunts 242; Collectible cards 594 across sets (both sources 480); Ammu-Nation 24 (all sources 24); Bars 143 (MapGenie 122, PowerPyx 127 named, gta6map.io 151 counting extra service points); Clothing 67; Convenience stores 73; Gas stations 58. Electric charger bays 126 after the paired-bay check below. Fences 14 after the duplicate audit below.
 
 Layers where a source count is higher, and why no pins were invented to chase the number:
 
@@ -53,6 +53,7 @@ Future updates: add a dated entry here with every push, naming the change, marke
 
 ### 2027-01-02
 
+- Toll booth filter, cache v25. Existing Vice Pass marker on the Rialto Causeway moved into the new Toll booth category, and the Keys toll plaza on Route 1 / State Route 1A just north of the Shoeless Keys bridge toward Hamlet was added from zoomed-in public references. Both toll booths also remain in the Transport filter for convenience, so `?filters=tollbooth` shows the two toll booths and `?filters=transport` still includes them. Each popup gives the price from Warren's screenshot: $5 per crossing in each direction ($10 round trip), taken automatically from pocket cash in your own registered car, with Vice Pass and Toll-by-Plate lanes, no stop in the Vice Pass lane, non-registered cars not billed, speeding still billed, and the bail-out trick not reliably proven. New category icon `icon-tollbooth.png` needs Warren uploading into `gta/vi/`; until then toll booth pins reference a file not yet live, same as other awaiting icons. Markers 11,222 to 11,223, categories 136 to 137. Commits to follow.
 - Popup disappearing fix, cache v24. Warren reported a marker popup vanishing as soon as the marker was clicked, then returning on a second click. Cause: Leaflet auto-pans the map to fit the opened popup, that pan fired the debounced move re-render from the v23 loading fix, and rebuilding the marker layer removed the marker holding the open popup. Fix on both maps: a move or zoom re-render queued while a popup is open is now deferred until the popup closes, then runs once, so the popup stays put and the viewport still refreshes afterwards. Markers unchanged at 11,222. Search selection also fixed in the same cache: choosing a search result now scrolls the map frame into view, zooms to the selected marker at zoom 2.5, highlights it with a pink glow above neighbouring pins, and opens its popup once the flight settles. Commits `7d2524f`, `038caab`, `7d1d961`.
 
 ### 2027-01-01
