@@ -190,7 +190,7 @@ Use the exact links your own My GamerCard page gives you where they differ, sinc
 
 ### Linked map preview workaround
 
-Where iframes are stripped, use this preview image as a linked picture. It opens the GTA VI embed view showing the map logo, search box and map frame.
+Where iframes are stripped, use this preview image as a linked picture. It showcases the map markers themselves: counted cluster bubbles across the whole of Leonida on the left, as the map shows them zoomed out, plus a Vice City zoom inset with the actual category icons at their marker positions. It opens the GTA VI embed view showing the map logo, search box and map frame.
 
 BB Code, for TrueTrophies posts and signatures where image BB Code is allowed:
 
