@@ -53,7 +53,7 @@ Future updates: add a dated entry here with every push, naming the change, marke
 
 ### 2027-01-02
 
-- Popup disappearing fix, cache v24. Warren reported a marker popup vanishing as soon as the marker was clicked, then returning on a second click. Cause: Leaflet auto-pans the map to fit the opened popup, that pan fired the debounced move re-render from the v23 loading fix, and rebuilding the marker layer removed the marker holding the open popup. Fix on both maps: a move or zoom re-render queued while a popup is open is now deferred until the popup closes, then runs once, so the popup stays put and the viewport still refreshes afterwards. Markers unchanged at 11,222.
+- Popup disappearing fix, cache v24. Warren reported a marker popup vanishing as soon as the marker was clicked, then returning on a second click. Cause: Leaflet auto-pans the map to fit the opened popup, that pan fired the debounced move re-render from the v23 loading fix, and rebuilding the marker layer removed the marker holding the open popup. Fix on both maps: a move or zoom re-render queued while a popup is open is now deferred until the popup closes, then runs once, so the popup stays put and the viewport still refreshes afterwards. Markers unchanged at 11,222. Search selection also fixed in the same cache: choosing a search result now scrolls the map frame into view, zooms to the selected marker at zoom 2.5, highlights it with a pink glow above neighbouring pins, and opens its popup once the flight settles. Commits `7d2524f`, `038caab`, `7d1d961`.
 
 ### 2027-01-01
 
