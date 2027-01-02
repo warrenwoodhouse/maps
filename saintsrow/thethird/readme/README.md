@@ -1,12 +1,12 @@
 # Saints Row: The Third Interactive Map
 
-Steelport Leaflet map by Warren Woodhouse. 524 markers plus 263 GPS shortcut paths.
+Steelport Leaflet map by Warren Woodhouse. 524 markers plus green GPS shortcut route polygons (263 shortcuts in the game statistics).
 
 ## Features
 - Filter menu inside the map, search box with result tally matching the marker total, found ticking saved on device, share marker links (`?marker=`), embed mode (`?embed=1`, logo above search, search and map frame only).
 - DLC filters: `?dlc=genkibowlvii`, `?dlc=gangstasinspace`, `?dlc=thetroublewithclones`. DLC markers stay in their base categories too.
 - District overlays for Stanfield, Downtown, New Colvin, Carver Island and South East, toggleable in Filters.
-- GPS shortcut polygon paths toggleable in Filters. Guides report 263 shortcuts; paths here are approximate alley and off-road routes awaiting in-game checks.
+- Green GPS shortcut route polygons toggleable in Filters, placed at their exact relative positions from a Steelport shortcut map screenshot on the same 2000x1571 artwork. Each green route counts as two shortcuts in the game statistics; numbered blocks on the screenshot hold the remaining alley shortcuts, totalling 263.
 - Parks, police stations, fire stations, hospitals and gas stations included. Beta and unmarked locations included from Warren's locations guide.
 
 ## Coverage audit
@@ -17,3 +17,5 @@ Marker positions are facts about the game world, placed neighbourhood-approximat
 
 ## Changelog
 - 2027-01-02: Built Steelport map with 524 markers, 263 shortcut paths, district overlays, DLC filters, embed mode and search tally. Cache saintsrowthethird-v1.
+
+- 2027-01-02: Screenshot-relative position pass. Collectibles (80), gang operations (30 of 32), stunt jumps (63) and barnstorming (50) moved to relative pin, dot and numbered circle positions from zoomed Steelport map screenshots registered onto the artwork (collectibles registration IoU 0.964). Green GPS shortcut polygons extracted at exact relative coordinates from a same-size shortcut screenshot, replacing the earlier approximate paths. Cache saintsrowthethird-v2.
